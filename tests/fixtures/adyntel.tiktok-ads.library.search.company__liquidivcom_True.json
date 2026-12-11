@@ -1,0 +1,555 @@
+{
+ "endpoint_id": "adyntel.tiktok-ads.library.search.company",
+ "params": {
+  "company_domain": "liquid-iv.com",
+  "influencer_ads": true
+ },
+ "status": 200,
+ "cost_usd": 0.022,
+ "call_id": "01a26634e79b7608b5d0b2f0d30ec97b",
+ "body": {
+  "advertiser_data": {
+   "tt_seller": true,
+   "is_organization": 1,
+   "commerce_user": true,
+   "commerce_category": "Shopping & Retail",
+   "download_link_ios": null,
+   "download_link_android": null,
+   "bio_link_risk": 3,
+   "follower_count": 211727,
+   "following_count": 497,
+   "heart_count": 3255760,
+   "video_count": 510,
+   "friend_count": 128,
+   "nickname": "Liquid I.V.",
+   "signature": "hydration that does more\ud83d\udca7\nfor your body + the planet \ud83c\udf0e \nscience backed, flavor obsessed \ud83e\udd7c\ud83c\udf4b",
+   "verified": true,
+   "create_time": 1567908372,
+   "created_at": "2019-09-08T02:06:12+00:00",
+   "private_account": false,
+   "secret": false,
+   "handle_modified_at": null,
+   "nickname_modified_at": null,
+   "language": "en",
+   "avatar": {
+    "larger": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3866e49f4a61559de4df0d0d6b9f2ba5~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=4c99723f&x-expires=1797181200&x-signature=6lsn%2FiRc6%2FFYITNZk5oZkc6CRW0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "medium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3866e49f4a61559de4df0d0d6b9f2ba5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=433ce380&x-expires=1797181200&x-signature=7tc7p%2FPu7jXAB3wRFAeujrJX9yQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3866e49f4a61559de4df0d0d6b9f2ba5~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=88f25cd2&x-expires=1797181200&x-signature=HfPo0deQsMEdmhepECc66wHP7AI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "id": "6729510268952937477",
+   "sec_uid": "MS4wLjABAAAAv4xRvGaIm5W5kDG2fo8IvG340Y0QK58feo4QVSJTVIonpXTl3-c5GRZOfdfXUajf"
+  },
+  "handle": "liquidiv",
+  "brand_ads": [
+   {
+    "aweme_id": "7713684150426897694",
+    "url": "https://www.tiktok.com/@liquidiv/video/7713684150426897694?_r=1&u_code=em12iibd52k9m7&preview_pb=0&sharer_language=en&_d=em1890chjc5e9a&share_item_id=7713684150426897694&source=h5_m",
+    "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/okIrBM8HE9vFpQgAzAqQDCheRGp9DEJ4EfDQpV~tplv-tiktokx-dmt-logoccm:300:400:tos-useast8-i-0068-tx2/oItDFC4FIE7AxALMEAAuEfJrVgDNrIAukEfRAA.jpeg?dr=9231&refresh_token=v3_f5114380&x-expires=1797094800&x-signature=TK7l2O9VlxVntb4Xw9%2BeIOCqWAY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
+    "posted_at": 1795982061,
+    "desc": "and don\u2019t even get me started on the free merch\u2026\n\njoin our TikTok LIVE now for 30% off & free gifts!\ud83d\udca7 #liquidiv #blackfriday #cybermonday ",
+    "is_ad": true,
+    "ad_source": 1,
+    "bc_type": 0,
+    "stats": {
+     "play_count": 2981,
+     "digg_count": 29,
+     "comment_count": 21,
+     "share_count": 2,
+     "collect_count": 4,
+     "download_count": 0
+    },
+    "music": {
+     "title": "original sound - isiahhsutherland",
+     "is_commerce_music": true,
+     "is_original_sound": true
+    },
+    "anchors": [],
+    "shop_product_url": null,
+    "region": "US",
+    "duration": null
+   },
+   {
+    "aweme_id": "7712538884822846751",
+    "url": "https://www.tiktok.com/@liquidiv/video/7712538884822846751?_r=1&u_code=em12iibd52k9m7&preview_pb=0&sharer_language=en&_d=em1890chjc5e9a&share_item_id=7712538884822846751&source=h5_m",
+    "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/ow7QXVAEeAIZeKAZAGjWapEe4IIqLIAtsOAQSv~tplv-tiktokx-dmt-logoccm:300:400:tos-useast8-i-0068-tx2/ocIRBmovxAAiwrAEaShcwBaIcliEuUAAoA744.jpeg?dr=9231&refresh_token=v3_f445c28e&x-expires=1797094800&x-signature=9csI%2BhvOzMChALwsOtpzyVDwthc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&sc=cover&biz_tag=tt_video&s=PUBLISH",
+    "posted_at": 1795715406,
+    "desc": "Replying to @Coffee and Class head to our LIVE rn and ask the host how to get your very own IVY for free with purchase\ud83d\udca7 #liquidiv #blackfriday #cybermonday ",
+    "is_ad": true,
+    "ad_source": 1,
+    "bc_type": 0,
+    "stats": {
+     "play_count": 292387,
+     "digg_count": 482,
+     "comment_count": 28,
+     "share_count": 15,
+     "collect_count": 47,
+     "download_count": 0
+    },
+    "music": {
+     "title": "Frozen Margarita",
+     "is_commerce_music": true,
+     "is_original_sound": false
+    },
+    "anchors": [],
+    "shop_product_url": null,
+    "region": "US",
+    "duration": null
+   },
+   {
+    "aweme_id": "7712252896380751134",
+    "url": "https://www.tiktok.com/@liquidiv/photo/7712252896380751134?_r=1&u_code=em12iibd52k9m7&preview_pb=0&sharer_language=en&_d=em1890chjc5e9a&share_item_id=7712252896380751134&source=h5_m",
+    "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-i-photomode-us/a73a14299aac4aeebdc7f4e9a07567e0~tplv-photomode-image-cover:480:0:q72.heic?dr=1350&refresh_token=v3_84cddf56&x-expires=1798304400&x-signature=Q7OeOR1%2FsWujhpEinbwZuG3C2lw%3D&t=5897f7ec&ps=d5b8ac02&shp=d05b14bd&shcp=132edbea&idc=no1a&s=PUBLISH&biz_tag=tt_photomode&sc=cover",
+    "posted_at": 1795648862,
+    "desc": "+ other exclusive LIV merch with a qualifying purchase! tap the LIVE event link to RSVP & get a reminder \ud83d\udce2 #liquidiv #blackfriday #tiktokshop ",
+    "is_ad": true,
+    "ad_source": 1,
+    "bc_type": 0,
+    "stats": {
+     "play_count": 94964,
+     "digg_count": 179,
+     "comment_count": 14,
+     "share_count": 22,
+     "collect_count": 13,
+     "download_count": 0
+    },
+    "music": {
+     "title": "just a cute cat",
+     "is_commerce_music": true,
+     "is_original_sound": false
+    },
+    "anchors": [],
+    "shop_product_url": null,
+    "region": "US",
+    "duration": null
+   },
+   {
+    "aweme_id": "7711425085575269663",
+    "url": "https://www.tiktok.com/@nowthisimpact/video/7711425085575269663?_r=1&u_code=em12iibd52k9m7&preview_pb=0&sharer_language=en&_d=em1890chjc5e9a&share_item_id=7711425085575269663&source=h5_m",
+    "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/okAxIVEDAZfE926AfrHIEgoQEAF3rRAB9OCYSA~tplv-tiktokx-origin.jpeg?dr=9229&refresh_token=v3_fa485ed3&x-expires=1797094800&x-signature=dXJyxSUci%2FAdQv2dkMCRR3IwIuM%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=dynamic_cover",
+    "posted_at": 1795456081,
+    "desc": "The Ripple Effect Series | Ep. 4  \ud83d\udca7\n\n\u201cWhen dedicated people are put together, they work hard together.\u201d That\u2019s David Gover, Managing Attorney at the @Native American Rights Fund. He explains why the fight against the Line 5 Pipeline in the Straits of Mackinac goes beyond Tribal water rights, and why it impacts all of us. Here\u2019s how YOU can help make a ripple.\n\nIn 2026 alone @Liquid I.V. donated $3M+ to clean water access, and we\u2019re just getting started. Orgs like The Native American Rights Fund are at the heart of our long-term commitment to aim to get clean, safe drinking water for every American family. Every time you choose Liquid I.V., you\u2019re part of that ripple.\n\n\ud83d\udc47 Watch now, then:\n\ud83d\udca7 Tag someone who needs to hear this\n\ud83d\udca7 Follow @NativeAmericanRightsFund to get involved\n\n#TheRippleEffectSeries #LiquidIV #NARF #CleanWater #WaterAccess",
+    "is_ad": true,
+    "ad_source": 1,
+    "bc_type": 0,
+    "stats": {
+     "play_count": 791110,
+     "digg_count": 49534,
+     "comment_count": 175,
+     "share_count": 1396,
+     "collect_count": 2667,
+     "download_count": 89
+    },
+    "music": {
+     "title": "original sound - nowthisimpact",
+     "is_commerce_music": true,
+     "is_original_sound": true
+    },
+    "anchors": [],
+    "shop_product_url": null,
+    "region": "US",
+    "duration": null
+   },
+   {
+    "aweme_id": "7710328315155991838",
+    "url": "https://www.tiktok.com/@nowthisimpact/video/7710328315155991838?_r=1&u_code=em12iibd52k9m7&preview_pb=0&sharer_language=en&_d=em1890chjc5e9a&share_item_id=7710328315155991838&source=h5_m",
+    "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o4R2W3wAvmAABIuVsqvBalA3EiAA9iAE3lCyx~tplv-tiktokx-origin.jpeg?dr=9229&refresh_token=v3_226019c8&x-expires=1797094800&x-signature=eCGaHkmY27%2B7bwC2mLL7txLj2UM%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=132edbea&idc=no1a&sc=dynamic_cover&biz_tag=tt_video&s=PUBLISH",
+    "posted_at": 1795200716,
+    "desc": "The Ripple Effect Series | Ep. 3  \ud83d\udca7\n\n\u201cRight now, more than 1 million people cannot safely drink their tap water out of fear of getting sick.\u201d That\u2019s Natalie Garcia-Grazier, Deputy Director of \n@Community Water Center. She breaks down the impossible choices families face without clean water, and how YOU can help make a ripple.\n\nIn 2026 alone @Liquid I.V. donated $3M+ to clean water access, and we\u2019re just getting started. Orgs like Community Water Center are at the heart of our long-term commitment to aim to get clean, safe drinking water for every American family. Every time you choose Liquid I.V., you\u2019re part of that ripple.\n\n\ud83d\udc47 Watch now, then:\n\ud83d\udca7 Tag someone who needs to hear this\n\ud83d\udca7 Follow @CommunityWaterCenter to get involved\n\ud83d\udca7 Save this post for the next episode\n\n#TheRippleEffectSeries #LiquidIV #CommunityWaterCenter #CleanWater #WaterAccess",
+    "is_ad": true,
+    "ad_source": 1,
+    "bc_type": 4,
+    "stats": {
+     "play_count": 398093,
+     "digg_count": 18786,
+     "comment_count": 99,
+     "share_count": 705,
+     "collect_count": 1029,
+     "download_count": 39
+    },
+    "music": {
+     "title": "original sound - nowthisimpact",
+     "is_commerce_music": true,
+     "is_original_sound": true
+    },
+    "anchors": [],
+    "shop_product_url": null,
+    "region": "US",
+    "duration": null
+   },
+   {
+    "aweme_id": "7709939321255496991",
+    "url": "https://www.tiktok.com/@liquidiv/video/7709939321255496991?_r=1&u_code=em12iibd52k9m7&preview_pb=0&sharer_language=en&_d=em1890chjc5e9a&share_item_id=7709939321255496991&source=h5_m",
+    "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/okIGAfIPDA8hI8UfRHnz0eAQGeASLQAONJArmg~tplv-tiktokx-dmt-logoccm:300:400:tos-useast8-i-0068-tx2/oYLnPAlrfAaaQMrAIH3mHGNJUWfeQZeAR2CAIG.jpeg?dr=9231&refresh_token=v3_83e84569&x-expires=1797094800&x-signature=xtFxXBFq3Eat1LaDbdH0DO%2FNqJo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=cover",
+    "posted_at": 1795110146,
+    "desc": "shop our early black friday sale on TikTok Shop now! join our live & get 30% off all your LIV faves \ud83d\udca7 #liquidiv #blackfriday #tiktokshop ",
+    "is_ad": true,
+    "ad_source": 1,
+    "bc_type": 0,
+    "stats": {
+     "play_count": 519007,
+     "digg_count": 545,
+     "comment_count": 57,
+     "share_count": 24,
+     "collect_count": 46,
+     "download_count": 1
+    },
+    "music": {
+     "title": "Bossa Nova Easy Listening(1302379)",
+     "is_commerce_music": true,
+     "is_original_sound": false
+    },
+    "anchors": [],
+    "shop_product_url": null,
+    "region": "US",
+    "duration": null
+   },
+   {
+    "aweme_id": "7709650648878353677",
+    "url": "https://www.tiktok.com/@nowthisimpact/video/7709650648878353677?_r=1&u_code=em12iibd52k9m7&preview_pb=0&sharer_language=en&_d=em1890chjc5e9a&share_item_id=7709650648878353677&source=h5_m",
+    "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ogARA4eJYcPXtAfiP4guLCQgeSQgTsWALfNfoA~tplv-tiktokx-origin.jpeg?dr=9229&refresh_token=v3_ee3aa01b&x-expires=1797094800&x-signature=yo5nB7k9DM%2BqUEseqjI9gz9h4Dk%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=132edbea&idc=no1a&biz_tag=tt_video&s=PUBLISH&sc=dynamic_cover",
+    "posted_at": 1795042949,
+    "desc": "The Ripple Effect Series | Ep. 2  \ud83d\udca7\n\n\u201cNobody should pay more than 3-4% of their income to access the water they need.\u201d That\u2019s Monica Lewis-Patrick, President & CEO of We The People of Detroit. She shares what it means to lead from within the water crisis, fighting for the human right to water in Detroit and beyond, and how YOU can help make a ripple.\n\nIn 2026 alone @Liquid I.V. donated $3M+ to clean water access, and we\u2019re just getting started. Orgs like We The People of Detroit are at the heart of our long-term commitment to aim to get clean, safe drinking water for every American family. Every time you choose Liquid I.V., you\u2019re part of that ripple.\n\n\ud83d\udc47 Watch now, then:\n\ud83d\udca7 Tag someone who needs to hear this\n\ud83d\udca7 Follow @wethepeopledetroit get involved\n\ud83d\udca7 Save this post for the next episode\n\n#TheRippleEffectSeries #LiquidIV #WeThePeopleOfDetroit #CleanWater #WaterAccess",
+    "is_ad": true,
+    "ad_source": 1,
+    "bc_type": 4,
+    "stats": {
+     "play_count": 534903,
+     "digg_count": 24500,
+     "comment_count": 128,
+     "share_count": 790,
+     "collect_count": 1279,
+     "download_count": 47
+    },
+    "music": {
+     "title": "original sound - nowthisimpact",
+     "is_commerce_music": true,
+     "is_original_sound": true
+    },
+    "anchors": [],
+    "shop_product_url": null,
+    "region": "US",
+    "duration": null
+   }
+  ],
+  "continuation_tokens": {
+   "brand_ads": "1795042949000",
+   "influencers": {
+    "liquidivpartner": "20"
+   }
+  },
+  "influencers": [
+   {
+    "handle": "ally_wong",
+    "uid": "7272942562797437998",
+    "nickname": "Allison \ud83c\udf1d",
+    "bio": "beauty, food, life \ud83c\udf1d\ud83c\udf80\nlos angeles \redacted@example.com",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_disclosed",
+    "bc_type": 1,
+    "discovered_via": "#liquidivpartner",
+    "sample_ad": {
+     "aweme_id": "7520691340372430111",
+     "url": "https://www.tiktok.com/@ally_wong/video/7520691340372430111?_r=1&u_code=f1a158ie99ldlj&preview_pb=0&sharer_language=en&_d=f1af0cja4l5ckg&share_item_id=7520691340372430111&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/okdEA0oQecUDHCY3ACVQtfEQFEARCAX5K4PzAI~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_c853d1e2&x-expires=1797094800&x-signature=kc6u0pcHj1FdhwmbTxATKvhYsyw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&biz_tag=tt_video&s=CHALLENGE_AWEME&sc=cover",
+     "posted_at": 1751047428,
+     "desc": "4PM is now I.V. O'CLOCK \ud83d\ude0f 0 sugar hydration so I can power through my afternoon @Liquid I.V.  #LiquidIVPartner",
+     "is_ad": true,
+     "ad_source": 1,
+     "bc_type": 1,
+     "stats": {
+      "play_count": 8050258,
+      "digg_count": 12077,
+      "comment_count": 135,
+      "share_count": 614,
+      "collect_count": 1238,
+      "download_count": 75
+     },
+     "music": {
+      "title": "original sound - ally_wong",
+      "is_commerce_music": true,
+      "is_original_sound": true
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   },
+   {
+    "handle": "brialem",
+    "uid": "6756013609618441221",
+    "nickname": "bria lemirande",
+    "bio": "In Wisconsin eating really good food!\redacted@example.com",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_disclosed",
+    "bc_type": 1,
+    "discovered_via": "#liquidivpartner",
+    "sample_ad": {
+     "aweme_id": "7098470045747301678",
+     "url": "https://www.tiktok.com/@brialem/video/7098470045747301678?_r=1&u_code=f1a158ie99ldlj&preview_pb=0&sharer_language=en&_d=f1af0cja4l5ckg&share_item_id=7098470045747301678&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/f17415faabbe4153b669d255dbc77fa2~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_834e1c0a&x-expires=1797094800&x-signature=BQPX3h4wnqX8CtsOLDOO3QSTwDQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&sc=cover&biz_tag=tt_video&s=CHALLENGE_AWEME",
+     "posted_at": 1652741350,
+     "desc": "My morning routine after a night out \ud83d\ude0e use code HYDRATE25 for 25% off your order! #liquidivpartner #liquidiv #ad",
+     "is_ad": true,
+     "ad_source": 1,
+     "bc_type": 1,
+     "stats": {
+      "play_count": 1456475,
+      "digg_count": 54922,
+      "comment_count": 213,
+      "share_count": 105,
+      "collect_count": 766,
+      "download_count": 8
+     },
+     "music": {
+      "title": "original sound - brialem",
+      "is_commerce_music": true,
+      "is_original_sound": true
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   },
+   {
+    "handle": "aubreygavelloo",
+    "uid": "6783844582591628294",
+    "nickname": "Aubs and Wood",
+    "bio": "The Woods \ud83d\ude01\ud83e\udeb5\nSan Francisco\redacted@example.com",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_disclosed",
+    "bc_type": 1,
+    "discovered_via": "#liquidivpartner",
+    "sample_ad": {
+     "aweme_id": "7603549522601463054",
+     "url": "https://www.tiktok.com/@aubreygavelloo/video/7603549522601463054?_r=1&u_code=f1a158ie99ldlj&preview_pb=0&sharer_language=en&_d=f1af0cja4l5ckg&share_item_id=7603549522601463054&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/ooADAAeFl3pIfCUApCDT7EJzShPREwFgA3AELP~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_387e7eea&x-expires=1797094800&x-signature=GAUjZqe7cF7YHpualnAMqC0qyp8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&biz_tag=tt_video&s=CHALLENGE_AWEME&sc=cover",
+     "posted_at": 1770339339,
+     "desc": "I\u2019m honestly grateful I never have to wonder what she\u2019s thinking @Liquid I.V. #LiquidIVPartner",
+     "is_ad": true,
+     "ad_source": 1,
+     "bc_type": 1,
+     "stats": {
+      "play_count": 75780654,
+      "digg_count": 40242,
+      "comment_count": 155,
+      "share_count": 1791,
+      "collect_count": 2865,
+      "download_count": 308
+     },
+     "music": {
+      "title": "Against All Odds (Live Version)",
+      "is_commerce_music": true,
+      "is_original_sound": false
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   },
+   {
+    "handle": "adamw",
+    "uid": "247281113587535872",
+    "nickname": "Adam W",
+    "bio": "redacted@example.com",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_disclosed",
+    "bc_type": 1,
+    "discovered_via": "#liquidivpartner",
+    "sample_ad": {
+     "aweme_id": "7605008800524913950",
+     "url": "https://www.tiktok.com/@adamw/video/7605008800524913950?_r=1&u_code=f1a158ie99ldlj&preview_pb=0&sharer_language=en&_d=f1af0cja4l5ckg&share_item_id=7605008800524913950&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/oUaEvEsDAOACdtuFfApREAAwEeKn0iIymGaCpV~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_0174b904&x-expires=1797094800&x-signature=0FsTz2Zg74W%2F7Hxwg6iVNu7g94k%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&s=CHALLENGE_AWEME&sc=cover&biz_tag=tt_video",
+     "posted_at": 1770679111,
+     "desc": "Peeing next to someone on National Rehydration Day @Liquid I.V. #LiquidIVPartner ",
+     "is_ad": false,
+     "ad_source": null,
+     "bc_type": 1,
+     "stats": {
+      "play_count": 440986,
+      "digg_count": 21347,
+      "comment_count": 264,
+      "share_count": 749,
+      "collect_count": 1408,
+      "download_count": 520
+     },
+     "music": {
+      "title": "original sound - adamw",
+      "is_commerce_music": true,
+      "is_original_sound": true
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   },
+   {
+    "handle": "byjxson",
+    "uid": "7186085399374480430",
+    "nickname": "Jason Vargas",
+    "bio": "husband / father / creative \n\u2709\ufe0f redacted@example.com \nmore on @YouTube \u2935\ufe0f",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_disclosed",
+    "bc_type": 9,
+    "discovered_via": "#liquidivpartner",
+    "sample_ad": {
+     "aweme_id": "7672912742377917710",
+     "url": "https://www.tiktok.com/@byjxson/video/7672912742377917710?_r=1&u_code=f1a158ie99ldlj&preview_pb=0&sharer_language=en&_d=f1af0cja4l5ckg&share_item_id=7672912742377917710&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oUyQAfeIK6AUHVUUzF6GIbEA3DzwfxA7jAEmDk~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_03b43cdb&x-expires=1797094800&x-signature=ERt3LArg%2FtzPlQWkRM78JoFqlsE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&biz_tag=tt_video&s=CHALLENGE_AWEME&sc=cover",
+     "posted_at": 1786489224,
+     "desc": "Summer travel hits better with @Liquid I.V. My go-to for staying hydrated and ready for every adventure!\ud83d\udca7 #LiquidIVPartner ",
+     "is_ad": true,
+     "ad_source": 1,
+     "bc_type": 9,
+     "stats": {
+      "play_count": 16804132,
+      "digg_count": 4049,
+      "comment_count": 46,
+      "share_count": 241,
+      "collect_count": 530,
+      "download_count": 33
+     },
+     "music": {
+      "title": "original sound - byjxson",
+      "is_commerce_music": true,
+      "is_original_sound": true
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   },
+   {
+    "handle": "kamiecrawford",
+    "uid": "6763047525932188678",
+    "nickname": "Kamie Crawford Champagne \ud83e\udd42",
+    "bio": "mrs. champagne \ud83e\udd0d\ntv hostess & producer\u2728\ud83d\udc78\ud83c\udffd\ud83d\udcfa\n\ud83c\udf99\ufe0f: @relationshit",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_disclosed",
+    "bc_type": 1,
+    "discovered_via": "#liquidivpartner",
+    "sample_ad": {
+     "aweme_id": "7676173878930017567",
+     "url": "https://www.tiktok.com/@kamiecrawford/video/7676173878930017567?_r=1&u_code=f1a158ie99ldlj&preview_pb=0&sharer_language=en&_d=f1af0cja4l5ckg&share_item_id=7676173878930017567&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o4jCWIDmArAImA4VenqFEeEDEEjf7AMHBADPIM~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_ccf40f6e&x-expires=1797094800&x-signature=9jsbsnUQKkZjOjad%2FCfLHZFjoDA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&sc=cover&biz_tag=tt_video&s=CHALLENGE_AWEME",
+     "posted_at": 1787248517,
+     "desc": "My bridal era wouldn't be complete without my Sugar-Free Ring Pop Cherry @Liquid I.V.\u2728\ud83d\udc8d\ud83c\udf52 Start every celebration with faster hydration than water alone! Use code KAMIE20 for 20% off your first time order \ud83e\udd0d #liquidivpartner ",
+     "is_ad": true,
+     "ad_source": 1,
+     "bc_type": 1,
+     "stats": {
+      "play_count": 553948,
+      "digg_count": 12082,
+      "comment_count": 82,
+      "share_count": 124,
+      "collect_count": 347,
+      "download_count": 41
+     },
+     "music": {
+      "title": "Gentle and soft piano jazz [long](1148314)",
+      "is_commerce_music": true,
+      "is_original_sound": false
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   },
+   {
+    "handle": "drewwalls10",
+    "uid": "6800564963405530118",
+    "nickname": "drewwalls10",
+    "bio": "\ud83d\udccdCHI - be YOU\nLifestyle, fitness, menswear, hygiene & skincare\nManaged by @Halo Talent Group\n\ud83d\udce7 redacted@example.com.site",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_disclosed",
+    "bc_type": 1,
+    "discovered_via": "#liquidivpartner",
+    "sample_ad": {
+     "aweme_id": "7712157005301009695",
+     "url": "https://www.tiktok.com/@drewwalls10/video/7712157005301009695?_r=1&u_code=f1a158ie99ldlj&preview_pb=0&sharer_language=en&_d=f1af0cja4l5ckg&share_item_id=7712157005301009695&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/o4fRIEXy0j4vAAiOaaChQRcKAAFfErAxBPDVAE~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_05af924a&x-expires=1797094800&x-signature=GTqaIM0qUmKRTJNBs4E9dLWbx4A%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&biz_tag=tt_video&s=CHALLENGE_AWEME&sc=cover",
+     "posted_at": 1795626489,
+     "desc": "#LiquidIVPartner Holiday travel mode. \u2708\ufe0f Fresh cut, last-minute errands, packing, and a little hydration before my flight to Dallas with @Liquid I.V. Sugar-Free Lemon Lime. \ud83d\udca7\ud83d\ude02 Use code WALLS20 for 20% off your first order (new customers only).",
+     "is_ad": true,
+     "ad_source": 1,
+     "bc_type": 1,
+     "stats": {
+      "play_count": 53767,
+      "digg_count": 638,
+      "comment_count": 12,
+      "share_count": 2,
+      "collect_count": 46,
+      "download_count": 7
+     },
+     "music": {
+      "title": "original sound - drewwalls10",
+      "is_commerce_music": true,
+      "is_original_sound": true
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   },
+   {
+    "handle": "poki",
+    "uid": "6698376524230722565",
+    "nickname": "pokimane",
+    "bio": "i <3 sharing my life \n\ud83d\udc8c redacted@example.com",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_disclosed",
+    "bc_type": 1,
+    "discovered_via": "#liquidivpartner",
+    "sample_ad": {
+     "aweme_id": "7605025712122236173",
+     "url": "https://www.tiktok.com/@poki/video/7605025712122236173?_r=1&u_code=f1a158ie99ldlj&preview_pb=0&sharer_language=en&_d=f1af0cja4l5ckg&share_item_id=7605025712122236173&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast5-p-0068-tx/oMalVeAOIIR8I5AHPeTIUGrEFQ4bkDAeAACLEj~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_c9a47616&x-expires=1797094800&x-signature=IcbM%2BIR4q3Re9f7wzei3GYJug0M%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&biz_tag=tt_video&s=CHALLENGE_AWEME&sc=cover",
+     "posted_at": 1770683067,
+     "desc": "get to know me ft. @Liquid I.V. for national rehydration day :)\ud83d\udeb0#liquidivpartner ",
+     "is_ad": false,
+     "ad_source": null,
+     "bc_type": 1,
+     "stats": {
+      "play_count": 606534,
+      "digg_count": 32542,
+      "comment_count": 184,
+      "share_count": 304,
+      "collect_count": 2599,
+      "download_count": 262
+     },
+     "music": {
+      "title": "original sound - poki",
+      "is_commerce_music": true,
+      "is_original_sound": true
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   }
+  ]
+ }
+}

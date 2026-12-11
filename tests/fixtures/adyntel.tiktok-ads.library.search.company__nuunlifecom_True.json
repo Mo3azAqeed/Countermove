@@ -1,0 +1,11 @@
+{
+ "endpoint_id": "adyntel.tiktok-ads.library.search.company",
+ "params": {
+  "company_domain": "nuunlife.com",
+  "influencer_ads": true
+ },
+ "status": 204,
+ "cost_usd": 0,
+ "call_id": "01a26636567f7abda69905a813e57ff3",
+ "body": ""
+}

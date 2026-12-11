@@ -1,0 +1,656 @@
+{
+ "endpoint_id": "adyntel.google.ads.transparency",
+ "params": {
+  "company_domain": "nuunlife.com"
+ },
+ "status": 200,
+ "cost_usd": 0.011,
+ "call_id": "01a2663a41ac725c9aed003edb3dadec",
+ "body": {
+  "ads": [
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR14951022646207184897",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR14951022646207184897?region=anywhere",
+    "start": "2026-03-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/7307844198964084347\" height=\"452\" width=\"348\">",
+      "height": 452,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR03884078331821293569",
+    "format": "Video",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR03884078331821293569?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=5752026780&creativeId=821689905072&uiFeatures=12,54&adGroupId=199661538379&versionId=1&assets=%3DH4sIAAAAAAAAAAFBAL7_Cj8KCAiHoPPdSxAoCgkI0vb55I8IECkKCQifxbmf_AkQAwoICOPT5sQaEAYKCQjup5mPqQcQBAoICKvI56M2EAH-ZmMCQQAAAA&sig=ACiVB_wX0nO0Bdz754IRLPsW9OrLyD1jqw&htmlParentId=fletch-render-17440336332398130213&responseCallback=fletchCallback17440336332398130213",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR16342452893170794497",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR16342452893170794497?region=anywhere",
+    "start": "2026-03-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/8118736284047826638\" height=\"196\" width=\"348\">",
+      "height": 196,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR17020926574817443841",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR17020926574817443841?region=anywhere",
+    "start": "2026-04-15",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/8465876779528812767\" height=\"184\" width=\"348\">",
+      "height": 184,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR09332276103785480193",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR09332276103785480193?region=anywhere",
+    "start": "2025-07-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/4901713702562229629\" height=\"200\" width=\"348\">",
+      "height": 200,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR04547862306192621569",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR04547862306192621569?region=anywhere",
+    "start": "2025-07-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12857526965244190342\" height=\"200\" width=\"348\">",
+      "height": 200,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR13982688021254766593",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR13982688021254766593?region=anywhere",
+    "start": "2025-07-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/164935685903089314\" height=\"345\" width=\"348\">",
+      "height": 345,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR18408973040386834433",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR18408973040386834433?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3612529274627937551\" height=\"431\" width=\"348\">",
+      "height": 431,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR16660729864092909569",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR16660729864092909569?region=anywhere",
+    "start": "2026-03-31",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3088726452482162143\" height=\"176\" width=\"348\">",
+      "height": 176,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR01794947277735854081",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR01794947277735854081?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14977651364798447262\" height=\"378\" width=\"348\">",
+      "height": 378,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR07491349345720074241",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR07491349345720074241?region=anywhere",
+    "start": "2026-10-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12947041347635677690\" height=\"489\" width=\"348\">",
+      "height": 489,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR17535572130572271617",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR17535572130572271617?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12199942053164638467\" height=\"184\" width=\"348\">",
+      "height": 184,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR07974936996525113345",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR07974936996525113345?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3274202663929448591\" height=\"425\" width=\"348\">",
+      "height": 425,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR10715515461568561153",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR10715515461568561153?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/2585982843991257439\" height=\"184\" width=\"348\">",
+      "height": 184,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR00502297773886930945",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR00502297773886930945?region=anywhere",
+    "start": "2026-10-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12478307319988416281\" height=\"492\" width=\"348\">",
+      "height": 492,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR16313870779169112065",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR16313870779169112065?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/5828158220056176628\" height=\"484\" width=\"348\">",
+      "height": 484,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR10965902846515478529",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR10965902846515478529?region=anywhere",
+    "start": "2026-10-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/246870903864064958\" height=\"184\" width=\"348\">",
+      "height": 184,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR17293240420645470209",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR17293240420645470209?region=anywhere",
+    "start": "2026-10-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3053852307999908469\" height=\"340\" width=\"364\">",
+      "height": 340,
+      "width": 364
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR09101770388739719169",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR09101770388739719169?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/11608410579213468638\" height=\"438\" width=\"348\">",
+      "height": 438,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR12044325566392827905",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR12044325566392827905?region=anywhere",
+    "start": "2026-10-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/7211722411624471744\" height=\"485\" width=\"348\">",
+      "height": 485,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR02436808502077816833",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR02436808502077816833?region=anywhere",
+    "start": "2025-07-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/199431903696092322\" height=\"196\" width=\"348\">",
+      "height": 196,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR04030215934097489921",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR04030215934097489921?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/779375809245130059\" height=\"266\" width=\"348\">",
+      "height": 266,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR03545032376524472321",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR03545032376524472321?region=anywhere",
+    "start": "2026-10-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12910472085840410054\" height=\"132\" width=\"348\">",
+      "height": 132,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR03170057542327861249",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR03170057542327861249?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/4974054013233464129\" height=\"109\" width=\"360\">",
+      "height": 109,
+      "width": 360
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR11643938407138197505",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR11643938407138197505?region=anywhere",
+    "start": "2026-09-03",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/2475503266640848461\" height=\"109\" width=\"360\">",
+      "height": 109,
+      "width": 360
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR07436061228151078913",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR07436061228151078913?region=anywhere",
+    "start": "2026-10-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/5870393173851580696\" height=\"465\" width=\"348\">",
+      "height": 465,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR10636902304327925761",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR10636902304327925761?region=anywhere",
+    "start": "2026-10-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12548218278385591311\" height=\"160\" width=\"348\">",
+      "height": 160,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR05029123381803352065",
+    "format": "Video",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR05029123381803352065?region=anywhere",
+    "start": "2026-04-15",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=5752026780&creativeId=805373595356&uiFeatures=12,54&adGroupId=203875215588&versionId=1&assets=%3DH4sIAAAAAAAAAONy4OLgeHz52REpATYuTo621ccnTuMSYObi5Lh3Y1LLaW4BFi5Ojkvffj7p5xDQ5OLkeLEKrICRi4OjfcHnu94CGgDkBpulQgAAAA&sig=ACiVB_x4JePndZjR9EZ31WcwkmmuN6VEhg&htmlParentId=fletch-render-3896911677853700226&responseCallback=fletchCallback3896911677853700226",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR04119090592841990145",
+    "format": "Text",
+    "last_seen": "2026-12-08",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR04119090592841990145?region=anywhere",
+    "start": "2026-03-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/9402106613095967748\" height=\"571\" width=\"348\">",
+      "height": 571,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR11017466265366167553",
+    "format": "Text",
+    "last_seen": "2026-12-08",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR11017466265366167553?region=anywhere",
+    "start": "2026-03-31",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/4362991756998730566\" height=\"279\" width=\"348\">",
+      "height": 279,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR00067631140613128193",
+    "format": "Text",
+    "last_seen": "2026-12-07",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR00067631140613128193?region=anywhere",
+    "start": "2026-04-07",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12113012324058219016\" height=\"200\" width=\"348\">",
+      "height": 200,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR00433974293135622145",
+    "format": "Text",
+    "last_seen": "2026-12-07",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR00433974293135622145?region=anywhere",
+    "start": "2026-04-15",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/4474130604695581495\" height=\"160\" width=\"348\">",
+      "height": 160,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR04024207962045153281",
+    "format": "Text",
+    "last_seen": "2026-12-07",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR04024207962045153281?region=anywhere",
+    "start": "2026-03-31",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3211839057310586002\" height=\"112\" width=\"360\">",
+      "height": 112,
+      "width": 360
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR01478557584163078145",
+    "format": "Image",
+    "last_seen": "2026-10-28",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR01478557584163078145?region=anywhere",
+    "start": "2026-03-31",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=5752026780&creativeId=802890094510&uiFeatures=12,54&adGroupId=194153003679&itemIds=1934479132766209769&assets=%3DH4sIAAAAAAAAAJNi51jTPL1zEhMATvBfHQkAAAA&sig=ACiVB_ynFF_qgFPRIAK9dHU_8ZyZQiz4Mg&htmlParentId=fletch-render-10460013291132975293&responseCallback=fletchCallback10460013291132975293",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR05102343022192885761",
+    "format": "Text",
+    "last_seen": "2026-10-08",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR05102343022192885761?region=anywhere",
+    "start": "2026-03-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/6326984593332280\" height=\"495\" width=\"348\">",
+      "height": 495,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR06509199486013669377",
+    "format": "Text",
+    "last_seen": "2026-09-29",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR06509199486013669377?region=anywhere",
+    "start": "2026-07-20",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14909076429779987932\" height=\"277\" width=\"357\">",
+      "height": 277,
+      "width": 357
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR08847016843118903297",
+    "format": "Text",
+    "last_seen": "2026-09-29",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR08847016843118903297?region=anywhere",
+    "start": "2026-07-20",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/159356874382121862\" height=\"321\" width=\"348\">",
+      "height": 321,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR07703684179417890817",
+    "format": "Text",
+    "last_seen": "2026-09-29",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR07703684179417890817?region=anywhere",
+    "start": "2026-09-01",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/6852555284310649358\" height=\"455\" width=\"348\">",
+      "height": 455,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR13939899177640132609",
+    "format": "Text",
+    "last_seen": "2026-09-29",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR13939899177640132609?region=anywhere",
+    "start": "2026-07-20",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/9467618440196901344\" height=\"495\" width=\"348\">",
+      "height": 495,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR06568829085374480385",
+    "advertiser_name": "Nestl\u00e9 USA, Inc.",
+    "creative_id": "CR13487843321296453633",
+    "format": "Text",
+    "last_seen": "2026-09-29",
+    "original_url": "https://adstransparency.google.com/advertiser/AR06568829085374480385/creative/CR13487843321296453633?region=anywhere",
+    "start": "2026-07-21",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/10764442595948231685\" height=\"336\" width=\"360\">",
+      "height": 336,
+      "width": 360
+     }
+    ]
+   }
+  ],
+  "continuation_token": "CgoAP7zmjXbY10QzEhDdC+1KVjvAhbxOt3wAAAAAGgn8+Gj2+EpTEa8=",
+  "country_code": "anywhere",
+  "total_ad_count": 84
+ }
+}

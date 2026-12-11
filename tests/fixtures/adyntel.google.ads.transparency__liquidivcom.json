@@ -1,0 +1,656 @@
+{
+ "endpoint_id": "adyntel.google.ads.transparency",
+ "params": {
+  "company_domain": "liquid-iv.com"
+ },
+ "status": 200,
+ "cost_usd": 0.011,
+ "call_id": "01a2663a07b77a769ac3932436f1e2da",
+ "body": {
+  "ads": [
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR06733092317223190529",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR06733092317223190529?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7554793881&creativeId=830126014769&uiFeatures=12,54&adGroupId=193475479429&overlay=%3DH4sIAAAAAAAAAN2SsUsjQRSHGVYlmaAOW3iDOY6HCLFxBZH0hxE0xHgYvWBhMexMbgfHHZ3MBtNFwU4kjY1wjXUQ4a7TRtHS6gQFQUSEg6ssBFuJByJ3-xdYPd77-H6PBy_v40QgGFcyFG4Zz8-ZOkxqJTlrVwvjgfa1YlbAMBTkaiQ5THlfvZN9mKlUpC-ZgpJ8oRNK-NZoVbcCckaGSzAt1-AL85eq-UWc4qLqG7lipQ7dIi7kdJixUBAWyjK0wkDO1GFBRzATWQ9KgV75Z11FGxjXikNZMBsIA5N1blg7zssP4a6arEZGuZ_wR_WiDcua5-vlkb-drI18i1iN5Tc7cB_jXLY9pkqCGT_4zHPMMvePM_Db2U38cvCxk2g0GrfXF1fnl4gcJOlBcghtIIp72_Pmzvbj0yEiWZp1OxOjpOm8RRfNM0QG6WAM2npYR6Sf9v-HzvZ_3Nwh4lI3xrr_3kIkTdMxqNXaQyRDMzHo6PQnImN07BV9wD2vgYoUaTFGekdnud049eZ_9kg3Ts4KxmFZG0HRMzTbzPX2AgAA&sig=ACiVB_zA0uNIpxKnu0kT4S5Gvk91S_g2WA&htmlParentId=fletch-render-13658741719950956771&responseCallback=fletchCallback13658741719950956771",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR16046802806396420097",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR16046802806396420097?region=anywhere",
+    "start": "2026-03-06",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12089795825254758105\" height=\"480\" width=\"348\">",
+      "height": 480,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR14886871949522239489",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR14886871949522239489?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7554793881&creativeId=830126014736&uiFeatures=12,54&adGroupId=193475476229&overlay=%3DH4sIAAAAAAAAAPNy5eLISE1MycnMSxWy5DJ3SczMqVTwqEwpSizJzM9TCC4tKMgvKlHQRRLzLc0pySzIyUwtOrROIbgkMzm72CuSizsltTi5KLMApETIi8vDOzW1AEmTa2JxpUJIRmaxQnhmXklqkY6CT2ZhaWaKgqdemN6hdQoeicUKkfmlCs75ZalFqSl6CsEZ-QUKfvnlXpJcbGWZxaVFOUL8XLw5YE26mWV6yfm5Xl-ZucQSU1IyQTYk5gSnJhYlZzimuCSWJArdYla6zjyL4zIz10FmjoaGhge3r9w4e51RYAOnxAZODcYmRgkufpD4hKl9X77vZhQwkzATYuUwEpjAjCx1ZcJRRgEVCRUsUj0fGhkFpCSkMKSOrtt87xGjgJCEEBZdT-auYRSQlpDGIrVmzSJGAXUJdSxSe45sYRQwkTCBS4lz8cENzBHwk_DDomkYeUuIl4sbKbkAAKfLnj21AgAA&sig=ACiVB_wfhtgfSqz5Qf60uPJyCTv7AkpZdQ&htmlParentId=fletch-render-17913252092904680364&responseCallback=fletchCallback17913252092904680364",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR10363929301279047681",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR10363929301279047681?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12254400490834496856\" height=\"276\" width=\"364\">",
+      "height": 276,
+      "width": 364
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR14884828644600971265",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR14884828644600971265?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3822063426159063647\" height=\"575\" width=\"348\">",
+      "height": 575,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR10592186643895025665",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR10592186643895025665?region=anywhere",
+    "start": "2026-03-06",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/9627144385770663254\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR13757171168421347329",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR13757171168421347329?region=anywhere",
+    "start": "2026-10-21",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/9347045614047056555\" height=\"200\" width=\"348\">",
+      "height": 200,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR01068701705647947777",
+    "format": "Video",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR01068701705647947777?region=anywhere",
+    "start": "2026-10-07",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/2263332148982309698\" height=\"93\" width=\"359\">",
+      "height": 93,
+      "width": 359
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR06404544224070467585",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR06404544224070467585?region=anywhere",
+    "start": "2026-09-03",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/15152489457997547763\" height=\"354\" width=\"348\">",
+      "height": 354,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR16828241560096210945",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR16828241560096210945?region=anywhere",
+    "start": "2026-10-06",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/253474755719000914\" height=\"425\" width=\"348\">",
+      "height": 425,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02596213206791749633",
+    "advertiser_name": "Hernan Slodowicz",
+    "creative_id": "CR02518786534266634241",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02596213206791749633/creative/CR02518786534266634241?region=anywhere",
+    "start": "2026-01-05",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/2359304275720786588\" height=\"273\" width=\"348\">",
+      "height": 273,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR13492186667104075777",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR13492186667104075777?region=anywhere",
+    "start": "2026-10-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14801996483283029481\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR09908190939975778305",
+    "format": "Image",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR09908190939975778305?region=anywhere",
+    "start": "2026-12-03",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7554793881&creativeId=833615595820&uiFeatures=12,54&adGroupId=199584202501&assets=%3DH4sIAAAAAAAAAAE3AMj_CiwKCQis7-XY8ggQAwoJCPK3-p77DBAFCgkI_6bo3q0EEAYKCQiEreH4uQwQARoHCJeplenoDDaQsmY3AAAA&sig=ACiVB_xE8psJ6bZvOqLnh_J56RZFnTWQew&htmlParentId=fletch-render-13843099015405847931&responseCallback=fletchCallback13843099015405847931",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR11235698295319822337",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR11235698295319822337?region=anywhere",
+    "start": "2026-03-07",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/8865484290123411966\" height=\"378\" width=\"348\">",
+      "height": 378,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR06030972950826450945",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR06030972950826450945?region=anywhere",
+    "start": "2026-09-10",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14699636051799652864\" height=\"445\" width=\"348\">",
+      "height": 445,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR10535019082997039105",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR10535019082997039105?region=anywhere",
+    "start": "2026-09-13",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/17127839495639158420\" height=\"277\" width=\"348\">",
+      "height": 277,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR01729484829319233537",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR01729484829319233537?region=anywhere",
+    "start": "2026-10-20",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/9547571980350592059\" height=\"311\" width=\"348\">",
+      "height": 311,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR12787394216141520897",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR12787394216141520897?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/8131785945795947466\" height=\"319\" width=\"348\">",
+      "height": 319,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR17759887036807905281",
+    "format": "Text",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR17759887036807905281?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/2507702819353722766\" height=\"425\" width=\"348\">",
+      "height": 425,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR10328081236483899393",
+    "format": "Image",
+    "last_seen": "2026-12-10",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR10328081236483899393?region=anywhere",
+    "start": "2026-12-03",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7554793881&creativeId=833615600575&uiFeatures=12,54&adGroupId=208320185251&assets=%3DH4sIAAAAAAAAAAFDALz_CkEKCAjL4JXbBRApCgkI_6bo3q0EEAYKCQjyt_qe-wwQBQoJCN-T5OOtBBAHCgkIlNj2_NAFEAEKCQiugOSmugwQAxTIgtBDAAAA&sig=ACiVB_yMU3CCcqOR2G2izCpc1CqHW2vr8w&htmlParentId=fletch-render-17402009221204143443&responseCallback=fletchCallback17402009221204143443",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR11464360945409589249",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR11464360945409589249?region=anywhere",
+    "start": "2026-10-06",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/13517686282563229361\" height=\"445\" width=\"348\">",
+      "height": 445,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR06671886353195597825",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR06671886353195597825?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/10002059238047412066\" height=\"496\" width=\"348\">",
+      "height": 496,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR16878863350316924929",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR16878863350316924929?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/4254092964699431014\" height=\"144\" width=\"365.5\">",
+      "height": 144,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR10817472350178508801",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR10817472350178508801?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/564751113550692818\" height=\"592\" width=\"348\">",
+      "height": 592,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR10226949943667458049",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR10226949943667458049?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/10820768270694626316\" height=\"286\" width=\"364\">",
+      "height": 286,
+      "width": 364
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR02962683189698494465",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR02962683189698494465?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14939991023410265211\" height=\"471\" width=\"348\">",
+      "height": 471,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR10620036895469469697",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR10620036895469469697?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/1640668674347345584\" height=\"445\" width=\"348\">",
+      "height": 445,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR03141434230999875585",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR03141434230999875585?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/17775622339323901190\" height=\"408\" width=\"348\">",
+      "height": 408,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR06634989491746504705",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR06634989491746504705?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/5675994382705196779\" height=\"283\" width=\"348\">",
+      "height": 283,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR14555526011593687041",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR14555526011593687041?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/5447245151548835496\" height=\"277\" width=\"348\">",
+      "height": 277,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR17966284061039132673",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR17966284061039132673?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7554793881&creativeId=830044105087&uiFeatures=12,54&adGroupId=129196285342&overlay=%3DH4sIAAAAAAAAAN2Sz08TQRTHszQ2zRBg2RhZQkyeDT-Shq5YIvHigVqKNEAbVyGgl2F3yo6dztSZ2Ya9mMqFG8FELyZeNeFAwsUD3jiZwMXEeDNw8OhfoBezxSCG_gUeZz7vfd_3-2ZKd1EqINhnlBPrFro5w4inpWCRJlCQlNdggW5ABXs1BVlwA9GAPFE66xLGiFSl56jbJ8qTtKGp4JZA9YLgYxrmiYZlyjWRUJARrIgQyqF2zhTm6bOQ-jDnLDmHe1AVEu4J5sMywTogEu5HvsSxnAMX7CiosFDBHViiGtcpV-A4TmkQJZtUhZJZfaiHtXWztOl4ol46TqJr2PdprISZS7D0gmm_gDW29pPpveSu8RgN5EPuMwKj4OImgUcN0AJyt0fS19tGyzzeC8xseCxUtEngrFxlbvwhZc6iuJXydRV3P2x3Q7la3TUiNPRv0HK1Sj2KGbhUk_RqUYo6FDBl0d_E8Xg3XMcyW5SEQLm9VTUORcp90AGBB3Q90FCkur22FRFKmBWYKdABVeASrAR3do0n6KobrsXvsnYebnJiJJ2e4U9FdCHQ0lwFpj2PKAWjUCGypjLQHu3ieoMRcDX1amocZmlVxyULQpKDxCjqzzPs1aAoqY8jyE3kpuzW1vveTDJfjA-rXYRvGG9SnxLoQyLVarVOj979OkyaYMOmYaO--Grn9fb3tz8Mc8gesq6kcuZOYtMYQL1n6GT_xao5Zo9dJttfDqhp2dY5OZc7-fzzm2EO28Od0Mcjw5yypy6j7VfHp4Y5aA92MrHVb07akx3Iy69d5qK92EHuf8lk9aDuC__3N4WGMuEpBAAA&sig=ACiVB_zi3AiMfsMf-pnDRBi_3_9ndpgwSA&htmlParentId=fletch-render-14390916713359435177&responseCallback=fletchCallback14390916713359435177",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR07742469005411090433",
+    "format": "Image",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR07742469005411090433?region=anywhere",
+    "start": "2026-10-09",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7554793881&creativeId=826954010613&uiFeatures=12,54&adGroupId=202311145153&itemIds=1253365092018057867&sig=ACiVB_yPOm6Olg9UTl8Qfj0NLSxxfFOOdA&htmlParentId=fletch-render-12903767851312798688&responseCallback=fletchCallback12903767851312798688",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR17513600417915731969",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR17513600417915731969?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/16309380050282228494\" height=\"442\" width=\"348\">",
+      "height": 442,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR09968909957791219713",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR09968909957791219713?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14194989421200139402\" height=\"228\" width=\"348\">",
+      "height": 228,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR05740441125039112193",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR05740441125039112193?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/13932847223176377823\" height=\"452\" width=\"348\">",
+      "height": 452,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR06685926566926483457",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR06685926566926483457?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/17639709255742856790\" height=\"553\" width=\"348\">",
+      "height": 553,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR02618226125364527105",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR02618226125364527105?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/5976614956999234820\" height=\"437\" width=\"348\">",
+      "height": 437,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR10822432247131406337",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR10822432247131406337?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/2410474427237594303\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR00139778207409766401",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR00139778207409766401?region=anywhere",
+    "start": "2026-10-06",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/16239362265862657110\" height=\"217\" width=\"348\">",
+      "height": 217,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR02879032199028408321",
+    "advertiser_name": "The Liv Group Inc.",
+    "creative_id": "CR16296824225769979905",
+    "format": "Text",
+    "last_seen": "2026-12-09",
+    "original_url": "https://adstransparency.google.com/advertiser/AR02879032199028408321/creative/CR16296824225769979905?region=anywhere",
+    "start": "2026-10-30",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/18200112964158691362\" height=\"277\" width=\"348\">",
+      "height": 277,
+      "width": 348
+     }
+    ]
+   }
+  ],
+  "continuation_token": "CgoAP7zmdyngNH3/EhDD/0kcFaaE5n+cslIAAAAAGgn8+GJP+Diyf6U=",
+  "country_code": "anywhere",
+  "total_ad_count": 2000
+ }
+}

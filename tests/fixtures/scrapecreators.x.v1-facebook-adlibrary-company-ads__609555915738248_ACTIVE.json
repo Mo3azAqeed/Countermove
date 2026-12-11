@@ -1,0 +1,3053 @@
+{
+ "endpoint_id": "scrapecreators.x.v1-facebook-adlibrary-company-ads",
+ "params": {
+  "pageId": "609555915738248",
+  "status": "ACTIVE"
+ },
+ "status": 200,
+ "cost_usd": 0.00188,
+ "call_id": "01a2663947fc7738b3fb9c93bb16f752",
+ "body": {
+  "success": true,
+  "credits_remaining": 1560160,
+  "credits_charged": 1,
+  "results": [
+   {
+    "ad_archive_id": "3017664878594770",
+    "collation_count": 1,
+    "collation_id": "1163583096019774",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/910541181_1147263711334422_4148001840067478310_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JJdryZhW6hwQ7kNvwGmu_uJ&_nc_oc=Ado7vHGlWf-UJs4dcDusTHY79bfv5bbU0wbZNzCIkeI0oqdSAyHxErlgaud37KwStwU&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQW-7A5o2Cepyp75x9UDh6bWJEbwC6_KWMhUUDJ-los4Yw&oe=6B22228F",
+     "event": null,
+     "caption": "liquid-iv.com",
+     "cta_text": "Learn more",
+     "cards": [
+      {
+       "body": "We don\u2019t have a distillery. We have hydration science. Find your flavor and hydrate faster than water alone.",
+       "cta_type": "LEARN_MORE",
+       "caption": "",
+       "link_description": "Scientifically Formulated",
+       "link_url": "https://www.liquid-iv.com/collections/all",
+       "title": "America's Taking Notice",
+       "cta_text": "Learn More",
+       "video_hd_url": null,
+       "video_preview_image_url": null,
+       "video_sd_url": null,
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/916306069_1152058087476129_1024194093620524092_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=P9UrpsDIQYEQ7kNvwHeNEd2&_nc_oc=AdqfBPkTpll1yGcT_RNCGrqCyQVfHsp0-JY6kTgZqUr26_GXyc9oWExT28NNhzBHW0c&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWvgp5bJJUmC5ArUR52mXs5etwuP_mY3qwXlP9Rykbbtw&oe=6B21F10E",
+       "resized_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/910540487_1019576104497216_3512214694365772892_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yuGLCk7WMJwQ7kNvwFI_z5N&_nc_oc=Adr2oFmqN4j1gIbNFyrmOkho8v8rc98CjMF9J2OzWrlaRIR3zXH8ZTsqG0GSn9W9Vqw&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVtV9zMnq6xREraIpaIgeP6IevCKRPiQko_GGPLAM8OsQ&oe=6B221C4D",
+       "watermarked_resized_image_url": ""
+      },
+      {
+       "body": "We don\u2019t have a distillery. We have hydration science. Find your flavor and hydrate faster than water alone.",
+       "cta_type": "LEARN_MORE",
+       "caption": "",
+       "link_description": "Scientifically Formulated",
+       "link_url": "https://www.liquid-iv.com/collections/all",
+       "title": "America's Taking Notice",
+       "cta_text": "Learn More",
+       "video_hd_url": null,
+       "video_preview_image_url": null,
+       "video_sd_url": null,
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/912889669_1677245427379923_4016340013651307554_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DsLFUl0RE5kQ7kNvwGxEcya&_nc_oc=AdrcKqPomZd_ODUJZ-nhuhv9tfy_ZIdBjpibEaN8pqOk96LHE7AXCT4BI_pnwNcYOO8&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQV-ivuXG1dtxv78UayYZiBId-WqB1joaPdLk4w8PsKfQA&oe=6B21F32C",
+       "resized_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/912638644_40356721920638039_8880637631939825230_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=7tl5G66CqmkQ7kNvwHYT0Ry&_nc_oc=Ados4pedGeFUizl4A2IwyBNwVNuUGrgxmSMCnGYM4pxZTDLsZkTHUa_QJa2VPW0loI4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXAa6xwrFbEt1DZ6VKA7yg8ryooCBuYJ29vkBPYfzLH5Q&oe=6B22094C",
+       "watermarked_resized_image_url": ""
+      }
+     ],
+     "body": {
+      "text": "We don\u2019t have a distillery. We have hydration science. Find your flavor and hydrate faster than water alone."
+     },
+     "cta_type": "LEARN_MORE",
+     "display_format": "DCO",
+     "link_description": "Scientifically Formulated",
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "America's Taking Notice",
+     "videos": [],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=3017664878594770",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "3667150766767495",
+    "collation_count": 1,
+    "collation_id": "1774010000371610",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/873855957_2102193880417424_1717980379301361702_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=VKgF5C-Tb0AQ7kNvwGP8qPI&_nc_oc=AdpCnIKUTlBkCNKCAGWeezpWOS-P5hFSNPXdyRN5F37mqJuWLQqpwAiN94IZkk5oXd8&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWg_7B5v-FIdy2azMgD8UNaMLBF9Bzi5cRGC4kDHis32Q&oe=6B220282",
+     "event": null,
+     "caption": "liquid-iv.com",
+     "cta_text": "Learn more",
+     "cards": [
+      {
+       "body": "High heat. High stakes. Hottest job at McLaren? Pass the stick. Liquid I.V.\u00ae Sugar-Free helps you stay hydrated. Shop now.",
+       "cta_type": "LEARN_MORE",
+       "caption": "",
+       "link_description": " ",
+       "link_url": "https://www.liquid-iv.com/collections/sugar-free?pbk=cmv73itrg0001jp06pvwe778d",
+       "title": null,
+       "cta_text": "Learn More",
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNBbD6FoKJJDGnueuBYqs4C8E6wrv6n6770Xelx1jsjH9Cl9kuQCoFNPo2Qf5kRtliqQQWWJHjwjITJ5Vp1GlFCRe5njma01VJ2WeE5Cr6_bA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=Na-8ckmL00IQ7kNvwF2FN_H&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NDEyNjIzNDA3NTY1MTcsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=384ab224d66dd21b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BNjFGQzcwNzFBOEM0NTgyQjc0MTdDNzcwQkZGNTJCRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0I3RTk0RTE2RUU0RDQ1Q0U5ODNCODk3Q0RDMUE0REU0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbK0MqdwbSPBRUCKAJDMywXQEL3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyedGS8LACqV3b0ruUmSVDOH8-fWSGVjLCpxiDsfll8po-kAw_GvJce94kezHLrvdL5fvOqTNFQUbiyF4YZ3-CYRv4Qo1Aw-j3Rl-48vaDm1vjv1wFNNa1a6FXs&oh=00_AQV9hW4KrGc1c6nIQjlW4l1EEGuKbz8psQgPJWqUGINEDA&oe=6B21F681",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/870866922_2156508899075410_6340193350939984953_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=XVYEy4CjY5YQ7kNvwEX6CLS&_nc_oc=AdrFKMpqRxRu55nx9gnpFv3kn-3wa05MUQnNu4Rz-1SvCeuoGRn1HOznwom7bxG2KLE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXjQGaCNo_HcMQclr8IMeeebWSCAEpb27IeOsdl56G-Cw&oe=6B21FB01",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOEULJy_D9HJ9Lh2h-HNo_xGRw5JTh-ozx6J6p7SjPj3Kdf1lE2AGMHYPlmPS-75fDzES5IffIKalIHM3zH52y-T41Tdc3IkURUng-1HA.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=DrbgiMN6dWEQ7kNvwGTP7NC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQ0MTI2MjM0MDc1NjUxNywiYXNzZXRfYWdlX2RheXMiOjQxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5CqkrbjXbcULiqo8xEM8NC10WrdqBRQhNcq2mpOzUolqN70jjehg5NAlM8uR5LiKCFVAw7R9gih1lOgV3zzwooz_3MoB17ZLc-HiTexBLgz1aKSHQXq2yr0jOQ&oh=00_AQWm5YdrXzGOIbf63_Er-UnXJFZim32H0GAHZcyap-Eh-w&oe=6B221365",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      },
+      {
+       "body": "High heat. High stakes. Hottest job at McLaren? Pass the stick. Liquid I.V.\u00ae Sugar-Free helps you stay hydrated. Shop now.",
+       "cta_type": "LEARN_MORE",
+       "caption": "",
+       "link_description": " ",
+       "link_url": "https://www.liquid-iv.com/collections/sugar-free?pbk=cmv73itrg0001jp06pvwe778d",
+       "title": null,
+       "cta_text": "Learn More",
+       "video_hd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQM0h5KlDbUvMwVWdCTYsbme2BuFHY7fwfFDVkAlrKKRavorimkI5Ii-IW_WY0XqsMKQGpf7uAuWeHhu_CZYcPb2PLK5ThMIf76fZ3cSI83MLQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=fAFdA-UfZWwQ7kNvwH-s-3b&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MzUwNjE2NzQ1MDMwNzYsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d3c0f59f15e7f3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NjE0RkRERUJGNjQ0ODdEOEZCRjE0QTRDODQ2NDA2MF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM2MzBEQ0VBNzMyNzQ4NjE4RjBBODAxNzE2NTMwQzY4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIrv_z0r7CBhUCKAJDMywXQEL3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwqqT-lFPevCgTdwnJbsW8wDsJx39UxyUJhHHwKjBnm-ClnovYt62YMWWU7LZ0BV1Dq2E6YARApf9Df5p7bnTGqpupfp5jGzXlvpDiVHETv6go0VZyVabqhSMeU&oh=00_AQXkYA5SNWUAoGvIUpwi8OUibaCih8hXVSlqb6BmMRQvgA&oe=6B221B6B",
+       "video_preview_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/870484375_1654535629586551_1156203223193780640_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=56KdJbKvJyYQ7kNvwH91NkT&_nc_oc=AdrZZuwL5mnjwlNTQr97wstkU5u0rJG3PWLolrhxP7OVuxYmDU84XK9wWHeCny6id1U&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQW8nP3ks_V-Jy4NH0z1abfLjo4UuqmLWdabcb_jtVY69A&oe=6B220E8E",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQN5S1-dI879Io9EkjXDLkJbCpVjVLSVuYinsFQk8iD5_Oe4itywhFS2f10kOkcMssVbzhmOEZN0mEyMfTTecX8sUsMOOwFIQUXfN2TigA.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=ADhIH0ba1-cQ7kNvwG5WvsL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTgzNTA2MTY3NDUwMzA3NiwiYXNzZXRfYWdlX2RheXMiOjQxLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MzcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3cp62s_IdtKa-Odbo72aq5FwxCMr5-S6rijzLdqSmRM2qwVs_6Wo3FuPY7X2t3ZR-Txnb-4a7l4b7LRFlFaX5uhfRpx14Wv_GbezRgiLV7luMF9jAwKAdN87WQ&oh=00_AQUEHKW1fWXJr_Z808-YyeIUbwi9Nb2CwqGk7HSZONcX3A&oe=6B220AB6",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      }
+     ],
+     "body": {
+      "text": "High heat. High stakes. Hottest job at McLaren? Pass the stick. Liquid I.V.\u00ae Sugar-Free helps you stay hydrated. Shop now."
+     },
+     "cta_type": "LEARN_MORE",
+     "display_format": "DCO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/sugar-free?pbk=cmv73itrg0001jp06pvwe778d",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Sugar-Free | Liquid I.V.",
+     "videos": [],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=3667150766767495",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1956107668888724",
+    "collation_count": 1,
+    "collation_id": "1438897629287428",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/870101804_1771863934096373_8463583312472747233_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5HkXmXBKSZ0Q7kNvwHVBWd2&_nc_oc=AdqmHN0XSMPmbOOekV1guccNDAi0uvR3iJFgkNVppWXxh5VilD8jkfpbt-IMdhWh6ww&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUKc2Esz3c_u04XUWKogoSN5_Hd5bBlC7Nj6Ggb5Wpf1Q&oe=6B22086F",
+     "event": null,
+     "caption": "liquid-iv.com",
+     "cta_text": "Learn more",
+     "cards": [
+      {
+       "body": "Fuel your thirst for more with Liquid I.V.\u00ae Sugar-Free, clinically proven to hydrate faster than water alone.",
+       "cta_type": "LEARN_MORE",
+       "caption": "",
+       "link_description": " ",
+       "link_url": "https://www.liquid-iv.com/collections/sugar-free?pbk=cmv73itrg0001jp06pvwe778d",
+       "title": null,
+       "cta_text": "Learn More",
+       "video_hd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNdR5Lh8GZ8apoBrdz5w5mXKM_QSFTIHXVJzyG3Cv1QT9upmyBdR9u1MwIMLV4YTEzrXWm37g_k4uvwMuZb8oLmWkMNFxIq2u5-OfGaa0gk9A.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=89NwDiUdr94Q7kNvwGLW-JF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyOTI2MjY2NjI0MzM0OTUzNywiYXNzZXRfYWdlX2RheXMiOjQxLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e3dc1469966bb9a6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82QzU3QzEwNkE3NzA0MzVGQjAzNjMyMDYyQ0MyQUIyMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MzMjFEODhBQkMzOTQ1MEM4NUREQ0ZDNUI4NzAxMTYzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC8OyprY_7ZxUCKAJDMywXQD4HrhR64UgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U815EWpm1Y91NatrEK1NnhrAmvnEMCuvZhFQRXr_vbN_DRR9mnYD7vDaU5INRf_5eyvmmNTdqhGIVMmCw_LIE9aklfnlp3EtUiCIQ1pKuLMorQd0--M7FHg5crs&oh=00_AQWwFZjjYMcgrMH3FZgeRxkz50KxSa-gaJjzvNONFo1lUQ&oe=6B21EF67",
+       "video_preview_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/871688506_1451586848032247_5433819580668689990_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qq1uQtwkwWMQ7kNvwHtEavx&_nc_oc=AdqTH0xJaHqY8rVq_UMyIqcQZO7RgHerRK2_U34QIxrE7LOQKM0jxdluwr9Tuj6fiFU&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQV3m0WqiEGbzbuDykZyH3ddK-j11SShO8T-1QegHYHMfg&oe=6B21F3C9",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMwXzQCIXc76qfb4ol-CaqD7z6pfsmrAilFMFl8PJRUEKLQuHdp5jR6v7xPwl39A1J3kO7RHlz3hTJqqLafZfdC7rGyOV_b-exWslK-gA.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=QBIxfqBAFrYQ7kNvwHEjbtn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNjQwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjkyNjI2NjYyNDMzNDk1MzcsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwyhP8Y_DOBVryFOQ_kzP1pPndnKAnYWAqpFaoz94TN2aeKY_OFbQLXg6Qx5q7ymgaUBMRiHidcfcS6jLN2TTJ0Nc7UZ1rwlKh0fOpuRdU6Sb2ukxzO6fVRC4ec&oh=00_AQVxgJ5jAZUaCMkkcZ9N6qTbdTYGD7XuUC-mUWMEwjMlxA&oe=6B21F09A",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      },
+      {
+       "body": "Fuel your thirst for more with Liquid I.V.\u00ae Sugar-Free, clinically proven to hydrate faster than water alone.",
+       "cta_type": "LEARN_MORE",
+       "caption": "",
+       "link_description": " ",
+       "link_url": "https://www.liquid-iv.com/collections/sugar-free?pbk=cmv73itrg0001jp06pvwe778d",
+       "title": null,
+       "cta_text": "Learn More",
+       "video_hd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPQCaC1--lzzdbh-KaOgS-Tb_rBf5IinELpLRzW56tF8OwNJwpqgy7YKO-wYr1iUreeQ08Ee7xhC0LRGVkG3JldqAD78SRWXZqp0SVBzkOLBQ.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=JYU7Zib2kzAQ7kNvwF-xAnG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MDIwOTU3OTc0OTQ0NDAsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=88c2b78379eee42a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EQzAzMEEyNjA1Mjk0OEJGQUY0N0NBNkY2NUUyRDk3Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QzQzk3NDE1OUVGOTRCNjk5OEI4MDAxNkZGQ0Y3Rjk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQiuP947-zBhUCKAJDMywXQD4SLQ5WBBkYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzvDk4a-_DgPQEtYlqNHyn3A5UEBlnB9xcTjx98YR8N4u-l9BriiT1kxiFsX9SDSt2l1b0byU5uEkF66LV9QshEvA8vxl-73UUbn5N7O93vTRAlv73-H33KC6_8&oh=00_AQXOFI1f94hlaPZh1tclAevE_Yc0EuLkkcFld6w3e-Vsnw&oe=6B21EE57",
+       "video_preview_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/870973071_1810913073142688_2820829459432029980_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NRjLWsihpWsQ7kNvwGn-qAA&_nc_oc=AdoT72FBcbSOW1MwfdBREkWhTT0GLCVOGjt-BUQtYmwcKjlcksnPHBaYyBCLc2E82FM&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXVXTrTSM2tEEQwIjWK3eNM95DFUXcPGvKd-Yl7hHMGjQ&oe=6B2214AE",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMsQEJY7V8EiMzlFIcUTvyWxzw7V6HqxqPxcHGPXtpI143m2mL2n06b57S1bua2Oq2_26Q5wCmGsSfHZmzPBRBHqiSy2L9bbyv9uxxvqg.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=as-AJxrwL6oQ7kNvwH15GkF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTgwMjA5NTc5NzQ5NDQ0MCwiYXNzZXRfYWdlX2RheXMiOjQxLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-Z4Sh1_jcp_BOWXr9Thsy2PbqBT6K8xrGKjCSrg46oBJmIghDgQJGznf7TQXkwdTU60CcZ5CNWBieM_sU7Ss3i1WsivUeOxKOV6yLTh1XsIuVwY7sfPsYT9f8o&oh=00_AQXMOKAmzkbVvFCVrSfYaJqnQS5I4B99pvu-oiQMe56ddQ&oe=6B2222CA",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      },
+      {
+       "body": "Fuel your thirst for more with Liquid I.V.\u00ae Sugar-Free, clinically proven to hydrate faster than water alone.",
+       "cta_type": "LEARN_MORE",
+       "caption": "",
+       "link_description": " ",
+       "link_url": "https://www.liquid-iv.com/collections/sugar-free?pbk=cmv73itrg0001jp06pvwe778d",
+       "title": null,
+       "cta_text": "Learn More",
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrHSSW4D3DrYutaNqLoYomlgxLgxM6MNOV4cawlthRbar0gdyU1owaqkUjmYPoZ79j4CHc0mSZPk3MYYjTfvX5xXPfyKFrQwJ37ceGLLWVyQ.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=I4ChhYCTpp4Q7kNvwFLEz9p&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MTA1ODIyOTA3OTY4ODksImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=87485443fb3042e6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85MjdGRjg0REE5REI0REYyQkE2Qjg4RjRFMDkwQzg1NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IwRkI2NjVGRjFBODQzMkI5RjMxMzBGMDlEMjA5NUNDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACayxfSF2bqBBRUCKAJDMywXQD4SLQ5WBBkYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-1S5pgNGBuLUb5V6lucuak9qIeKgAfgqlLHJV1owm2sLVoadcuv3ncddz4p55jG-17eFEcnFyOJfA44HWcviuiR0wRZGhrowax2-dUDH6FwfCCuOKu1rNifUnw&oh=00_AQU7Q9NlDcZxOvY8L986xdAWyjPVkLPVhHXnpvLoASWlWg&oe=6B2215C0",
+       "video_preview_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/863694692_2901534756873686_2044412484495782011_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xTVRpuZD_jMQ7kNvwEpJGxd&_nc_oc=AdoiJRl2ugFeK-uPrYTIdVeOUd3wcFQc9R-xfKQHf_RRv39CGRgbx9XfrzKdJP2JYTk&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXGnWOGVnEWGJHsK274CI3gj1zSTkUmx4VXDOL92y4v5g&oe=6B220913",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMcHmwCcEbjeBAmZS6Q7E7LHm0yJrxZKlO67u73yJTe9N3L4EIOrQw0_LneFJg0KFa9HINeLY0A8VZ7RL_9Eemiui1iVK1JxKRrUghVeQ.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=XZXdEAOq1cYQ7kNvwFEDpCw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQxMDU4MjI5MDc5Njg4OSwiYXNzZXRfYWdlX2RheXMiOjQxLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4xEIgSc3ieaG2gHxL1kMVIshUBHWnVI5pGJikopUX_9nfsp-5NW9QQMYkkjjQxYOKBJKWkfaikDHYolfDdse8EBicpQC4yAOB2THacQCXgRNHVXZkIl0700Q6E&oh=00_AQWwy3DTBt5e9oX7KNUL1xWN75gtrX-dXACKQQ1MUPQ3GA&oe=6B21FB95",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      }
+     ],
+     "body": {
+      "text": "Fuel your thirst for more with Liquid I.V.\u00ae Sugar-Free, clinically proven to hydrate faster than water alone."
+     },
+     "cta_type": "LEARN_MORE",
+     "display_format": "DCO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/sugar-free?pbk=cmv73itrg0001jp06pvwe778d",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Sugar-Free | Liquid I.V.",
+     "videos": [],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1956107668888724",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1770256157413079",
+    "collation_count": 3,
+    "collation_id": "1591816309635160",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/929595000_1510031111007134_1288340624021290508_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=c9cTh8C2VjMQ7kNvwH2IWzM&_nc_oc=Adr7TBgFbpZ4pVQKk4q1eMWY_xr23bFlSoNQjJHRHYJPMgQ93yVWid4AtWZE77UwtSU&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXghUEXSfFDTOJDcpx_U2lki-wPKnH9G3tK2JbP-JdBkg&oe=6B2224E7",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Subscribe",
+     "cards": [],
+     "body": {
+      "text": "Subscribe and save for 30% off every hydrating order, plus unlock exclusive perks, early access and surprise gifts."
+     },
+     "cta_type": "SUBSCRIBE",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/pages/subscriptions",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "30% Off Hydration on Repeat",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjy7-1066ITRGMFypLExjbETklDqgzwWsXUs-BCgNqQS7jdb9-j8VWZg_9JWeAz1UudNJg1wNBN2wXqGQdP3a8Xesi2XYTfyYruVXr-4I7xA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=8AZuGS1eJHkQ7kNvwHRfOsJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NTEzNDk5ODI3MzgyNjQsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=233960cf541c684f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OUQzQjI3QzQ0QzE0MEQyQUNDNDk4QjNEOTQ1RDEwQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNGQjE5NDFFRUNCMzQyMEE4MkE0RjU0QjNERUMwMjQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaw3Zuh4PLJBhUCKAJDMywXQDEAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9eLTr53OGIB1GKG5CQFUd93l86hRQ6wuo1Pi24ZIYo7pVgLmjOUT3afUmddpBJpyTgvPXDvOUen6g2hpo4BTUC8XIWnfdO9bP_E9WI9vGB_mM_unAzDn7EK2QQ&oh=00_AQUFEATCkMNU6CaDTBBJcBAmqIznGCLcj7qZY0kZ6zVHUA&oe=6B220EB7",
+       "video_preview_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/930283826_2280956999154381_6143651326310497512_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jd-7CWl0GZUQ7kNvwEY1Tf-&_nc_oc=AdqDuzMwQG_3rwUBTHXcLkc1h-eAijtl2j4hkBo6fmXHWknOWimYMQxGfcg9gOgMpfM&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUFNVD9ELT_jWi9hypqqWx8wNY8wC_TevUfIgeCmlt5eA&oe=6B220023",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNUcyZHGcqf_qxQIaESj9u2yRaivPmYGsSmV7g6COZsgokaZ0qZ5i29ChyYvhynVPyv3vjkAUs0qmWfH6K-gRb3kGCo2ZB3FrSZ_sl9Mg.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=F-seaKnHq5YQ7kNvwEq4PQd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg1MTM0OTk4MjczODI2NCwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzaTSe4v7XLKFJET8-ofBI1r__rTebe9HKpmZsf24DAcWklG2P7k7PPAwRqfris3-fhKPN57DdOMpaEeAZpkCJio7E8-H0pFuxKBrGVwC_Z-BE8zBrlz6N7XdlI&oh=00_AQX0i7NKsdiZjYYvKPfVQF_g0CegMrVS-C5kPRhtJ3vI1g&oe=6B22263A",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1770256157413079",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1477002384562251",
+    "collation_count": null,
+    "collation_id": "1591816309635160",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/931301862_1668886401276552_4044327686902880817_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TMuLFSQMIxMQ7kNvwEB4Lp9&_nc_oc=AdqVyYOhPX8yzvD57rd5fRbuAo7UdUYPohwwiL9tab-z5fehd7aXYFxbVFIHqu0xk-Y&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVv956G4ZqCzsuEOtEZevEasD4S0krgnHyMJUBxuDUCBw&oe=6B21FB99",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Subscribe",
+     "cards": [],
+     "body": {
+      "text": "Subscribe and save for 30% off every hydrating order, plus unlock exclusive perks, early access and surprise gifts."
+     },
+     "cta_type": "SUBSCRIBE",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/pages/subscriptions",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "30% Off Hydration on Repeat",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjy7-1066ITRGMFypLExjbETklDqgzwWsXUs-BCgNqQS7jdb9-j8VWZg_9JWeAz1UudNJg1wNBN2wXqGQdP3a8Xesi2XYTfyYruVXr-4I7xA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=8AZuGS1eJHkQ7kNvwHRfOsJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NTEzNDk5ODI3MzgyNjQsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=233960cf541c684f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OUQzQjI3QzQ0QzE0MEQyQUNDNDk4QjNEOTQ1RDEwQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNGQjE5NDFFRUNCMzQyMEE4MkE0RjU0QjNERUMwMjQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaw3Zuh4PLJBhUCKAJDMywXQDEAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3g6PjEGqQRSVFtt4UQqUAIzCsXYQkalJqkbfbhqLSmdP_TFzne-7yTHkQwmgJF2dUzGitc0VRR5Xqy7qyMK97vlzfxLmW9wzgUCdPblHIgAHG3dTYlMJ0s0kJI&oh=00_AQU2f81PMbO_397yBexGwMcdJDdjvSXHj3vhjLJojk0zCw&oe=6B220EB7",
+       "video_preview_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/932510206_2354456595348142_7098559770372563651_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Q8QwUyCvT8YQ7kNvwHnSff_&_nc_oc=AdphwpD9LLv-ERWN60f7xwBNRWHPhcVItOvXY325YxdyoQhTbb02AHY_x7L3_NIqsHk&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWArPhKxC9W0rXn0T3efdQRYOjQzejIZ1hjq233s4fBiA&oe=6B21FC5E",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNUcyZHGcqf_qxQIaESj9u2yRaivPmYGsSmV7g6COZsgokaZ0qZ5i29ChyYvhynVPyv3vjkAUs0qmWfH6K-gRb3kGCo2ZB3FrSZ_sl9Mg.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=F-seaKnHq5YQ7kNvwEq4PQd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg1MTM0OTk4MjczODI2NCwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyEBbZGjybvTLGJsMR_DNEcRHVwZI09wJ_m7xNxZrKfxgGSNK_W437oKxB-CIf2a0Row_1tNgdJiQoyOvhaN7JjG58uciBY9N2Lp6CwRs_AhURXXByglU-UzCn4&oh=00_AQWU8GQPDr9tuyUUvf4c6oAVg3AEBxH8SSxdC7mnOkC9mQ&oe=6B22263A",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1477002384562251",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1784334979342065",
+    "collation_count": null,
+    "collation_id": "1591816309635160",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/928291600_1137332968906928_3261113855516528017_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AmO8CnKfQ0wQ7kNvwGbXaci&_nc_oc=Adr1_O7LkzHP9qPg49HLsIwpceGJupe9TQGfBkavBRNvGf0BnA1kjQpCb4Cg_DrcQuA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXok7bwY9iuHGg-3BUO5DD4F6TL5xTwBnKaTiZxCN15dw&oe=6B220CA2",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Subscribe",
+     "cards": [],
+     "body": {
+      "text": "Subscribe and save for 30% off every hydrating order, plus unlock exclusive perks, early access and surprise gifts."
+     },
+     "cta_type": "SUBSCRIBE",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/pages/subscriptions",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "30% Off Hydration on Repeat",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjy7-1066ITRGMFypLExjbETklDqgzwWsXUs-BCgNqQS7jdb9-j8VWZg_9JWeAz1UudNJg1wNBN2wXqGQdP3a8Xesi2XYTfyYruVXr-4I7xA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=8AZuGS1eJHkQ7kNvwHRfOsJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NTEzNDk5ODI3MzgyNjQsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=233960cf541c684f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OUQzQjI3QzQ0QzE0MEQyQUNDNDk4QjNEOTQ1RDEwQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNGQjE5NDFFRUNCMzQyMEE4MkE0RjU0QjNERUMwMjQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaw3Zuh4PLJBhUCKAJDMywXQDEAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8lT3pxs0hE7NgrhMAlRuEzUggJtkXzAMTLR7PwxEs5H7f6SdFNyQqUNHEQF3CR3p1Y2-hkTXhSMbvfvLJnRd12Il1Z7PB4G1etBJdlIVXXVp1OKN2KFrV6J2Xs&oh=00_AQXLSG5Hq67N-rtPHndx-IQ6kXMyDskGv5-QBHhC9AwOGg&oe=6B220EB7",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/937048427_2058185101804946_4275157537466813936_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FVcvzapYxQ8Q7kNvwGgGj88&_nc_oc=AdqBCriYFKCrhR8sfzTwHIRmxMEptS3d1k-40FFTF5I-VmMG2e3ZvuE-3UaFooZFhhU&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQW52p3oY4sAq3JtVcratb6vcJGR-73W7Fs2ARiQS4lQAg&oe=6B220B80",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQNUcyZHGcqf_qxQIaESj9u2yRaivPmYGsSmV7g6COZsgokaZ0qZ5i29ChyYvhynVPyv3vjkAUs0qmWfH6K-gRb3kGCo2ZB3FrSZ_sl9Mg.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=F-seaKnHq5YQ7kNvwEq4PQd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg1MTM0OTk4MjczODI2NCwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw5n4WofJxcl4v67PbfYZOIT-oT5F3i0x8EaNSL4ewoKrzXO-kXcwoMqraux0nxh3_e3XesUshTD7B5O6UgxyIFd6UOCmcivCCXdEYfgxQCq7nBq7B3ZEI-GgO4&oh=00_AQXR_drAXx36Kj6y-ow6cGKj0_4dQzH9d79Fr-SDcwVNWg&oe=6B22263A",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1784334979342065",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "29440380245592648",
+    "collation_count": 1,
+    "collation_id": "1563809045028943",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/834962815_1111909848191607_92636551937954076_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mOea07acr9kQ7kNvwFMSZYf&_nc_oc=Adrl9YIxbXxmy5c3ePAU8MxeGHSe2Fx7smOnsE2M218tiRb08az_LJ1AM30DURXlxTI&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQU3192sADe8eqp90j9h4VhTT67Ylul9QZOziFttuoheXA&oe=6B21FB76",
+     "event": null,
+     "caption": "liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [
+      {
+       "body": "Hydrate the holidays with a *FREE mug when you pick up the NEW Limited Edition Cozy Caramel Bundle before it's gone.",
+       "cta_type": "SHOP_NOW",
+       "caption": "",
+       "link_description": "Limited time only. Online Exclusive",
+       "link_url": "https://www.liquid-iv.com/products/limited-edition-cozy-caramel-holiday-series-bundle-with-mug",
+       "title": "FREE* Limited Edition Mug",
+       "cta_text": "Shop Now",
+       "video_hd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPwA7E5-TN_UiNzXsKoNDpdV5Z2V6UXBIxh74JdlGJTnubEBsds4s9SBpjclJn-tYr_LaY_sXjpxT_ots8hyAy5neU5HYHFxMhZhcA2o33d7w.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=doIIG2XgCqgQ7kNvwE-EBlo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwODIxMTk0ODgwNTcwOTYsImFzc2V0X2FnZV9kYXlzIjo2NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=84307883eb0e9f54&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FM0E1MDIxMDY5MDA0REJEOUEzNEJEMDQ4OENDQTBBMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U3RERCOUYyRUNCQjRCM0RCOUY4RUFGNUU1NzYxM0IyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQvIW70ovsAxUCKAJDMywXQBgp--dsi0QYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9qUgiSFXO8mOrRsw1mwQYAoWlEQxFlNYwh3CnG3pTVcZnEfzXdtHm82IFPRwsxHUO6AI45lIF8zp3pQCwqhLazcKXAedOLuC62n0Ov1BBuF7vosVZXI8TONfWg&oh=00_AQUAs2OwvYduJPXjHZANszH8SIEeV7UqGRSi0egO4cQ51A&oe=6B22075A",
+       "video_preview_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/838682405_1781114926142391_2295935717777102446_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ujUngNryPS8Q7kNvwHNtkvz&_nc_oc=Adq7IOjUlvV4I3FrT_-YIj2P8onH5bYK44e0k669Vq5reZ6W7aMZa8pksluXUbxgKMo&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWAmUloBmT6MdKxlXY7_VdhjZ8I5bPYZMK9MDnMrkV6Rg&oe=6B2223DC",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOFT8LUYTzx0acXiHnNHjGi0_MlJhoHZ3oZIMG1_4PkAzYzXJ8Bmkc7-g8NcUcKNdMymScFtCNYQrJxA7gi70db2eJLWoLwn-lpdqlydQ.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=3tpbmDVuljQQ7kNvwF0SUnG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA4MjExOTQ4ODA1NzA5NiwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7uPtOUdJR-J5t9FBR89aj61aUZv3pclQG9FE-aIoetMyikVZpDx_Ee-xFCPVLgEaWSRUm0_ZKp1zoEr7KvUwXzKxLmBU0xlObkbmQeowSlm1bIE2eL7MG7z-cQ&oh=00_AQVEJIgqfPIjyjRREh_4n9Q7pJBX9V-Hm4SxLlepp1Wo0w&oe=6B220430",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      },
+      {
+       "body": "Hydrate the holidays with a *FREE mug when you pick up the NEW Limited Edition Cozy Caramel Bundle before it's gone.",
+       "cta_type": "SHOP_NOW",
+       "caption": "",
+       "link_description": "Limited time only. Online Exclusive",
+       "link_url": "https://www.liquid-iv.com/products/limited-edition-cozy-caramel-holiday-series-bundle-with-mug",
+       "title": "FREE* Limited Edition Mug",
+       "cta_text": "Shop Now",
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP8TYah_I_9UKc1hMcmAnsuB6mYHbM2fauFF5vyF2gjUC7UJsaaiG7Gg2YJQ5FJINojLysjF7O7oGI1pLAPV57-a7Axq1RUB8gU35oeEzCcZQ.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=P2Zp69aZAlwQ7kNvwHZCejj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMjk5MzYxNzYzODU4MDAsImFzc2V0X2FnZV9kYXlzIjo2NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1cc71643b18bb690&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMjYwODhENDRDOEM0RjMyOThCNTFDQzNEMjI4RTgyNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y5RjI5RjMwODFEMzQ3OERCMjNDNTU1REMzMUExREU0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQvMzG-OqBBBUCKAJDMywXQBgp--dsi0QYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwHAQH4J7skSbcwiZpbrVkhXW-8zoXHfv65OaUjvAEikBYkB7E-Vks0OegRV9MBhK5HosEgePrLpiY60Bz-e2T5zTKdFiqj_JcRzlzaJkMLNm7ZHAFMGFhozBvM&oh=00_AQXcAV-hWvu_zMU73B4XttXrug9uPE6ITLPUcrUGln7cbQ&oe=6B21F49E",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/836918454_1584826259545476_6597471909567118343_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GHZTKMhmsiAQ7kNvwF8nNP7&_nc_oc=AdqCMxTsPP4d2ogyuUlE2eHmNJH6EPI0Jc6AP5dsvYafiqMwmUrbKUtyQlfsit92Nzo&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQX7nQ54P0hBqCueOIqdI5k4xVlYTxUkCKO3er6Ups-oRg&oe=6B21FBB1",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOQFElDXxB7S7Fg_r_VXLNQmXMljb46ETEmuFHuAN_S2oTRN-HSC442YCX3KrUzlFcFTbDZvs0ScqRUlzmFLrGhPWVnjTJxnFrw4YTf4w.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=qLzAheQC2zQQ7kNvwGdYcSg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEyOTkzNjE3NjM4NTgwMCwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UziuwCvx7LnsYpkGgUp3YjcJ4stFzJ7ZxyU29HSGsnB5yBx4i1FI3AMiSGG2MA_pOwGFRMCEwEYX5Fk18IrmNrb69VNujFteqHNwWW9HRPBlk4eUv8UyyVqTa8k&oh=00_AQXzWAOseyS48a7J8xqh6GSyhI41AHt9dM9YatULc7rjqw&oe=6B221440",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      }
+     ],
+     "body": {
+      "text": "Hydrate the holidays with a *FREE mug when you pick up the NEW Limited Edition Cozy Caramel Bundle before it's gone."
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "DCO",
+     "link_description": "Limited time only. Online Exclusive",
+     "link_url": "https://www.liquid-iv.com/products/limited-edition-cozy-caramel-holiday-series-bundle-with-mug",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "FREE* Limited Edition Mug",
+     "videos": [],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=29440380245592648",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1485201427088658",
+    "collation_count": 1,
+    "collation_id": "1767892287688599",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/935907777_989261567245907_5678732022574932554_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rFPznOxp3ZgQ7kNvwE42YVN&_nc_oc=Adol7-OtJPzm-w2jsNgHQ8B4W8B_2OZP41g_okh8zp5wzXy_8vRz7LOUIVZT8yyvB0c&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQURlZ8Y287qQ90bdC75AQCn7HoHYsDIzhHrS6AmDDEkCQ&oe=6B220E5F",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Hydrate the holidays with a *FREE mug when you pick up the NEW Limited Edition Cozy Caramel Bundle before it's gone."
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": "Limited time only. Online Exclusive",
+     "link_url": "https://www.liquid-iv.com/products/limited-edition-cozy-caramel-holiday-series-bundle-with-mug",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "FREE* Limited Edition Mug",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP8TYah_I_9UKc1hMcmAnsuB6mYHbM2fauFF5vyF2gjUC7UJsaaiG7Gg2YJQ5FJINojLysjF7O7oGI1pLAPV57-a7Axq1RUB8gU35oeEzCcZQ.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=P2Zp69aZAlwQ7kNvwHZCejj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMjk5MzYxNzYzODU4MDAsImFzc2V0X2FnZV9kYXlzIjo2NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1cc71643b18bb690&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMjYwODhENDRDOEM0RjMyOThCNTFDQzNEMjI4RTgyNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y5RjI5RjMwODFEMzQ3OERCMjNDNTU1REMzMUExREU0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQvMzG-OqBBBUCKAJDMywXQBgp--dsi0QYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxEdKZ02S02T_oBMJDsNQfv5ZyxVeK6JxLgUNpyRv18LF6j2z942yUOTaHdnudRecGEGB-eWyzDmxKl1menrvp-wd-us45nQM_Dvqt1NS6Hu0_DxgpSBAyY4W3Q&oh=00_AQWn-Zc6tvTxRHxEnrbGq_Q_ydEHlQ1vJ3Xz9xZNhLXO8g&oe=6B21F49E",
+       "video_preview_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/935998360_1908003707225240_4207604580213333886_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=OCYHnDlWxRgQ7kNvwE4lcSK&_nc_oc=Adonq79gvmmUjQv0ePrx7LQ0RjIkcBLgllwc05LtC--fjCYJpScq3svDZFnG5CCvVkA&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWHmITxzSL3ry_31fD4v-zNZPKRl9pMA7-FpE9GwS1iHA&oe=6B220971",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOQFElDXxB7S7Fg_r_VXLNQmXMljb46ETEmuFHuAN_S2oTRN-HSC442YCX3KrUzlFcFTbDZvs0ScqRUlzmFLrGhPWVnjTJxnFrw4YTf4w.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=qLzAheQC2zQQ7kNvwGdYcSg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEyOTkzNjE3NjM4NTgwMCwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UypNn0YeD-DCa9eCZRYWB5JsD0_j-j_HL8sjY1HeDdNraEdF2hTlVoYHWPoBk6PxmRYsJ8YEdtLVmb2Usg_5pEhyw04ZUw_sDbLB4hM7N-C21FS5dg_YzI4P1aM&oh=00_AQWZfVJ_EVtRe2uyo8wzXzUM92czwIw0hWSSZyT2eF8ZxQ&oe=6B221440",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796889600,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796371200,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1485201427088658",
+    "start_date_string": "2026-12-04T08:00:00.000Z",
+    "end_date_string": "2026-12-10T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1770272114040652",
+    "collation_count": 1,
+    "collation_id": "2365564933983270",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/925927337_2628984494599962_6869707771148016634_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=V3jAznYp03gQ7kNvwG_Ct5a&_nc_oc=AdrYo40xdFbuKxK6wlbp4g7bHgmNrgbV-NjSslHWHOjU3fqOhlBYuryzs7UG-fNEi8w&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXkHBEjKDfiv2U-i83ee5NESNjh8oShRSW3ejXcala-_w&oe=6B2202EC",
+     "event": null,
+     "caption": "liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [
+      {
+       "body": "Hydrate the holidays with 1 FREE limited edition Cozy Caramel bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!",
+       "cta_type": "SHOP_NOW",
+       "caption": "",
+       "link_description": "Buy Any 3 Get 1 FREE",
+       "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+       "title": "Limited Time Offer",
+       "cta_text": "Shop Now",
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMRUQmBD9MmPuIEL3BW96tELlKL08y88qGa9gWRoX0MV0wA5X60ZxsrIlyRhhIVDquSGPSuMYfEv0vYa0sXXssX66tpubZePZeQ5Zia12WKhw.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=yu6SMff_qO4Q7kNvwEwIXZM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzI2NzgwNjYyNzkyNjQsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ee7ab5139d06ea21&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BNzVENTY5MDc4NDk0MjhGODY1RjA2MTEwNDQ1NkIzMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzkwQkUwOURBQzc3NjQwREM5OTRCODQ3NDdEM0E2NEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAzcicxYqDBBUCKAJDMywXQDF3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1mtD8vMBYqM7WWTf41Fb6n7Dpt3bR08uffGy7tr2dH_RRPY7e2QQhD_YIH5tCvAaerumNZz9Zq_gR4NFuRmAHCKfiNRR-ls6xg0GgAp4wrGwtLUVMKTBClVbo0&oh=00_AQXOOsvDwzt9tK0w28VvPWOCgG8OK--zc27cZKVGhGrv-w&oe=6B21F966",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/926297508_1117518787762237_8453957416370519035_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=De7DXrry1ywQ7kNvwF24Jc4&_nc_oc=Ado_J23l9m5hDgwJs4hY9JquI-64jxOf2tuKQzUre8SrF2ThimPV0QKzxNBId9zfors&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUcTBSxh_oRB_LazyJsa9CPERoSSHoDPFcZWCph70a2Uw&oe=6B221BCC",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOcd6_aZs060lS2UHYbRNVTx2DXz3IBQWTBDbOmUArpUW-SQ_dfANlGYK7kJIp0gMdLuGHYUkZZfsQAX_zlwCJsGnUXF0QQi7nwf8rYzw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=Mnb3XPKlU38Q7kNvwE5b9W_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEzMjY3ODA2NjI3OTI2NCwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxsPn62PNpOIxAXZissK3vAAJCPS9PUlFeglIMjkO4MM-xB-qNshb9HzhVZz2z5FXx5TH_iMA2W7P3AVn3eDxo-AwFU6jkT6e8gBzY0TitSD89z72R7oB1nVLOo&oh=00_AQUDGzteQAyVjWZ3VZAofgG3N3SnUdoeN7zeTC2zb4A3TQ&oe=6B22185F",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      },
+      {
+       "body": "Hydrate the holidays with 1 FREE limited edition Cozy Caramel bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!",
+       "cta_type": "SHOP_NOW",
+       "caption": "",
+       "link_description": "Buy Any 3 Get 1 FREE",
+       "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+       "title": "Limited Time Offer",
+       "cta_text": "Shop Now",
+       "video_hd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQO_j6s9PEO6zjd-UvB6AIkyPECv67xDlme10z4o7ANj8DC8QSeQDy3j_nU0P4uKi9JT753Ah7iZnBSSc9-kDJls2g9aP3aBCMJX6C35h2OuOg.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=43GHDAx1YNgQ7kNvwEPNu9d&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NTg0MDc1NDI0MzM0NDksImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1ea19e74e93a84a1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DNDMxQTE1NUE0MkE0M0UyQTQ0MjAxRTExMjAxNkM4RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RFQTA4NjIwMUI3ODRFRTBBNDI5M0ZEODQ0RDM1QzE0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSmq2Hg5TyBRUCKAJDMywXQDGAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6016XyEj1ACLMfy09iQqkg1iqf769G2gZzJB7xVqziFySMvm0rIXo_uzAcbelHOK0-AB8SclMKdKe3HAd2sOx_2WdNUkpQIaBa6p_O4z99YMjDCBt7KZsWOAWg&oh=00_AQX21vNLJrZHivrumoRzaXcmys82AGq_YSQGiq1FOXq0ag&oe=6B2221C9",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/925179220_3596048097236781_9048252677766873173_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SWK0H-sGgRUQ7kNvwFC7dll&_nc_oc=AdpqxkCuapRp8EDrCFcd_kKDvHX5BCZUkssEuJE4vB0FgnOXGYsKXFG6ZVzLscQCv6A&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXJxcdhCpHAslTk2syPb3IeEsLRdIYKIQM_qPU_d0tcXA&oe=6B220760",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPcNB183COrNPNbMq_puZIKBD2j6CBmFSz0Yx4GnnOb0Ag9k2-3OZ6hbsl3fc4drp6noESzuhfRMwk48hw9jBDZKdc_RN6YlMaHEtE11w.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=ehf5H_fZ8ZUQ7kNvwG4aNty&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY1ODQwNzU0MjQzMzQ0OSwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8hY8NmOvzE9Br5K8BxuHlOoR5_UcutG12vjUa-duemNJNNkRnHSiURnsPldRuOE1ZzIjxGsnSIUQF4h7npigqrmfpsWJNm6MnbDjQyYUjPtfHUL8SrJdj-Bkq4&oh=00_AQUcdISZhEcL9v5vXeY06NkHNnCdUzUyWm_V9nY-MdPByQ&oe=6B22244E",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": null,
+       "resized_image_url": null,
+       "watermarked_resized_image_url": null
+      }
+     ],
+     "body": {
+      "text": "Hydrate the holidays with 1 FREE limited edition Cozy Caramel bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "DCO",
+     "link_description": "Buy Any 3 Get 1 FREE",
+     "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Limited Time Offer",
+     "videos": [],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1770272114040652",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1908588973832460",
+    "collation_count": 1,
+    "collation_id": "2193565944854591",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/935653276_1743424853783935_6881514639279268771_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=q0WeyiluH4QQ7kNvwFlW-mk&_nc_oc=AdpaU9wm0KI83LrodWls6JCBCZXmWlN6BP2nu7GOQ73n-PlujoZ-n96SK3yzs7bzJds&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWLAE2ius_rAdctxvddebkIod9Gv-s825JHS_KerbyISQ&oe=6B220F07",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Hydrate the holidays with 1 FREE limited edition Cozy Caramel bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": "Buy Any 3 Get 1 FREE",
+     "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Limited Time Offer",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMRUQmBD9MmPuIEL3BW96tELlKL08y88qGa9gWRoX0MV0wA5X60ZxsrIlyRhhIVDquSGPSuMYfEv0vYa0sXXssX66tpubZePZeQ5Zia12WKhw.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=yu6SMff_qO4Q7kNvwEwIXZM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzI2NzgwNjYyNzkyNjQsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ee7ab5139d06ea21&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BNzVENTY5MDc4NDk0MjhGODY1RjA2MTEwNDQ1NkIzMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzkwQkUwOURBQzc3NjQwREM5OTRCODQ3NDdEM0E2NEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAzcicxYqDBBUCKAJDMywXQDF3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U62x2v2ZKYJX9Us6KbYj7jBtGxSvfEsijLuonka7kKmpALXN-hjrb_JfKj13Jxx9OVl-vWMu1f8vTzXQelnXkZUkvEYHKNlXVZASYfoywXVjmduzEsd1Un4ONB0&oh=00_AQUZSOrmVN3K2laPPs3Rk0pM_IgGgl4MAfm-qUiC3BHEWw&oe=6B21F966",
+       "video_preview_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/935740265_2354905335265912_123612699974380976_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=kRzZufMOp28Q7kNvwHheSBF&_nc_oc=AdopyaiLGoytpVU1O_yGbJUGzX6RBb1M0LCiVTgiy0o61tDeYsUufJ2Znl_nKSsql4k&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXYhRF67eynI848tJ62z_Bh0Yk3zchbZ4y0rrsaxxMznQ&oe=6B221361",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOcd6_aZs060lS2UHYbRNVTx2DXz3IBQWTBDbOmUArpUW-SQ_dfANlGYK7kJIp0gMdLuGHYUkZZfsQAX_zlwCJsGnUXF0QQi7nwf8rYzw.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=Mnb3XPKlU38Q7kNvwE5b9W_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTEzMjY3ODA2NjI3OTI2NCwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7QTEIWm8LvaGeRI3p5EWsCoDeKGDw27XlpDJPZx0wnFHlWSY_SliHCjwMqWXcEyDeFBSJR3U_rPbsHM4-9l4Melikf3Ud-ScR1TWDtX4zqMBR0jjj8LLwvt1o4&oh=00_AQWnw9gFLLfFjY_yOVoiPl4U9MGBRVLQQbVZrHtH-3xGtw&oe=6B22185F",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796889600,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1908588973832460",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-10T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1426719492868962",
+    "collation_count": 2,
+    "collation_id": "1134194075892777",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "108358801709678",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/sincerelyryleighh/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Sincerely Ryleigh",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/927571329_1487035850059047_3544879767305472190_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=OqSQYkep3FcQ7kNvwF4DSUr&_nc_oc=AdrQIguzqsmzJrtuLz1ODfbkBsC2-cj7pSg87UwCkM1qr2k7VoM1ufmfsDyoEavK3Ak&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVhjGQXhX7OmbjiKekuGV9lA-uGQjG-pyRoHTnYpqRHfQ&oe=6B221812",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Learn more",
+     "cards": [],
+     "body": {
+      "text": "#LiquidIVPartner Your official reminder to keep hydration a part of your holiday plans! \ud83c\udf84 @liquidiv is coming with me all season long \ud83d\ude4c\ud83c\udffb"
+     },
+     "cta_type": "LEARN_MORE",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Personal blog"
+     ],
+     "page_like_count": 91,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPiONtNuKvuS6yyFOFUkfpGLWmMxPh5MhPVZW6UKgoVtrEwFDZcNmvhOx1IvCZy6RWAyl-S_-07udBcVKGvgpO-kSsSZkTWfurlXX7tMA.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=xbFS6nglLqQQ7kNvwHpP7vY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxODY5MzIxOTcwNzQ4MjQ0LCJhc3NldF9hZ2VfZGF5cyI6NDMsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0I3rEkJ-xYUKrr3F7EHyeLm7R_qOxWvMl3WWy09KESwnKYulc4ITDLubBeO7SPLy9HK7DdwpxIEMsIZKceUZKQjcqwkW7RK-XOBDhfkqwfP4QfD-C9dB9s0rz8&oh=00_AQWNpj6MtDcJscBIcNCM-LAvRLntR9FQYJJM7tvfYT4ZtA&oe=6B221944",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/929188668_1133761122961834_6423193001549666593_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Z7ADUje64Q4Q7kNvwHDtqM0&_nc_oc=AdqepyZk1Jug72JZyHri81Cj06XIXY45WVd9NKBsmjwO1b6CiCXjc2MGhuTzs2pLWTo&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWemEfC_7CStPMJuxXE7LEl7zSz_KKjex0OoV2ErnHQtQ&oe=6B221106",
+       "video_sd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQOVTWluVm7MqWCaMTZejCBoWg7mZTCOv3qwiPPF3g4h8o6PANrr-KIWm9xuV-3WBe2HRNM9OxYDvlpjPAcADAFfYmukGfzL1r6lOXHLRg.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=wwqav0BtuY8Q7kNvwG6Dno-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxODY5MzIxOTcwNzQ4MjQ0LCJhc3NldF9hZ2VfZGF5cyI6NDMsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2WkLfhDmDFdNRFqm6X3Utm8qC9OLZoS_VDT7q5nhfEB7HZsUtDPPkjK9ki6PvDiIagsqUXVHo98rzxAEdbonkXSNo6Yz8Arl3-nJjK4QFtg87TzWy4RlO7mDLI&oh=00_AQXlQzTDRnjt3OAoZS2PLVTKMhVudUQbw1NBRbc_t5LnDA&oe=6B221469",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1426719492868962",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1435225648404316",
+    "collation_count": null,
+    "collation_id": "1134194075892777",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "108358801709678",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/sincerelyryleighh/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Sincerely Ryleigh",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/928385137_1693978875641282_7897214418168503539_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=bA5W6vDijQ4Q7kNvwH3LjsP&_nc_oc=Adp1DXM4We796e2k8KMnBVX8paQk-FqDpiZmWFQ28XuocpI6J77swfniNdGAcU92BYY&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUialRkoPFbgkcT1v7iDqb8WEbR6RJU-s2S7lMqq0lSmA&oe=6B21FF6E",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "#LiquidIVPartner Your official reminder to keep hydration a part of your holiday plans! \ud83c\udf84 @liquidiv is coming with me all season long \ud83d\ude4c\ud83c\udffb"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Personal blog"
+     ],
+     "page_like_count": 91,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPiONtNuKvuS6yyFOFUkfpGLWmMxPh5MhPVZW6UKgoVtrEwFDZcNmvhOx1IvCZy6RWAyl-S_-07udBcVKGvgpO-kSsSZkTWfurlXX7tMA.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=xbFS6nglLqQQ7kNvwHpP7vY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxODY5MzIxOTcwNzQ4MjQ0LCJhc3NldF9hZ2VfZGF5cyI6NDMsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9NxxzxyA9tlk2Xk49Em3FMgE0qTD31-HfEII8nfGJYGCjBPYN6JwdM3oHwcptTeKLu52SfcAJlNkL7Z-fAn1ELlve2Ntx4Y7C2DOe-sKzhijG4txjs58Ug9vfk&oh=00_AQUVT8FQP3vDI8sf5FFeMqJEkyXhmELAED4nmR_-NjNx8A&oe=6B221944",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/927550622_1063590350104683_7139485372952979471_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=59FqrKFhLDEQ7kNvwFdYVuI&_nc_oc=AdocNn0kPUFFTBGvpIHcJWlF5IfK2-H2prNcyEMgX02YhGLeLVFAhedPD62TQyFerrE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXUUBri8bK7BaEZbEerp_2J3UpV5JSHNo9B9L_VwP8iOg&oe=6B220A29",
+       "video_sd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQOVTWluVm7MqWCaMTZejCBoWg7mZTCOv3qwiPPF3g4h8o6PANrr-KIWm9xuV-3WBe2HRNM9OxYDvlpjPAcADAFfYmukGfzL1r6lOXHLRg.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=wwqav0BtuY8Q7kNvwG6Dno-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxODY5MzIxOTcwNzQ4MjQ0LCJhc3NldF9hZ2VfZGF5cyI6NDMsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-CIVxzskfAt1zE_1QzQWydea0YMFRVP3NeGSj6Ws4fDjKYyT-fnBNRgCERJCL2f8gpV7Gi6dxhggbLvppZ66z-JgH1Cx4kJnTdzoNG3-PVwjw4o-i8kxwNDyOk&oh=00_AQVXY3qrHQGbzQyHbwYWPIjO97wI4DMqc--ln2IcmDWOPA&oe=6B221469",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796371200,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1435225648404316",
+    "start_date_string": "2026-12-04T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1671480391056095",
+    "collation_count": 1,
+    "collation_id": "1188726977153913",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "649644921575879",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/61578614834575/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Jacobscearce",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/930668182_3232942406906674_2245572721303092280_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=p7VD1qtzhQAQ7kNvwEz0mPw&_nc_oc=Adqvnigfqcs1v859B6VG4rB3ZTKTUNGQXedyPUiLrey4kdryNCHCfWrPXnfF25kDDnU&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQU-hl52Ifr25yTv985_C06jw9lZKuxIxXewjiNm476eeQ&oe=6B21FA21",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Can a 4 year old beat his dad on a par 3 if he gets a 50-yard head start?\n\nApparently the answer is yes.\n\nAlso getting better at thinking about hydration before that afternoon slump hits. @liquidiv stays in the golf bag for days like these.\n\n#LiquidIVPartner"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Digital Creator"
+     ],
+     "page_like_count": 114744,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQO5fReQ9-SSLrYf9654up_G3PELJmyBhPgqzcjiMAF4WR1WlYdioGmhwoTusQPAPGS8xjbfQAHIfH5XUxxwmbvo6xAi2L2U0an5nD2SzQ.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=lqH8juw5FzYQ7kNvwEqxKl3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyNDAzOTMzNDI3MDcyNTA4LCJhc3NldF9hZ2VfZGF5cyI6NDksInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo2MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_bYoIbEWYp4qvgqKmCGJZ34LkteQaW5WCPp7syi3Ws6wplBcZfNj3SUmY0JvjWxero4dDbbYbJ88GR90HZRzYzhIprlB5ktLWvDrHLf9ut_44fiW6HmzwPqDOw&oh=00_AQWWxhLVIITUv4QjeQdPYIGWMhQ8j2Fc28kqTsBOB89K_Q&oe=6B21EE2B",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/931736297_1625238932161170_9088634175972647855_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YDi2TPqxVRUQ7kNvwHAt8ql&_nc_oc=AdrHyuYFBk9BYkfd9uTyJjXXqK759XM_F8-nBa34iMAUssHE1CdmwSS1Iq7tC6u8a9U&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVEuDpstju-nVjAHGUzeJyxivoKd6o0cnXr9lyhX7N-DA&oe=6B21FF8C",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQMk21sXspt5PSjXwdtHQQ0WCA4SlCvIKMPaI5hk0gmi2EJZzvP1ZuzW4xKyxIImEmLgHShn-PlEq-GMrUohhNFnpNRUTFDXm5XP4v_HPQ.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=RmIMA8rMC60Q7kNvwE0Sq1Y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoyNDAzOTMzNDI3MDcyNTA4LCJhc3NldF9hZ2VfZGF5cyI6NDksInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo2MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U54MnoC7CLxS6ay-NyckC4xGi7onufe90-xAenurXA4hmAV2XJFUXBm55P0tbVUR4oLK2KpywJtL97YJXfwiHWX2fwVU7BCyxNyFZUHx7FUhipk5b8o6qYCXqLc&oh=00_AQXSjfNXuJmLtZVxZh3ObJL4qwO_kP17wbBTMO_v9fcrgQ&oe=6B221B55",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1671480391056095",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1768654627547101",
+    "collation_count": 1,
+    "collation_id": "1793983765029957",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/936183965_1165364466449293_399948645317834605_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SciaZHeVikcQ7kNvwEwEZ1m&_nc_oc=AdrtHdz85JpqZqdzjCMmx9ulNsbZbo592kXcXNqhJNiI8SdzriFJqP3-Hy1dDPkSecI&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUtlssy_KXAhMSbkNsBHOfynY_zaAyH0_0ZPRSGF62t5A&oe=6B221031",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Friendly reminder that hydration doesn't have to be boring. Find your next favorite flavor and hydrate fast with Liquid I.V."
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/products/arctic-raspberry-hydration-multiplier?Flavor=Arctic+Raspberry&Size=16PK&selling_plan=21425094692",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Crave-Worthy Fast Hydration",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNs-h_4Bv-UkdBXHzRw-RrtSNLK8y0UZjQb5_mJpq8GcT_tmjCaWKRXKamrCrXHywtBqjL0p8Kfma05PC3WzarHrJix1XVZVRq6XNcXCKijPg.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=AR7k2pcin3QQ7kNvwHyK1Rb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTMyNjY5MjIxNzc4MjcsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e1f740b89cd440c4&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zQTJGOEUxQkRCMEM0MUQyQjg2QkI3Q0M0QjFGNURGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNGOUM5QjgxMzcyRTQ4NkM5NjdERDFFNzFFQTQ1NTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGlMDWjYGCBhUCKAJDMywXQCaqfvnbItEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0UaoXmeKQ1fcYL6RQTYLf6V6EociuLI153rKyFaYtY_CSTYErbeWF9n9b5Z5Pusf-zRxttzLDIVj1G-3h6IiEcYKuNVm9DeXKz-QwN5ksnEScHIkmsVYYwlYzI&oh=00_AQWv6oI8cE3kSFtFTFm6oj2TTI42rDZQ0pfLlrg13wG9cQ&oe=6B22064C",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/935906436_1142597908585809_7044953171381666405_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=cf89iOD_NEYQ7kNvwEaz7SV&_nc_oc=AdraGaWa0eM9Pz8TW0wrvTR_KwixDQn9AR0yKNM0mEcuHaskLYFoeTEGbp1Ef5hfUig&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVAttwD3-WbRENfJQy4SVDD2715z7mUDCMUOQFPr_XV-w&oe=6B220B45",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQP1zqnLKoYsiJfswox7k4clAOO0f8S2DRDEy4vVRarzt0Zbxjm9M6IAqWt-nsDtahjUqMH01fWpOKlkkYJtHpZNECG5XJbTPvS6OP4gKA.mp4?_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=E3m7_V9JtGEQ7kNvwHrznaX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY5MzI2NjkyMjE3NzgyNywiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_2ArEShYhSMCc2N6f99GTL83teaVLA3CHcXEL2NmEfX63SvgSXDfYaU7mIFYyHd_ajqpNDs_Hmk1MzO-7hEi_4p1Q22kvABPzCnOlQ6KqFFcFPCSd6fAUr3T98&oh=00_AQXIjzLfjqI8FOgPOh3LhbhThNby9RlELChAwuqeNGRuQg&oe=6B22038F",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1768654627547101",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1430072322447847",
+    "collation_count": 2,
+    "collation_id": "1181044257749710",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "936876093058045",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/dietitiandeanna/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Dietitian Deanna",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/934378535_1144489941711106_3400277271035277429_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FKpBZ33GKeEQ7kNvwE1799v&_nc_oc=AdoVmwODHzJ4_vT_S65BKv-_QMPGfu0hd1QYAhQRM-ZUpct5Mt1ELGtBlnBJsz2uEEs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWRX8rjKeOx-GAljwUwUi7D9SFOo2lcDGAaLiqpM7y8BQ&oe=6B220EF1",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "more salt doesn\u2019t equal more hydrating \n\nbetween meals, snacks and everything else in your plate, hydration products aren\u2019t the only source of sodium in the equation \n\nI pick @liquidiv sugar-free white peach because it isn\u2019t necessarily the one with the biggest sodium count but is designed with the right mix of their five electrolytes working together \n\nhave you tried?\n\n#liquidivpartner #dietitiansofinstagram"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Nutritionist"
+     ],
+     "page_like_count": 2526,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPwhUph-LUpLJXjbbu9uaVrD2WjnBIT4-aA0bIjIvXlGHq6pbiN8cjP6u3UNW-8hhTiEKWTLzfzDdtqHeG804B86is8tAy7rcrZpigYWw.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=1IYgdGrpSnIQ7kNvwFRoBAY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNTgxNTA3ODI5OTUwNDc4LCJhc3NldF9hZ2VfZGF5cyI6NDgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzID0tVqfv4rZ4hFWVEK4434bVsJqpLB6mEggjifdd5YFK5k-17Zh8YzVrMAqSBXwmPtosxxKsUeYxOYbAj36xk-iKHKxbZbqc9cXNvbQpSlLGMiRpuZjDhcVss&oh=00_AQWbggAu3BnWW6Snt1J__yssmqaH9Jru9y6mawgCDWCgAA&oe=6B21F9D5",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/932086034_1519470626719254_3734774564022320152_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_2kQoV14EbkQ7kNvwEMWsQE&_nc_oc=AdpY2DccgKdj8TO_CtQryqb67VfJB1ttAI1TVPde24BIjtujAAADUoS5vZMCse5X0yA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUL317Rtq-U_AZaaSUK-3k6GO7ltVKtcLu9nSrduslKtA&oe=6B2219B5",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPwlpq-DCP_Wv8Sa4_2OBCmPKkwLWoxMAlmadXWtpQA8p-uqpk4snQAYBywIFBy9jGTRAWrouXIfv7_MIuynvcmlW2DI24ngZ70k7QLew.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=Yi03kEMpni4Q7kNvwF-Fldt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxNTgxNTA3ODI5OTUwNDc4LCJhc3NldF9hZ2VfZGF5cyI6NDgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7Pgm3JvtixYL9_yhHLIXmZAWhn3DchYLFXyv7tVaMf2kRMYLSqxji992yxFj4UHSRp6bH01SiXyvTqYFUm5Qe2afvg7FgQSWOZz7_k4q1GUg1AQwR6JBSA6tFA&oh=00_AQWxSjJDEznx_GfRTYA-GZpVWmqbz1i5tpCyUOaSOmQgqA&oe=6B222534",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1430072322447847",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1167689219312048",
+    "collation_count": null,
+    "collation_id": "1181044257749710",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "936876093058045",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/dietitiandeanna/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Dietitian Deanna",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/933069606_1142987161686478_2396261134124440708_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GqVXRDRKBjYQ7kNvwFtZmSc&_nc_oc=Adp43poJau7zoDklkpdA3wqYxujm8l6rYpP2vixXJ60_ERfy09WxHgEzwbFyrIbKhzk&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVBdjf3Nkqfkj-ERldO5WH5Um8dJ1odex10GrTCFe5Xpw&oe=6B220F18",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "more salt doesn\u2019t equal more hydrating \n\nbetween meals, snacks and everything else in your plate, hydration products aren\u2019t the only source of sodium in the equation \n\nI pick @liquidiv sugar-free white peach because it isn\u2019t necessarily the one with the biggest sodium count but is designed with the right mix of their five electrolytes working together \n\nhave you tried?\n\n#liquidivpartner #dietitiansofinstagram"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Nutritionist"
+     ],
+     "page_like_count": 2526,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPwhUph-LUpLJXjbbu9uaVrD2WjnBIT4-aA0bIjIvXlGHq6pbiN8cjP6u3UNW-8hhTiEKWTLzfzDdtqHeG804B86is8tAy7rcrZpigYWw.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=1IYgdGrpSnIQ7kNvwFRoBAY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNTgxNTA3ODI5OTUwNDc4LCJhc3NldF9hZ2VfZGF5cyI6NDgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0GKlk8epXCSP5hcBGAFE5JazlzXjj6dUXSZLmb7YxIAfNAOYF5FQzf_EDrJAuRW3bc9bgRR2Eo3MriEOK9mheT89KXfxyjOpMxRPaSkKbSM8Uya6WR88hHbUg0&oh=00_AQV1oUAHSAgbvVJIqCgScnihx-T636JFFIo1QmZqjWKgxg&oe=6B21F9D5",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/936888876_2059886134931677_2619541355346931274_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=y6SSvuAg35IQ7kNvwHJaR_k&_nc_oc=AdpB_UdC6KQJIEDd1GeyXAd6E5ZWrR8jQxsfTDyDgzH9g4VUvJFYHaPIC88Am9cswm0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVh6j1CTgtpF1e_D7J9aylc2dPtdG0WDUNaMIbDlujICA&oe=6B21F1AD",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPwlpq-DCP_Wv8Sa4_2OBCmPKkwLWoxMAlmadXWtpQA8p-uqpk4snQAYBywIFBy9jGTRAWrouXIfv7_MIuynvcmlW2DI24ngZ70k7QLew.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=Yi03kEMpni4Q7kNvwF-Fldt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxNTgxNTA3ODI5OTUwNDc4LCJhc3NldF9hZ2VfZGF5cyI6NDgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0JPLQwTXActpayklJne5CPORJi3Q4Ue-ehtMnZ5mKxiYxJAt07o6fJCb-zQAyCaNj7kgn3VhZVqwX13fwVS5qklrKheKzZ-2vHRKTHxcAjReOYeD2supV9j1Hg&oh=00_AQUDlaFPAjzta9rrOhxlG62awQWrnWXFOEtuyrwZDRH80g&oe=6B222534",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1167689219312048",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "2402432657239323",
+    "collation_count": 1,
+    "collation_id": "1221214123592090",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/931884663_1839979183814816_6257905072499479989_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yPIZN2j58ccQ7kNvwFBea1B&_nc_oc=AdrWSqAgXla1qDgCdxkY8Ul-rX0dEOtwKZaqp0GBTQJG6QRrDxjKaoP-nkotfe8epr0&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWEjNST-whSHPiaWnRMulMJZvrY1A5fVwOpUy2xGZBhlQ&oe=6B220211",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Hydrate the holidays with 1 FREE limited edition Cozy Caramel bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": "Buy Any 3 Get 1 FREE",
+     "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Limited Time Offer",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQO_j6s9PEO6zjd-UvB6AIkyPECv67xDlme10z4o7ANj8DC8QSeQDy3j_nU0P4uKi9JT753Ah7iZnBSSc9-kDJls2g9aP3aBCMJX6C35h2OuOg.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=43GHDAx1YNgQ7kNvwEPNu9d&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NTg0MDc1NDI0MzM0NDksImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1ea19e74e93a84a1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DNDMxQTE1NUE0MkE0M0UyQTQ0MjAxRTExMjAxNkM4RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RFQTA4NjIwMUI3ODRFRTBBNDI5M0ZEODQ0RDM1QzE0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSmq2Hg5TyBRUCKAJDMywXQDGAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5aUW8rqRxbK2avXo7OKFEC95f8roc3rIl-ZCvQnE0rDG9PifkHOPvAB3dndB59H2FGfKdChb_Va0YzoA4Xyx_g5zATR6wXrU8OxlIfkdxT0SoFMZhk-hqVPfbc&oh=00_AQUB3Ccx_19lpyetWcZfP9XyzqW_2FaqJ5om6aeBzjhbQA&oe=6B2221C9",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/928234133_1407473454796953_3904533209767867406_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vgGHk-MzI98Q7kNvwFsP7R8&_nc_oc=AdqANO0E32sziQoo_o7tSkcP1h22n2_uMLhGYJfR0DXw4XqjHVQgSioFYkM-Mj8vGFg&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWz-ArZRglkOAaZeyO7bY2liyrFrJl8Xfd0fItTdbQq1Q&oe=6B21F3E2",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPcNB183COrNPNbMq_puZIKBD2j6CBmFSz0Yx4GnnOb0Ag9k2-3OZ6hbsl3fc4drp6noESzuhfRMwk48hw9jBDZKdc_RN6YlMaHEtE11w.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=ehf5H_fZ8ZUQ7kNvwG4aNty&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTY1ODQwNzU0MjQzMzQ0OSwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzPwdBgbg5vc0JhGDf8BGGPuYKK2kwlKXO38ODnY4yGyyaRUnIplcWszsMk0Oa7-bsa9pjD5iSqgLPrLo2QLyP9uks5fk_CxfiUxp3YVIxKeji8JFaAtzWvLmpk&oh=00_AQVIhIS8G16CGfwP9Mz75CIsLUB3TmsIXBCHkmQc_iH51g&oe=6B22244E",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796889600,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796371200,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=2402432657239323",
+    "start_date_string": "2026-12-04T08:00:00.000Z",
+    "end_date_string": "2026-12-10T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "2572566529892689",
+    "collation_count": 1,
+    "collation_id": "2588713681554004",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "883179268202344",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/61582173157941/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Balancing PCOS",
+     "page_profile_picture_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/929470460_1502485426274197_6842698734764731097_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HnQJ1evtyjQQ7kNvwFlF7ql&_nc_oc=AdrX_ZRQzWoaovy2u59Fl7NgTTWR3MF9N8SzKyiyJ24ahJ9YIMxp3pxOiyF12k6bAwg&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWX90zcwvcZa6vt8HT9NUtXUEduXV3ifg8VP1jIDvJwSg&oe=6B21F5E9",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "I fear I\u2019m simply not an ocean water girl \ud83d\ude2d\ud83d\udca7\n\nLiquid I.V. Hydration Multiplier Sugar-Free is the one I actually finish, and the Variety Pack gives me so many flavors to choose from that I never get bored.\n\nNo more ocean water for me. \ud83d\ude42 @liquidiv \n\n#liquidivpartner"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Health/beauty"
+     ],
+     "page_like_count": 6,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPZATSKuOcNoF57YbTW2a_1K8lJKcBckXS0MA_IdLPqYY6rtHY5spGgkvEMUIFUjVsnyxutOWeftIPQZv1b45jumDlmfs_od0wuhWuEMg.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=f26Q1mNW8gsQ7kNvwEEr9l7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNjc2MTY5NzQ3MjMwODkwLCJhc3NldF9hZ2VfZGF5cyI6NTAsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2NQ5E4tILVidTUHko-Iw1tbUxOyJbwyphsG1qLTaooa01iqh9rGile8tTnqbcCvcyEife7smzercvyntxiyhJHnb7xnAdAw8rCZWwxYQIdueLNtK1MMZxN6hfg&oh=00_AQUwkyAymFJPyY4BB-9DQEGEN-cA5RMVvUHIs1-aka67BQ&oe=6B22190A",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/935146898_1844142210139589_8179798452360188568_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=e77HIFTqqOMQ7kNvwHUkKzO&_nc_oc=AdqhyR2ZbcG2yNc7QkD5bq2m6YqJQaOsz4DKWXT5C44KPvsk7dUCfRKiKqAbst2gTQE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXf059oYS7fVfeX4O5hvy2ypxoPXSzb3-GjdJPEHdFRpA&oe=6B221835",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQOV3ejl8voASYYiQQlll_LwSuqWOcsVZgXOs-l_yHgunyae1BgGxYrS5kjBpvqJqhTuD_mV7DINnVp-moectEILQD0QoZFdB2DgbLr7KQ.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=rNstiPqNmMIQ7kNvwFaAT-y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxNjc2MTY5NzQ3MjMwODkwLCJhc3NldF9hZ2VfZGF5cyI6NTAsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwgpf4PRs7NhmNvDzTygnwJDvkccuVoMn9nypcBAK38pJ0KY8wZwOL_banyRBvxaPP-kNbs_kmdcCBMe366OPNr6coFNcugY19MkAIEaNJI8X85cqo-4n6J4yuo&oh=00_AQUeNpRpjldzDpSdfi7Bc89tph5v-tTwOMRQpuY12_o0Cw&oe=6B21F488",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=2572566529892689",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1680312400553955",
+    "collation_count": 1,
+    "collation_id": "2373962206696957",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "798380026700677",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/61582371536764/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Shaun Andersen, MD",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/927282360_1802681780991235_8495427869726743862_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=gi1gfIHMoKEQ7kNvwEvH12G&_nc_oc=Adp8TZFKcQAW3CfWY6ksgTLh5A2Gz_yvyqD93g8wxbzhb0YzQZ7LvPdFzm4P5lLoktk&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVUs0QNNqqwDWdSiWPKUNb6JsVgOlgm-VderWihVNiUSQ&oe=6B2205B2",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Always make sure to read product labels to see if a hydration drink really contains what they claim! @liquidiv Hydration Multiplier\u00ae Sugar-Free has zero artificial sweeteners, zero sugar, and clinically tested ingredients. Upgrade your hydration.\n#LiquidIVPartner"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Doctor",
+      "Medical Service"
+     ],
+     "page_like_count": 37050,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQMsF_r5euODfsvdH5yNnrntgR9J1j-Y2dhFdix00v2NTppmqS7-KJFTnXyPjzN4k3qzURnJ1ywtJQuOz92Bryp8L9FfzQ7oxjtS_gkaxA.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=uNWxZC2KK0cQ7kNvwHAhwtX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNDMyMDczMTQ4ODg0NjM5LCJhc3NldF9hZ2VfZGF5cyI6NTEsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_gTZDo7aP7jSuF-z9oBE9_-54Qhv_t9QlAxw5hxEe1eFIaIuPXvN-icoD2rMfIpR7ocRzZxeYeomiIlKKwgxK4cDmWdSuSkVMcYslT8vG6yRYfLgt4oylGlEeo&oh=00_AQVwUGbk6OswvfWYUFrAx6vu5A-y_QbNrUJMU3fC8AB9pQ&oe=6B21EE5A",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/924706125_3373231946197017_2431495037437602962_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4rWFCfkbm78Q7kNvwFeDj39&_nc_oc=AdrJVQKbYvxgby_8vzQQDXoDzi5H-AIECd0oQPiepMggQuGaVPwKkNEl00PHIyOMzQA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUv2QJzS-wIKyXzuDDStDu9ze5dX61MGZl-bav8mlFmsw&oe=6B222351",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQNOdumoafqyqGRmRMF4lt-DGWKh9f6VU1Mh3tmH3Nu7CrnxJ_sYBckU59LF7zSWpEGFAA-ZzMHH_SgMBZYxvaKYTt1NQSwA_6QoEu4M4w.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=RILBUhAoW4QQ7kNvwEX3z91&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxNDMyMDczMTQ4ODg0NjM5LCJhc3NldF9hZ2VfZGF5cyI6NTEsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3vxmEt4nGlb6nMRQBc0Jf33VGWaVf2UraZTX2maJ4YYpJ4dxhkSlqGpavLw1al_Kzd682LdVG5U4QdgTsf-oS7kB7nBMvbNwJmK6GDhd3rHXc-t3DC_gbY5xe0&oh=00_AQVzzYggUTsRP9sO55bgvRfx66EbGLzBUdWotf3mwW6Dhg&oe=6B2202A0",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1680312400553955",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1169703582177484",
+    "collation_count": 1,
+    "collation_id": "3146236008906151",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/868405788_3209530289248872_7091678125721259806_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=0jVpg3_y-Z4Q7kNvwHhVc3l&_nc_oc=AdoAX1yG5z1yk0a6frTRPF1qP55aFUlIRuwazgFcx5jsjxDyKuu6MMb4oB5UzsztON4&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVrRM-7qMv8N_JMmwFfJfZ--fVdGg5UzvYJyfAIiEqn6g&oe=6B2204B2",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Subscribe",
+     "cards": [],
+     "body": {
+      "text": "Hydration on repeat \ud83d\udca7 Subscribe on Liquid-IV.com and save 30% on your favorites!\u2728"
+     },
+     "cta_type": "SUBSCRIBE",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/pages/subscriptions",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPXObKPnUQBUVg-il8BIdNrv-bJEEl0cwxwXuh1nldulfpb3TeSPo3M8zW4nuLA3XPSbqsnagYK_0NtqLunWQOQKGJa94hWtd_ytC6XEMYySA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=uXx6YiXIkCgQ7kNvwEL4-vj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyNTQ3OTE0MjE3NjIzNzgsImFzc2V0X2FnZV9kYXlzIjo0MywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f09cdfb7b04beffc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zMTY5OEFFOTQ3NEE0OEM3OTVFNjY0Qzc2Qjk1NkREOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0RjExMDEwMTI3NjQzOUU5MDlGOTc2Nzc4NTQ5MjM4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaU7eSbka6BCBUCKAJDMywXQCwAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4Pi7Uo90erxItH175V3QuWF-yLU3H__OlhYLpOa8f7GUXSoW-2fkkVvdBMOQqm-C_PTYhWcmAeSmk1MuT4pUL3BRSx40gMeBR8SLLl4s_iSE5zl72Ncl1ftkxo&oh=00_AQUFkXsRiH55JEWldlGKFm0YwpZ7YYMppSQAM1nQCTcaug&oe=6B221655",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/863353935_1844438156726933_7818190206721003229_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9REXFvKx9uEQ7kNvwFVmzin&_nc_oc=Adrt1N6maVNNlLw5iTV7NcCzlGUfxlqO_azY75MFM3xbV8OreS7FtVf6bllGps4Zozs&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVVkhJQWBOesApCrFbsJP4p55rNVBIDXXw0fbWoCscZYg&oe=6B21F571",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOdoAcb1jTbr0IwnIMIlSOlBYmZnV3Dz7lqtNcCtxGRRhwjznYVDgorXht1_ZW1W34C4F1hIVR0YHSNgis0Osz1HdC_v9_TVvESUE63HA.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=9ksUHWW8Vs4Q7kNvwGBvtbG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MjI1NDc5MTQyMTc2MjM3OCwiYXNzZXRfYWdlX2RheXMiOjQzLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9nmpNLZD7njX_mfSbLJzdOWd-D-jEgYWWz5fqjbdaNPyh_s-9uPzdG2ok_ADXBQHY0qeQ0gc7f3m1R_8BpMapLaJfk3TlWXe3hunGtx3BQTkLTdOBGoYgXMrm0&oh=00_AQXZTHrtkTeeRnEhkpzYsd_OIsHtmRFQofJ6kqnzbs_yxw&oe=6B21F74C",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1169703582177484",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1464057042610328",
+    "collation_count": 1,
+    "collation_id": "1470043131291093",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/926076456_1175879431905848_2285030375497078255_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=cLVODKNiwo4Q7kNvwFGxQSN&_nc_oc=Adrt4YX0ilZd7NuRHPPRYtAf_yF-Ut2SfssBrAesxxzn3exXyFCWvdi9VkxYbcVde9w&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUKUkbSoL105tUOXrCqxPnDAw-NpNzA5IYP_cyKtb2C5A&oe=6B221EBD",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Hydrate the holidays with a *FREE mug when you pick up the NEW Limited Edition Cozy Caramel Bundle before it's gone."
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": "Limited time only. Online Exclusive",
+     "link_url": "https://www.liquid-iv.com/products/limited-edition-cozy-caramel-holiday-series-bundle-with-mug",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "FREE* Limited Edition Mug",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPwA7E5-TN_UiNzXsKoNDpdV5Z2V6UXBIxh74JdlGJTnubEBsds4s9SBpjclJn-tYr_LaY_sXjpxT_ots8hyAy5neU5HYHFxMhZhcA2o33d7w.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=doIIG2XgCqgQ7kNvwE-EBlo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwODIxMTk0ODgwNTcwOTYsImFzc2V0X2FnZV9kYXlzIjo2NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=84307883eb0e9f54&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FM0E1MDIxMDY5MDA0REJEOUEzNEJEMDQ4OENDQTBBMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U3RERCOUYyRUNCQjRCM0RCOUY4RUFGNUU1NzYxM0IyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQvIW70ovsAxUCKAJDMywXQBgp--dsi0QYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U41ONzJAneLJTCT77bbjWUdP4e6R0-YEvPjG69bBIF2N51OpxW_jczaorOZ2CZRCs-4v5Jo5h2Gno7eDVC1t1L42TWYzC8d12iK7cTIF4nMcz--7SV3vcZsrFSw&oh=00_AQWBQ8ZpADCuL149hBluFuKl99QpCzyqNsT588qRR65S0Q&oe=6B22075A",
+       "video_preview_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/931612148_1649572946086627_3688743595918479666_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LuPkOIt4UXgQ7kNvwEsIcf_&_nc_oc=AdqUKA-aJ2MHqtAcHP__DUV59n0VZjOCpG6aUPwkkh6QSyilVhQnXHYW97ckPs2k3ds&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUz-gRIzBCVoKKSvzDBPnlmEcYm_RSNEC9Qi-DMlaIC5Q&oe=6B220A53",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOFT8LUYTzx0acXiHnNHjGi0_MlJhoHZ3oZIMG1_4PkAzYzXJ8Bmkc7-g8NcUcKNdMymScFtCNYQrJxA7gi70db2eJLWoLwn-lpdqlydQ.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=3tpbmDVuljQQ7kNvwF0SUnG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTA4MjExOTQ4ODA1NzA5NiwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7pl1pid0PZtOnXRg8QrqK557V_vEidzQfNhHUAaXiEr439zh3jUshMpcM9AyxW5WCphAbA1aeOPjMOS9Yc_FbWbQ-9cXze6dWNewZEpnlLrrvDasHwHSuOJ_7o&oh=00_AQVOiE4urmolpsaPtC_m81fZX3fmZ5ygPuOoLvR9SX9gLg&oe=6B220430",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796803200,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796803200,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1464057042610328",
+    "start_date_string": "2026-12-09T08:00:00.000Z",
+    "end_date_string": "2026-12-09T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "2030725400940238",
+    "collation_count": 2,
+    "collation_id": "1107848738919259",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/928242379_4726015787670964_455698162963171492_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qNAuillr-rYQ7kNvwFoB3sm&_nc_oc=Adr7NkpxqX-S0EQmb0gTQsOCC2KMfA9j3XhNtdQT6v2F4r4DWsU5aXiPgfZYEN2f020&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWYfkP_mRRIG8jRHQZ3C32lu05pEcbE-Fy7JYGAWPc8YA&oe=6B220199",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Hydration is so much easier when you actually love the flavor. Find your next sugar-free obsession from Liquid I.V. today."
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/products/lemon-lime-hydration-multiplier-sugar-free?Flavor=Lemon+Lime&Size=14PK&selling_plan=21425094692",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Zero Sugar. Big Flavor.",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPb53K7VXBAR3isrgdWj4BD73cYOcIevnY4ryBj5EaJc2t6oDZrir_3Zre_nXlXBVFTusQWckbFYurQCn3n2VJ6qTwglaYG07OPoP4CHRujrw.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=2ygfR0nWCaIQ7kNvwEc3TDy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MTEyNzQ2MjA2ODY0OTAsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8c0b5109c8856821&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85N0NFNTA2QkVDOTE0ODE5OEMzMkNFMjhFQkY4QkZBM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M3MzE3RTY0MEQ4NDQxMzFBOUQyOTk4MjM0MEFFMzBDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa0wra2w9zcBRUCKAJDMywXQCeIMSbpeNUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ksFtj42VU-qpUiT5kWJ8ik77JzV2dKI-W8SNJtL3mSWH3iJHPE2JTeZEyBeLGaD2VJW0sj9q1AeospA05wCD-CkVTda9pC0JZ4GtcHvlolDVkKfrHGN9JH4Rc&oh=00_AQXPhWjQtxi4zrWoVZT7SZZFI-bsrBQb5IZOljSz9oUb8w&oe=6B21F8A1",
+       "video_preview_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/933076098_1167728726160742_6972500486409220958_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-rTKE40CrgEQ7kNvwGhwVTW&_nc_oc=AdpaToEXJ0jPeGuwjbjiKcN7SrDBIDEYLtDeFgmsdj0Iplnk3AVwBkvcA__oPMfeotk&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVR2b0Wujgk8rWH8mO0g-JeZbw4QSMvdNXFpBAuXk08Vw&oe=6B2224F2",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOr1SSTki5PzYY4KLIfIAqkL6oK_TbftvONrDAFBU4USI3ZUsC1CEb5-CN6M3W3XUU-_cl-Or9YNPiepdGSj47zuii1SicnC-vB5qJG4Q.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=wYPIp7Sy8fsQ7kNvwFFfOHG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYxMTI3NDYyMDY4NjQ5MCwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-LurJ3sjcO-0vG4jaqFEqRfBrKOdycWTXKs4p4gsIcHKUj8mUFkJ8-XJ32ZZdZwdJnzhQqoC7_os10ghkWYrTmPqawlobMzF0MX_ML3A5wskL2xpXfz_pK16sA&oh=00_AQX1wjCbnZwir-RNylEfbWdcOxCReJXxrEZVjRAi49qwwg&oe=6B220B0F",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=2030725400940238",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "40969243192660769",
+    "collation_count": null,
+    "collation_id": "1107848738919259",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/932457639_1910091680157860_1721469130944987816_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=76D1i6KBC2IQ7kNvwFB8jUS&_nc_oc=AdrjbTSQ3GsmBiFEncVD0BcIggfpDMcEr9cOCD9V06lP-vm5bvxoQoV0S9alcr8hZI0&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXddis4YrBhhqPyD517d_HdGMbRBBAmcczihXOXfpk8YQ&oe=6B2216CB",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Hydration is so much easier when you actually love the flavor. Find your next sugar-free obsession from Liquid I.V. today."
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/products/lemon-lime-hydration-multiplier-sugar-free?Flavor=Lemon+Lime&Size=14PK&selling_plan=21425094692",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Zero Sugar. Big Flavor.",
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPb53K7VXBAR3isrgdWj4BD73cYOcIevnY4ryBj5EaJc2t6oDZrir_3Zre_nXlXBVFTusQWckbFYurQCn3n2VJ6qTwglaYG07OPoP4CHRujrw.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=2ygfR0nWCaIQ7kNvwEc3TDy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MTEyNzQ2MjA2ODY0OTAsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8c0b5109c8856821&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85N0NFNTA2QkVDOTE0ODE5OEMzMkNFMjhFQkY4QkZBM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M3MzE3RTY0MEQ4NDQxMzFBOUQyOTk4MjM0MEFFMzBDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa0wra2w9zcBRUCKAJDMywXQCeIMSbpeNUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyRbrqlgKZNO_IKmZeIlkTtuCzBD_OLieyQRiaFeglg1AeLk-DjhV4dNWkhQEmQYHMf_MtRhDqiZIB_8dmUF6HZ0ypim3tSzxo3SWxcngCMt1Zolym1iqaEnjr8&oh=00_AQU14srWfnnNwG-vDHyNRl3vsxSqNwYUf_ZnW90fsXchOQ&oe=6B21F8A1",
+       "video_preview_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/932201221_4367828583361723_2243610824241388038_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DZE1RonQNVEQ7kNvwGG73Y8&_nc_oc=AdouxvgPYzst78Of1EJhesue0GC-T3Zp89wW8hHuRdha24NdtT-h6ybxMRLssxfltY8&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVE1_yac1QgEomStGV-w9zARRZrmx6kggQNzzqMyrqGew&oe=6B222462",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQOr1SSTki5PzYY4KLIfIAqkL6oK_TbftvONrDAFBU4USI3ZUsC1CEb5-CN6M3W3XUU-_cl-Or9YNPiepdGSj47zuii1SicnC-vB5qJG4Q.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=wYPIp7Sy8fsQ7kNvwFFfOHG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTYxMTI3NDYyMDY4NjQ5MCwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwLn7g88u10P809Wd74mvjI3yfMIk84oOppseYvxAriP5MX8s5Pfmi7D1Oc2n7Qy1-hKKf4VsKBPJMZtXlaBG0TQ2cslJ_Jht-GkuzxIT-5aO34YC-Xvcp9LbIw&oh=00_AQWYGws7o3nUV2tbSyqZdX_sVVcrVOyqeXgGOHjBRswbGA&oe=6B220B0F",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=40969243192660769",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "3869260573229587",
+    "collation_count": 1,
+    "collation_id": "1885930059497622",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "193687417155227",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/61554330809971/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Chanelica.r",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/932424379_1134654852688681_8924102420848679362_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=cwIh0BTnLj4Q7kNvwGQ2XnM&_nc_oc=AdoowfkFlEnbSh7hlx4Pp3MXK_t5eoF3Q3tJe0qY4rLrTO7Mc5EXLgRyI-fBSomaLUQ&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUyJ5wRCo6ITaZEvyFWOmP0ioBowVgJVau6kMk8_PuyiA&oe=6B221A3B",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "#liquidivpartner Sugar-free drink girlies, this one\u2019s for us! 0 sugar, 0 artificial sweeteners, and 10 @liquidiv sugar-free flavors to choose from. #healthyliving #healthylifestyle #wellness #healthandwellness"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Health/beauty"
+     ],
+     "page_like_count": 13190,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQPkk941Wqt59jsP1UfTr8pOq9pDBGLZa3K7kLpY7sKVxpo0N_yT9sgc_WFG04Kieww0sC60NWBtgoY9ZhO6B9e_QsCyV27KVWTKqTIzCg.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=KVTOjmXDTecQ7kNvwGfvCC_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyMDMyMTk3MjkwODEwOTU5LCJhc3NldF9hZ2VfZGF5cyI6NDgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1VIzLACC1G4BRQe255LMaDjv5kEcF_jpamaZL-TgCaesk9gMS6YyyT40Ay-0sSqDyivusbTmZ9CaVlPJzF7kag_Jjhv8Xci61_194DS0AfnaN3YIL6gtdkCY78&oh=00_AQUcFOA2Ms-BJvf4CCYJAlblhTgHcmDT6_aMVnkxzdWWYw&oe=6B21F56B",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/935564237_1490581779701788_4051996859547390640_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GTYGH75t8-sQ7kNvwGKyp-s&_nc_oc=AdpnOE3rR0ICnUlOQNbTOTajCpxRCqEpURI44-LJg9qp57SElPN8UYsCcOMpv1oUYE8&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXhLuA9-rd3W3bZyJrwJvDWVhcTaL-7_jPrvF-E6i3jEQ&oe=6B221D19",
+       "video_sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPUw5NUrbmmisX0XO_tw1muya8qvlJh8cHVs9zhRDdPBLOzZpTgbFQ-s9xs-MMVRINUJOssD034j1qRIucFjVQ4WTJ3Mf4okZnbx6EBog.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=NRX1wNY9cYsQ7kNvwF3xmCU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoyMDMyMTk3MjkwODEwOTU5LCJhc3NldF9hZ2VfZGF5cyI6NDgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5h6bKOSCvGBgcdLo1VhwKs6igyZuYTnsfOhfG7zKmhP1OG_uDz04QGuDP3vn1oE-DxRQK18YBSxpYT6ctvpF2dTezltRMRAvlB-JKSNVW-SpyJgwj3sq9qtVRQ&oh=00_AQUtp5MFIsI5hHGXj5lPuX5OEldV5B8lY7-bklyX6RDm7w&oe=6B21EFE5",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=3869260573229587",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1168480359264741",
+    "collation_count": 2,
+    "collation_id": "1805346377188582",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "1215983658257277",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/61590612155107/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Ced.mcfadden",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/927491293_1563191655613425_5450525661356872029_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wjtmCzX6gwIQ7kNvwFXFpJs&_nc_oc=AdrOtOeeADmaSDBo6sA0V7kspehxPeMhckbb1LCfUz1lsVE1L1lDrLeM5Y_yKscN5Ng&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWIDHNQlNYUhpXS_sK8Fpza0N8eUR5b0qqSKBJHvjoDmQ&oe=6B21FB62",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Before I buy a hydration drink, these are the five things I look for. \u2705\n\n1. Taste. If I don\u2019t enjoy it, I won\u2019t drink it consistently.\n2. The label. Check for sneaky sugar and artificial sweeteners.\n3. Electrolyte balance, because more sodium doesn\u2019t automatically mean better.\n4. Does it actually hydrate better than water alone?\n5. Formula, Ratio of Electrolytes + Glucose.\n\nThat\u2019s why I landed on Sugar-Free Liquid I.V. Hydration Multiplier. O sugar, 0 artificial sweeteners, and more hydrating than water alone. That\u2019s how you choose well.\n\nWhich of the five matters most to you?\n\nPaid partnership with @liquidiv\n#LiquidlVPartner #ALYND"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Coach"
+     ],
+     "page_like_count": 0,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQMD1Z_HQrOaBc33eEuuc7RxzmHQk_W9Tm0P1tudZ28QsWWEc9h5hOyQxgZ7hSJKNe1wEWJPWLpaoE5nHw_Bx-YFdlzfRI1UGJXg8eC-7A.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=M7dMCCNKQ7QQ7kNvwGdXQB-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjo0NDkzNTEyNTY0MjQ0Nzc3LCJhc3NldF9hZ2VfZGF5cyI6NTEsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9yH4gEbcuqt1kJ75NS_cfY3bxrM6wecc1wuKKs6UmzMoVJKR6tjyz0doZ6hjgoUU8fBz91LfUQogyMsr8xJTyyRmIpKEDHypwa7nPRqI2ZnReYCeJ3Q480zqvY&oh=00_AQWJu6l-EO70fKOBEhDMSfn01fGM7ni0MYKc5Fr0njhDgA&oe=6B2201F3",
+       "video_preview_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/929423750_1824096875540278_1646755176299578870_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=hGTt6z7BnlcQ7kNvwEo_UUH&_nc_oc=Adq9uaLeqpzfiSlUU0qA5ktCwaX2dWlLtsqCdDwKv27YxL3jyBKQ4ElXwLE7vwL-Q04&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVBxIZPyPlhiSQxcDfRkP_hhzbw5XBk11KseRVwdJthOw&oe=6B2217BC",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQNfnHJBR9toyGTRirCgIYXUAS039jEl0mKJPfaWP3gkca8sDqNLAcrYcNryi8czRIehzQKN1TewEdFCIwAOMtO5ROyjOhitDQqLbql8GA.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=sdMBS84ab94Q7kNvwH4rBJ1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjo0NDkzNTEyNTY0MjQ0Nzc3LCJhc3NldF9hZ2VfZGF5cyI6NTEsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7Yk2oJnMpsdtcHjr3YlYMAYL6AGUSx0LxV1i1TBrddZqZOz10vNcIjOt8m3ViMmWZD-QBxjc2gAPOb89mzG_-vmbenebnYjOqRhPLPjqjFEVttRln7MMEQF3Hk&oh=00_AQWUYQnvclAnHW1MiZd3fxdTYNOWYCAeh2h7ZJ_X0cOoow&oe=6B21F983",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1168480359264741",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1420647060012351",
+    "collation_count": null,
+    "collation_id": "1805346377188582",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "1215983658257277",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/61590612155107/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Ced.mcfadden",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/930799652_2403193083546928_5978344794703908569_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jsUsp7zgnuoQ7kNvwFStVYs&_nc_oc=AdroY5vxZAzKDjIjj5rL23av86tL3JnFrlvk_jkdQOkHdpHQMrd9xj5ybEaFIhL3qQw&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQWyAqF2AO1fAJbKezlF9T5gRFMIej91bNw67lEh3qDFZA&oe=6B2222BE",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [],
+     "body": {
+      "text": "Before I buy a hydration drink, these are the five things I look for. \u2705\n\n1. Taste. If I don\u2019t enjoy it, I won\u2019t drink it consistently.\n2. The label. Check for sneaky sugar and artificial sweeteners.\n3. Electrolyte balance, because more sodium doesn\u2019t automatically mean better.\n4. Does it actually hydrate better than water alone?\n5. Formula, Ratio of Electrolytes + Glucose.\n\nThat\u2019s why I landed on Sugar-Free Liquid I.V. Hydration Multiplier. O sugar, 0 artificial sweeteners, and more hydrating than water alone. That\u2019s how you choose well.\n\nWhich of the five matters most to you?\n\nPaid partnership with @liquidiv\n#LiquidlVPartner #ALYND"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      "Coach"
+     ],
+     "page_like_count": 0,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQMD1Z_HQrOaBc33eEuuc7RxzmHQk_W9Tm0P1tudZ28QsWWEc9h5hOyQxgZ7hSJKNe1wEWJPWLpaoE5nHw_Bx-YFdlzfRI1UGJXg8eC-7A.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=M7dMCCNKQ7QQ7kNvwGdXQB-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjo0NDkzNTEyNTY0MjQ0Nzc3LCJhc3NldF9hZ2VfZGF5cyI6NTEsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0G6XbiOypDdYoMMwJbOsreolKSiJVYTkacYaDUqiUPn-d4tHjFBanpiXcAiSAW4OSwTTjJ16sAqy7qgNfQnnqwduicv71Xb3y8hXG7vNnC5m5bmNaxj99wZvYI&oh=00_AQX1H9r1AK82-Ce5noAbjkRjQ0vE1R6yxS74AwKpwa4deA&oe=6B2201F3",
+       "video_preview_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/926954564_1141285075481731_838714843276896612_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ZKudoXk989wQ7kNvwHSv8oy&_nc_oc=AdqloKQrA80AXZ55OaPNF35hxtllF_yCwfzJwX9LJC1UiU0NgqpLFjouwUQTyhrave8&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUYMTL6URLkRq5hBWIb2XnIWgeAyHq9U-qU37tltjONZQ&oe=6B221CA7",
+       "video_sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQNfnHJBR9toyGTRirCgIYXUAS039jEl0mKJPfaWP3gkca8sDqNLAcrYcNryi8czRIehzQKN1TewEdFCIwAOMtO5ROyjOhitDQqLbql8GA.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=sdMBS84ab94Q7kNvwH4rBJ1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjo0NDkzNTEyNTY0MjQ0Nzc3LCJhc3NldF9hZ2VfZGF5cyI6NTEsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7dJvdEUI8d-211Dg1ZWI_473td4CxOFUCXWiOURyZy8W2mo6s-bsf6146YVpqUP-doi_Z9CxeoO3ROyZfU7KNH60U0FQ0XqL-19M6szotvzGMD3a_hxPsoSyVI&oh=00_AQX5UdqJN8zIfS9dv9kx4bHXmQ8EtbMySMvLsGOq39ci3Q&oe=6B21F983",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796198400,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1420647060012351",
+    "start_date_string": "2026-12-02T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1896722578175572",
+    "collation_count": 1,
+    "collation_id": "1500955925277942",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": null,
+     "page_id": "609555915738248",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/liquidiv/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Liquid I.V.",
+     "page_profile_picture_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/936184119_4308936799241730_1458473221977331278_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3tfuJj6wKAgQ7kNvwEoDTTo&_nc_oc=Adq4W6vAibXKJgrxZVECZJ-blFDntzvTWmGGrIvySFYOIo6esKtQxDNUpZSahbWXckg&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVRav7a_J11ZsJ_GaB7oKS6DsYNdWUoDeziGxYh-77xgw&oe=6B21F794",
+     "event": null,
+     "caption": "liquid-iv.com",
+     "cta_text": "Shop now",
+     "cards": [
+      {
+       "body": "Hydrate the holidays with 1 FREE limited edition Hot Chocolate bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!",
+       "cta_type": "SHOP_NOW",
+       "caption": "",
+       "link_description": "Buy Any 3 Get 1 FREE",
+       "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+       "title": "Limited Time Offer",
+       "cta_text": "Shop Now",
+       "video_hd_url": null,
+       "video_preview_image_url": null,
+       "video_sd_url": null,
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/939781781_1465888864998177_6292738784412278930_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=n2v-5B3DgFQQ7kNvwEniyoT&_nc_oc=AdpQHHf2WNfy9lijgkRJvmGEDNH38t4HPPhpD0dZllKKqzIH7tATW_YbHuBZ8LxL-YA&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUlPYIQIzHm-CPBu4FzvKDO2mHY1tZZDBc2avKFCOhg4g&oe=6B221B8C",
+       "resized_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/937551723_1006190768704915_2285479056486518454_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TiQdv1iWZt4Q7kNvwEwxmIZ&_nc_oc=AdrirIYdZm4inkWGxkAa7lGXxVW0laUks3akFnggFXcdjtiJvY20hWe90P4ecHxkFlY&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXiJma9l91j5org1Bt8N5IQbIhRtKst3cB0aum94ZXvtA&oe=6B21F10F",
+       "watermarked_resized_image_url": ""
+      },
+      {
+       "body": "Hydrate the holidays with 1 FREE limited edition Hot Chocolate bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!",
+       "cta_type": "SHOP_NOW",
+       "caption": "",
+       "link_description": "Buy Any 3 Get 1 FREE",
+       "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+       "title": "Limited Time Offer",
+       "cta_text": "Shop Now",
+       "video_hd_url": null,
+       "video_preview_image_url": null,
+       "video_sd_url": null,
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/936867183_1149611150805633_9012873064703909773_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FtLVb-rfLzcQ7kNvwFi54Yd&_nc_oc=AdoM1RSMuAUXB189uQ6lJuHPU2NlQrsliEJrVEX7VuP4ucmOPVmT1VhHSAUxlCO3lsM&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVFwVfc5b8jtAsuXBJltTlPUtUUNaV0fz5-mcaT8MlgkQ&oe=6B221937",
+       "resized_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/937059030_1497043659045086_4137005300467864004_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=28y_2QlrEpEQ7kNvwHm3vnQ&_nc_oc=AdrLEtwAhs2rcA-Qk4Tr8ss7N8tKGkC-qOisf5KcLS1ue0B34XOVUjBfiXxOFRQbjP0&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQW9y8dXs_W123w4aso3bkushgeS_bSa1c4sqZnsbcDMJg&oe=6B21FEEA",
+       "watermarked_resized_image_url": ""
+      },
+      {
+       "body": "Hydrate the holidays with 1 FREE limited edition Hot Chocolate bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!",
+       "cta_type": "SHOP_NOW",
+       "caption": "",
+       "link_description": "Buy Any 3 Get 1 FREE",
+       "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+       "title": "Limited Time Offer",
+       "cta_text": "Shop Now",
+       "video_hd_url": null,
+       "video_preview_image_url": null,
+       "video_sd_url": null,
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null,
+       "image_crops": [],
+       "original_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/937038670_1027609533001616_8078673514871943708_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=IZCG2uDoqYUQ7kNvwHE3KG5&_nc_oc=AdqHxfIkXN4VWK2Rw4LIVgssGhmcav14HzrKHa-1cvMAMXANw2Ud5etmDMtcz-GRE4c&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQVY2mxak-ipRPvIa6fzPL2D8DXwZsnLIp47Gmq9udMfFg&oe=6B2213DA",
+       "resized_image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/935907597_1856565195346697_3187191761878977080_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=tT1GYzhmYWwQ7kNvwEbrf3R&_nc_oc=AdrRGl2VLd6WwuxJzjPFNiSlutkhOt0kBA3x70UrTbnTxuzhCrYMTLE-Ic4pVkIqFHo&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQUJSJa-_NpKj4NhAuHLfWXP4MaEzlmbUaVIqmc5qJf4JQ&oe=6B21FCD6",
+       "watermarked_resized_image_url": ""
+      }
+     ],
+     "body": {
+      "text": "Hydrate the holidays with 1 FREE limited edition Hot Chocolate bundle (18 sticks) when you purchase any 3 Liquid I.V. packs!"
+     },
+     "cta_type": "SHOP_NOW",
+     "display_format": "DCO",
+     "link_description": "Buy Any 3 Get 1 FREE",
+     "link_url": "https://www.liquid-iv.com/pages/build-your-own-hc-multiplier-bundle",
+     "images": [],
+     "page_categories": [
+      "Health & wellness website"
+     ],
+     "page_like_count": 213504,
+     "title": "Limited Time Offer",
+     "videos": [],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1896722578175572",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   },
+   {
+    "ad_archive_id": "1163769432692331",
+    "collation_count": 2,
+    "collation_id": "1613756543263991",
+    "is_active": true,
+    "page_id": "609555915738248",
+    "page_is_deleted": false,
+    "snapshot": {
+     "branded_content": {
+      "page_id": "609555915738248",
+      "page_is_deleted": false,
+      "page_profile_uri": "https://www.facebook.com/liquidiv/",
+      "page_name": "Liquid I.V."
+     },
+     "page_id": "441319512387770",
+     "page_is_deleted": false,
+     "page_profile_uri": "https://www.facebook.com/61564621025389/",
+     "root_reshared_post": null,
+     "byline": null,
+     "disclaimer_label": null,
+     "page_name": "Parkerhenry7 Connected Page",
+     "page_profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/936488126_1836746910967791_4548323187746783989_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=R8h9gukhJUUQ7kNvwFgLiLL&_nc_oc=AdqXxwzvpklvwSGiIzKA8KD6P-CqBy4q9g9qNtYyrlyM19lGzO0DLLheICk1J6-FyUY&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQXfphg2EmqO1guhkH9fzqm7KMmZVaPMUYeMZ8Xy5ygfeg&oe=6B220824",
+     "event": null,
+     "caption": "www.liquid-iv.com",
+     "cta_text": "See details",
+     "cards": [],
+     "body": {
+      "text": "#LiquidIVPartner surviving the \u2018ber months by staying hydrated this year!! @liquidiv"
+     },
+     "cta_type": "SEE_DETAILS",
+     "display_format": "VIDEO",
+     "link_description": null,
+     "link_url": "https://www.liquid-iv.com/collections/all",
+     "images": [],
+     "page_categories": [
+      ""
+     ],
+     "page_like_count": 11,
+     "title": null,
+     "videos": [
+      {
+       "video_hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPO-6M7YUXUxE-IhUJy_BwJfPSgNwUABXvmNjK4MFs7xoG47rgCXQTpf6WR983OArjHFFMkM1daXfaE1mn_8POjzWKS3Ljr4RV5KrMcqw.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=FWafBDR670AQ7kNvwHrnE-2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMTMxMjAyMTQyNjc3NDY0LCJhc3NldF9hZ2VfZGF5cyI6NTQsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwAkbPtQprQP9TlDx2S3TMMwdzlc3TB6imf_Ik7nQzcTIrBqyEu7z23MGIeFLsGR6w1iOZKWrTvxTilRPMpWpAB9CvtFKRgy3A9E-YHzUeD4k8lJuM-1ZFcYw64&oh=00_AQXm0THOQEmEuuXwapJ4e7Ssz3Qie7lllW3lMGtWPCLtjw&oe=6B222375",
+       "video_preview_image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/933409606_1195738056470032_9180773321571281017_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jBRNN2eN-tcQ7kNvwEy6gxl&_nc_oc=AdpldvtT7dxYTH8FSs42yMKHuG6F6019rycKy9CIQ6gD93IrR7fKL5HnvpP9Tafwsks&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_ss=78389&oh=00_AQU5aLxf53rbNdqbEi9sg1qDZaS81HzWhYhQfKmmHo7n7w&oe=6B221FD6",
+       "video_sd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQMzH-PW7OpfiEx-tFt8cRneMAZYRCZ0AaByv91kHuOXF07xGZ12QO75ZXhFCc9QF0nFKDjI93VRVuiPPU4ZOQV8RJV-UbU70HtbpGrMuw.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=ohemZ1BVAhcQ7kNvwF_TewK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxMTMxMjAyMTQyNjc3NDY0LCJhc3NldF9hZ2VfZGF5cyI6NTQsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjozNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qupm0NAY3Qz67Z3Vnye6_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U73isY8Kf0vpWnpf1n-wVWIb3tfFduVTnnlrB1UrGqTnCVxoOVHXKDD_PsbRvEBw0kn_HlFAi_itxFsFtJvW2WV-DVHEY4hFbNpQ1wNeaTpGm6oznb5ceuF3ymo&oh=00_AQUMh9jtX1X-MHgoDpf2DviDmz0oIs3FYtq0oPIuLbY4gA&oe=6B2207C4",
+       "watermarked_video_hd_url": null,
+       "watermarked_video_sd_url": null
+      }
+     ],
+     "is_reshared": false,
+     "extra_links": [],
+     "extra_texts": [],
+     "extra_images": [],
+     "extra_videos": [],
+     "country_iso_code": null,
+     "brazil_tax_id": null,
+     "additional_info": null,
+     "ec_certificates": []
+    },
+    "has_user_reported": false,
+    "report_count": null,
+    "menu_items": [],
+    "state_media_run_label": null,
+    "page_name": "Liquid I.V.",
+    "impressions_with_index": {
+     "impressions_text": null,
+     "impressions_index": -1
+    },
+    "gated_type": "ELIGIBLE",
+    "categories": [
+     "UNKNOWN"
+    ],
+    "is_aaa_eligible": false,
+    "contains_digital_created_media": false,
+    "reach_estimate": null,
+    "currency": "",
+    "spend": null,
+    "end_date": 1796976000,
+    "publisher_platform": [
+     "FACEBOOK",
+     "INSTAGRAM",
+     "WHATSAPP",
+     "THREADS"
+    ],
+    "start_date": 1796284800,
+    "contains_sensitive_content": false,
+    "total_active_time": null,
+    "regional_regulation_data": {
+     "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+     },
+     "tw_anti_scam": {
+      "is_limited_delivery": false
+     }
+    },
+    "is_transparency_by_location_eligible": false,
+    "hide_data_status": "NONE",
+    "fev_info": null,
+    "ad_id": null,
+    "targeted_or_reached_countries": [],
+    "url": "https://www.facebook.com/ads/library?id=1163769432692331",
+    "start_date_string": "2026-12-03T08:00:00.000Z",
+    "end_date_string": "2026-12-11T08:00:00.000Z"
+   }
+  ],
+  "searchResultsCount": 153,
+  "cursor": "AQHTc6_2lsABhbOzPwXSR7aOy_czUSzCkeue_P-k6ZqMbfjfTZH_6eWpG2Rb3KNQyhDpBMNollMoFbW4ilbsZN4mWw"
+ }
+}

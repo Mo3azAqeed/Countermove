@@ -1,0 +1,131 @@
+{
+ "endpoint_id": "adyntel.tiktok-ads.library.search.company",
+ "params": {
+  "company_domain": "drinklmnt.com",
+  "influencer_ads": true
+ },
+ "status": 200,
+ "cost_usd": 0.022,
+ "call_id": "01a266336f7473198b6fbe71a5f3ca61",
+ "body": {
+  "advertiser_data": {
+   "tt_seller": true,
+   "is_organization": 1,
+   "commerce_user": true,
+   "commerce_category": "Shopping & Retail",
+   "download_link_ios": null,
+   "download_link_android": null,
+   "bio_link_risk": 9,
+   "follower_count": 43796,
+   "following_count": 53,
+   "heart_count": 56291,
+   "video_count": 407,
+   "friend_count": 35,
+   "nickname": "Drink LMNT",
+   "signature": "More Salt, Not Less \u26a1\ufe0f",
+   "verified": true,
+   "create_time": 1648641064,
+   "created_at": "2022-03-30T11:51:04+00:00",
+   "private_account": false,
+   "secret": false,
+   "handle_modified_at": null,
+   "nickname_modified_at": "2022-06-03T19:27:00+00:00",
+   "language": "en-US",
+   "avatar": {
+    "larger": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7348780339353321514~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=b0cdd4b8&x-expires=1797181200&x-signature=wkE7jy2w8N%2Bc8jdiw%2BpdjOQzYZU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "medium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7348780339353321514~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=55cc4b87&x-expires=1797181200&x-signature=gzw%2FxypUihFUihwdHkeVbeWHBHo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+    "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7348780339353321514~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=f76a9a8a&x-expires=1797181200&x-signature=ppzSwc%2BwAmYsTrW6Emh26x0vbTk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5"
+   },
+   "id": "7080858706406327342",
+   "sec_uid": "MS4wLjABAAAAzGtjtbrb9pPrEgTF8XICw5K-ScqxWLgZXta2FZ3AgBXukNLSwVRElmo0cZmDta44"
+  },
+  "handle": "drinklmnt",
+  "brand_ads": [],
+  "continuation_tokens": {
+   "brand_ads": "1686844332000",
+   "influencers": {
+    "drinklmntpartner": "20"
+   }
+  },
+  "influencers": [
+   {
+    "handle": "averyy.mccollum",
+    "uid": "6726978061588579333",
+    "nickname": "AVERY",
+    "bio": "KENTUCKY\ud83e\udd38\u200d\u2640\ufe0f\ud83e\udd38\u200d\u2640\ufe0f\ud83e\udd38\u200d\u2640\ufe0f\n\ud83d\redacted@example.com",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_self_disclosed",
+    "bc_type": 0,
+    "discovered_via": "#drinklmntpartner",
+    "sample_ad": {
+     "aweme_id": "7396151105576553758",
+     "url": "https://www.tiktok.com/@averyy.mccollum/video/7396151105576553758?_r=1&u_code=f0ma52b2k0gf9b&preview_pb=0&sharer_language=en&_d=f0mf81jmake9gb&share_item_id=7396151105576553758&source=h5_m",
+     "thumbnail_url": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast8-p-0068-tx2/os2I0UiSlYUN7kqECzNfa3AEBPAOiiBt0AMzjI~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_334700ed&x-expires=1797094800&x-signature=TibslmHsRSB6w%2Fl6kQJ2oBNcZGg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&biz_tag=tt_video&s=CHALLENGE_AWEME&sc=cover",
+     "posted_at": 1722050639,
+     "desc": "thankyou so much!! @drinklmnt #pr #foryou #drinklmntpartner ",
+     "is_ad": false,
+     "ad_source": null,
+     "bc_type": 0,
+     "stats": {
+      "play_count": 1292,
+      "digg_count": 133,
+      "comment_count": 6,
+      "share_count": 0,
+      "collect_count": 1,
+      "download_count": 0
+     },
+     "music": {
+      "title": "original sound - averyy.mccollum",
+      "is_commerce_music": true,
+      "is_original_sound": true
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "US",
+     "duration": null
+    }
+   },
+   {
+    "handle": "megomylego",
+    "uid": "74072604814217216",
+    "nickname": "megan ann \ud83d\udc8b\ud83d\udc8c\ud83d\udc07\ud83e\udea9",
+    "bio": "23 | \ud83c\udde8\ud83c\udde6\ud83c\uddf5\ud83c\uddf9\njust a girl sharing a little bit of everything \u2661\nlifestyle | beauty | fashion | daily vlogs\n\ud83d\udc8c redacted@example.com",
+    "follower_count": 0,
+    "aweme_count": 0,
+    "total_favorited": 0,
+    "trust_tier": "paid_self_disclosed",
+    "bc_type": 0,
+    "discovered_via": "#drinklmntpartner",
+    "sample_ad": {
+     "aweme_id": "7466292958371794182",
+     "url": "https://www.tiktok.com/@megomylego/video/7466292958371794182?_r=1&u_code=f0ma52b2k0gf9b&preview_pb=0&sharer_language=en&_d=f0mf81jmake9gb&share_item_id=7466292958371794182&source=h5_m",
+     "thumbnail_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/oknAJE7CqC1IZAFRvBNQb9TAAnEtQhfEenMDEG~tplv-tiktokx-origin.jpeg?dr=1347&refresh_token=v3_23711e97&x-expires=1797094800&x-signature=Oh6aHOdyMzval8e2gAm0EdxW4g0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=c0f880ed&idc=no1a&biz_tag=tt_video&s=CHALLENGE_AWEME&sc=cover",
+     "posted_at": 1738381803,
+     "desc": "thank you so much @Drink LMNT \ud83d\ude4c\ud83c\udffb\ud83e\udd29\u2728  #drinklmnt #drinklmntpartner #review #prpackage #onetimepackage #drinktok #saltwater #gifted #fyp #trending #canada #ontario #microinfluencer #contentcreator #college #collegestudent #creatorsearchinsights ",
+     "is_ad": false,
+     "ad_source": null,
+     "bc_type": 0,
+     "stats": {
+      "play_count": 523,
+      "digg_count": 46,
+      "comment_count": 2,
+      "share_count": 0,
+      "collect_count": 0,
+      "download_count": 0
+     },
+     "music": {
+      "title": "green to blue sped up",
+      "is_commerce_music": false,
+      "is_original_sound": true
+     },
+     "anchors": [],
+     "shop_product_url": null,
+     "region": "CA",
+     "duration": null
+    }
+   }
+  ]
+ }
+}

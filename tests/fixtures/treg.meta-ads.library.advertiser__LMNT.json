@@ -1,0 +1,53 @@
+{
+ "endpoint_id": "treg.meta-ads.library.advertiser",
+ "params": {
+  "company_name": "LMNT"
+ },
+ "status": 200,
+ "cost_usd": 0.001,
+ "call_id": "01a2663248ed72cd8a5d2c2d8d44fe9d",
+ "body": {
+  "output": {
+   "ads": [],
+   "page_id": null,
+   "page_name": null,
+   "count": 0,
+   "next_cursor": null
+  },
+  "raw": null,
+  "_treg": {
+   "served_by": null,
+   "outcome": "miss",
+   "tried": [
+    {
+     "endpoint_id": "scrapecreators.x.v1-facebook-adlibrary-company-ads",
+     "provider": "scrapecreators",
+     "outcome": "miss",
+     "status": 200,
+     "charged_micro": 0
+    },
+    {
+     "endpoint_id": "crawl4ai.meta-ads.library.advertiser",
+     "provider": "crawl4ai",
+     "outcome": "miss",
+     "status": 200,
+     "charged_micro": 0
+    },
+    {
+     "endpoint_id": "anyapi.facebook.company_ads",
+     "provider": "anyapi",
+     "outcome": "miss",
+     "status": 200,
+     "charged_micro": 1000
+    }
+   ],
+   "charged_micro": 1000,
+   "dropped": [
+    {
+     "endpoint_id": "adyntel.meta-ads.library.advertiser",
+     "why": "needs {company_domain}"
+    }
+   ]
+  }
+ }
+}

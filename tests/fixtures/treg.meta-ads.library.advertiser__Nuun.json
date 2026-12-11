@@ -1,0 +1,1239 @@
+{
+ "endpoint_id": "treg.meta-ads.library.advertiser",
+ "params": {
+  "company_name": "Nuun"
+ },
+ "status": 200,
+ "cost_usd": 0.00165,
+ "call_id": "01a26632f4627e7f9b94a8fc4e978e80",
+ "body": {
+  "output": {
+   "ads": [
+    {
+     "ad_archive_id": "1074176382306152",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1074176382306152",
+     "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7XBgbMsjmzhHcdvdaD-o2HUNGWYDSQywBK8pOThNG7-ZMQseCDlar0Atg_xDbXGI27cjNS5PHsFVXi3J1cpUtt4RnQf_DECDlQasGk1iJYc_2AOYtBeOM5k2Wg&oh=00_AQWdmWa5-fYG6B19GDqSAdmreICaXtqKcLm3otiLQWJFmA&oe=6B22093C"
+      },
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6eCT-tT5P8KvkOPN8uk1kdlkR8tIpWvuuWR3TrUknofadjJL3M02fjjFnytBCSrKoTysx9-r4C9M2hSlfL3aRTURXppRCmu-fNSlmmHAkAHo_VbewtCCChwQSc&oh=00_AQVi0jGJ4W9OqbIt8-htOgYQxUoCFjWDiNtuJcD-apshwg&oe=6B22093C"
+      },
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6tSDw-1AHmOUwq9U2ECcYcXd9LzUVLFhoWE-7WeraUkv-1Y1_HR4JOsUX0BM5WvteIeC8oJXk_o-NnghUnozgQUvC6etd-n1qmYg035nx88EnaW5nWv7d1K7pU&oh=00_AQUPRPJzZA2HcRkZIg2qjsJooHUgPCsF4xDpyjJ9m7ufKw&oe=6B220DF0"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 2,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7XBgbMsjmzhHcdvdaD-o2HUNGWYDSQywBK8pOThNG7-ZMQseCDlar0Atg_xDbXGI27cjNS5PHsFVXi3J1cpUtt4RnQf_DECDlQasGk1iJYc_2AOYtBeOM5k2Wg&oh=00_AQWdmWa5-fYG6B19GDqSAdmreICaXtqKcLm3otiLQWJFmA&oe=6B22093C",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6eCT-tT5P8KvkOPN8uk1kdlkR8tIpWvuuWR3TrUknofadjJL3M02fjjFnytBCSrKoTysx9-r4C9M2hSlfL3aRTURXppRCmu-fNSlmmHAkAHo_VbewtCCChwQSc&oh=00_AQVi0jGJ4W9OqbIt8-htOgYQxUoCFjWDiNtuJcD-apshwg&oe=6B22093C",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6tSDw-1AHmOUwq9U2ECcYcXd9LzUVLFhoWE-7WeraUkv-1Y1_HR4JOsUX0BM5WvteIeC8oJXk_o-NnghUnozgQUvC6etd-n1qmYg035nx88EnaW5nWv7d1K7pU&oh=00_AQUPRPJzZA2HcRkZIg2qjsJooHUgPCsF4xDpyjJ9m7ufKw&oe=6B220DF0"
+     ]
+    },
+    {
+     "ad_archive_id": "1811259593398601",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1811259593398601",
+     "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4VHYlUwnzQNA76KSrhEdEtkbK-4RH6l-BneROVpul3GXNQQMwne3z1306MhnqN9RkhsapqvEuH3gyzmWoLPMSsBvPTlslLhcV3eHlHWonKMgvOFnHEa2LzZ6tA&oh=00_AQW6i2YPFFIi8bD2O36Upa6KSzqGATHc63seKuHYzLtBVw&oe=6B22093C"
+      },
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U68OVUDEfoZOHjdIaXNDDD9RfoNoBAlz37Q72Cm-aEyF9RYw-lHX4EzpoPKElSghq6Zr7m_XfZWk2SEhTj1zXGR7AIvZSmD3UIIXiktd0KfsbzUwE3nAyp379nU&oh=00_AQVkMSA0soz8S1d4nDBt_fOPR-dJkZsEqSCJl544I2ipGg&oe=6B22093C"
+      },
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxCYudhtX39fOy94at2WkTt3H8QAovxLJaf_16Fc42PUcr08jdJE1dEOEx2_tkuYcQX2RHSXKvNVKJBTogTIZP_6kxw_18MLh8Lm1o7oLbAuq5LNqK-vcXeIxr4&oh=00_AQV-Kl1TY42bf3IeVbeFFa5yp64DquxVvpeiVuAhEIMTPA&oe=6B220DF0"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": null,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4VHYlUwnzQNA76KSrhEdEtkbK-4RH6l-BneROVpul3GXNQQMwne3z1306MhnqN9RkhsapqvEuH3gyzmWoLPMSsBvPTlslLhcV3eHlHWonKMgvOFnHEa2LzZ6tA&oh=00_AQW6i2YPFFIi8bD2O36Upa6KSzqGATHc63seKuHYzLtBVw&oe=6B22093C",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U68OVUDEfoZOHjdIaXNDDD9RfoNoBAlz37Q72Cm-aEyF9RYw-lHX4EzpoPKElSghq6Zr7m_XfZWk2SEhTj1zXGR7AIvZSmD3UIIXiktd0KfsbzUwE3nAyp379nU&oh=00_AQVkMSA0soz8S1d4nDBt_fOPR-dJkZsEqSCJl544I2ipGg&oe=6B22093C",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxCYudhtX39fOy94at2WkTt3H8QAovxLJaf_16Fc42PUcr08jdJE1dEOEx2_tkuYcQX2RHSXKvNVKJBTogTIZP_6kxw_18MLh8Lm1o7oLbAuq5LNqK-vcXeIxr4&oh=00_AQV-Kl1TY42bf3IeVbeFFa5yp64DquxVvpeiVuAhEIMTPA&oe=6B220DF0"
+     ]
+    },
+    {
+     "ad_archive_id": "1056452504136497",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1056452504136497",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3mOLJW9SfxwyshMH878rpy3MBb1vbYHU27Czl8by1OIWsZcDxda4szRn6lQeprPgK0SbfJYZY9k-2kIJPok8blw9q0UmzRzWUyGLqmqV5-LhrLgrzbw5ypM6E0&oh=00_AQXzwcmoeMnEZvffyEFMFf0np80P3BtH4OEeRafEIPsX2Q&oe=6B2205F3"
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6VbHKL7yffG5eOtnVo7FdsusL7w7H2X2wt1Xj9pJYl3iA9rzgN0t2AvJygoObU7ognOLfRREmIhAX2ltuayxuB-mHV6QKRf3GRsUSnC4HL9D7RffbLFHXIXBzM&oh=00_AQWxDKQqcZQh1yM_mESsKd_z9l6k7JHPWTmvWwvEgKEWyA&oe=6B2205F3"
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzn_JLuCJ3SR4L4k0ivAgPAp71lrHMC5eAVm5Lq_C3zV38SHKNDv_Pap-CKk6AMDau5G1Zfa1QI6mShZ2osq94ZWioxjgsYYozbUSs4gbIEuggYA0Vgzlh9mtf4&oh=00_AQW74DUcndr6iiRL1qjQGIjvqzS1aS_uTNQ9UNdYRAmUNw&oe=6B21F8C8"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 2,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3mOLJW9SfxwyshMH878rpy3MBb1vbYHU27Czl8by1OIWsZcDxda4szRn6lQeprPgK0SbfJYZY9k-2kIJPok8blw9q0UmzRzWUyGLqmqV5-LhrLgrzbw5ypM6E0&oh=00_AQXzwcmoeMnEZvffyEFMFf0np80P3BtH4OEeRafEIPsX2Q&oe=6B2205F3",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6VbHKL7yffG5eOtnVo7FdsusL7w7H2X2wt1Xj9pJYl3iA9rzgN0t2AvJygoObU7ognOLfRREmIhAX2ltuayxuB-mHV6QKRf3GRsUSnC4HL9D7RffbLFHXIXBzM&oh=00_AQWxDKQqcZQh1yM_mESsKd_z9l6k7JHPWTmvWwvEgKEWyA&oe=6B2205F3",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzn_JLuCJ3SR4L4k0ivAgPAp71lrHMC5eAVm5Lq_C3zV38SHKNDv_Pap-CKk6AMDau5G1Zfa1QI6mShZ2osq94ZWioxjgsYYozbUSs4gbIEuggYA0Vgzlh9mtf4&oh=00_AQW74DUcndr6iiRL1qjQGIjvqzS1aS_uTNQ9UNdYRAmUNw&oe=6B21F8C8"
+     ]
+    },
+    {
+     "ad_archive_id": "1450668783284705",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1450668783284705",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzttfoLxP8xrX5wUppQB3WUJMHAyg1VZvNTNFyKQliiG2hByRlPzBQbnHL1Qr6N5J-ezXnGED5dSiVx5V3LKu01iE2CellQa9R_aQsU0Zw3ymCX63b_68adZj30&oh=00_AQX3rIgtBVHqVzEISKCMrm1rjtjQNqRXYyS3IKtT10tZTQ&oe=6B2205F3"
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1jpBsGr8ZtzMJXtjURq2QN4VraRlC3eFW9JnH5ehy0K_ypvPi57QDJMJDOzQbhXAxCkgsE9sgpxuyc3PMBfOMBcEWwAGmEFJWLezMoJq3Byd9rjZOe_p7D4GC4&oh=00_AQWkreQOVlHhYXhxyiqtXEcEZvkXhW0-vsT895D0Jm4ueA&oe=6B2205F3"
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8QgSDCvt2MutiOHHA0lmiubwgQpyqxlNelXpXELX-9Govlyyl6N5u8CiXBe71rEo71RVgUAiCr9wUVEprv29q9U6FMtlfjy6wHJoFB-qphxKDh_17sdFWzQ7z8&oh=00_AQUGJjeTaHqU-jZMNKwy0KRG3VYJ2DYLYKltUfusUg5UQA&oe=6B21F8C8"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": null,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzttfoLxP8xrX5wUppQB3WUJMHAyg1VZvNTNFyKQliiG2hByRlPzBQbnHL1Qr6N5J-ezXnGED5dSiVx5V3LKu01iE2CellQa9R_aQsU0Zw3ymCX63b_68adZj30&oh=00_AQX3rIgtBVHqVzEISKCMrm1rjtjQNqRXYyS3IKtT10tZTQ&oe=6B2205F3",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1jpBsGr8ZtzMJXtjURq2QN4VraRlC3eFW9JnH5ehy0K_ypvPi57QDJMJDOzQbhXAxCkgsE9sgpxuyc3PMBfOMBcEWwAGmEFJWLezMoJq3Byd9rjZOe_p7D4GC4&oh=00_AQWkreQOVlHhYXhxyiqtXEcEZvkXhW0-vsT895D0Jm4ueA&oe=6B2205F3",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8QgSDCvt2MutiOHHA0lmiubwgQpyqxlNelXpXELX-9Govlyyl6N5u8CiXBe71rEo71RVgUAiCr9wUVEprv29q9U6FMtlfjy6wHJoFB-qphxKDh_17sdFWzQ7z8&oh=00_AQUGJjeTaHqU-jZMNKwy0KRG3VYJ2DYLYKltUfusUg5UQA&oe=6B21F8C8"
+     ]
+    },
+    {
+     "ad_archive_id": "29608833262079992",
+     "ad_url": "https://www.facebook.com/ads/library/?id=29608833262079992",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/911850958_1299876522294983_4235613533670553363_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=k_CM7bYia50Q7kNvwFgt3Rs&_nc_oc=AdqmeFuaICgHdmKiUpgX4avRYGwzN07NXkkzQKsYIrrxWwqWjW7S211ctOZImv_d940&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQXpK2NNTRgu9CnZtnUO9-_yVrmHMx-UfnaXPj86Dx9PhA&oe=6B22187D",
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": null
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/913955900_2065783130804993_7981128557482114481_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=zG0CfXHZW-cQ7kNvwFSm9UY&_nc_oc=Adq0Z8G-O-VZqLU4dMkxBmrnB-5QPOk01hyT0tk6z9Xau5IMRPbEF9m-Yk66l_wkJ5k&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQW6jHGFAD3WaDGihP9Hoi8xwUBGNjXa9C7mPdMO8NuJxw&oe=6B2219E0",
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": null
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [
+      "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/911850958_1299876522294983_4235613533670553363_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=k_CM7bYia50Q7kNvwFgt3Rs&_nc_oc=AdqmeFuaICgHdmKiUpgX4avRYGwzN07NXkkzQKsYIrrxWwqWjW7S211ctOZImv_d940&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQXpK2NNTRgu9CnZtnUO9-_yVrmHMx-UfnaXPj86Dx9PhA&oe=6B22187D",
+      "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/913955900_2065783130804993_7981128557482114481_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=zG0CfXHZW-cQ7kNvwFSm9UY&_nc_oc=Adq0Z8G-O-VZqLU4dMkxBmrnB-5QPOk01hyT0tk6z9Xau5IMRPbEF9m-Yk66l_wkJ5k&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQW6jHGFAD3WaDGihP9Hoi8xwUBGNjXa9C7mPdMO8NuJxw&oe=6B2219E0"
+     ],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 2,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": []
+    },
+    {
+     "ad_archive_id": "1169188396052055",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1169188396052055",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/917048775_1755836582553000_6939456772612428689_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WLLGPucL-GsQ7kNvwGwkAvB&_nc_oc=Adpwm94t2KhUY4sMs0nnjQrgnjOrosoAizZcZM4F5vLNOCBLJ4zIs7KHDUbySeM7BNg&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQUghnWVaUHq0VQqxHyvZ2bYSQlkST_3OCh-W1XU1zPqgA&oe=6B221C7A",
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": null
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/921809981_1765900181173679_5999133600728443075_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Gp-WBhx4mF8Q7kNvwHnfCer&_nc_oc=Adqs_zfSjePSH4XgLt6yq4IZCGhb3BGOmav-ujPyxqqmYIlNSzP4HZDKed6PPghmNXM&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQVZ32AXINhV1VbQ1fOrPp2qw3VS5KBImNW6g41EtA3l0Q&oe=6B2216BF",
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": null
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [
+      "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/917048775_1755836582553000_6939456772612428689_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WLLGPucL-GsQ7kNvwGwkAvB&_nc_oc=Adpwm94t2KhUY4sMs0nnjQrgnjOrosoAizZcZM4F5vLNOCBLJ4zIs7KHDUbySeM7BNg&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQUghnWVaUHq0VQqxHyvZ2bYSQlkST_3OCh-W1XU1zPqgA&oe=6B221C7A",
+      "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/921809981_1765900181173679_5999133600728443075_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Gp-WBhx4mF8Q7kNvwHnfCer&_nc_oc=Adqs_zfSjePSH4XgLt6yq4IZCGhb3BGOmav-ujPyxqqmYIlNSzP4HZDKed6PPghmNXM&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQVZ32AXINhV1VbQ1fOrPp2qw3VS5KBImNW6g41EtA3l0Q&oe=6B2216BF"
+     ],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": null,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": []
+    },
+    {
+     "ad_archive_id": "1877510186920579",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1877510186920579",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "video",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 1,
+     "spend": null,
+     "start_date": "2026-11-26T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_TQd4FKd1_169Q161veDHbCuMI8OcLwynU5pM6w4enwl12jsLW3nFHTVRRzrBYgWUMKQgnF2ifM1zsawes_RH3ISWF5UOMMt5AbAWo-i7KwmojRHQiBNIo7syU&oh=00_AQU3cKUOVdjIjPj9s1Oz6p80cgUiCkqOXOMRtL5mGbvjZw&oe=6B2205F3"
+     ]
+    },
+    {
+     "ad_archive_id": "2396019731188574",
+     "ad_url": "https://www.facebook.com/ads/library/?id=2396019731188574",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "video",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 1,
+     "spend": null,
+     "start_date": "2026-12-02T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-I1XURLcx6U38dQXTRsGUz5W6fQAtACA7pH04ev6ksZvCIszjbDLufCUNZ2s5ByBTow8Uky3RUVfphoKOcwjEMT1XkI8QR4NiFIJn5j5KDChLsaE585fN6xomQ&oh=00_AQVGcEkHPpApnJ_4qQF3ouz2M61D_RmpJdqkp62pm6xITA&oe=6B21F8C8"
+     ]
+    },
+    {
+     "ad_archive_id": "2158966138037183",
+     "ad_url": "https://www.facebook.com/ads/library/?id=2158966138037183",
+     "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "video",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 2,
+     "spend": null,
+     "start_date": "2026-11-24T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7FjlRQoDJFfs0FoF3ngodjBO1I2F2LgQZX4YBwAV1XpH432R7YLDpmZAg-jP3e-y3fv3bZLZErl-8b81NUKBTq6BamvzJCbSnZuOu1AWu3UyfmTcRNYO43X2y0&oh=00_AQUqGUxR2dkNlKc9eiGFBjik2Wb77AYByiI7t_peQ8H9Yw&oe=6B22093C"
+     ]
+    },
+    {
+     "ad_archive_id": "1155201727059809",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1155201727059809",
+     "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "video",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": null,
+     "spend": null,
+     "start_date": "2026-12-01T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2kcmqjtUP4cFf1Tv_NV8I0nDV4W-pPkW7yUvC48B_ML5OxgDuA7h8GBVKT2zxa7F4Qf7pCuzDQRDWhMtDSnK9agY67iyDaxY58CI-ZVQVRqd1jFsnAEeexzZdw&oh=00_AQUTU5L1W4ScAFiL_qokJV5MokzdWtjWVcgfWVAf2v5BdQ&oe=6B220DF0"
+     ]
+    },
+    {
+     "ad_archive_id": "1370707894999578",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1370707894999578",
+     "body": "Pas le temps d'aller \u00e0 la madrasa ? Avec Nuun, quelques minutes par jour sur votre t\u00e9l\u00e9phone suffisent pour avancer dans la lecture du Coran. Essayez gratuitement les 3 premi\u00e8res s\u00e9ances. Offre de lancement : 20 000 FCFA au lieu de 25 000, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Pas le temps d'aller \u00e0 la madrasa ? Avec Nuun, quelques minutes par jour sur votre t\u00e9l\u00e9phone suffisent pour avancer dans la lecture du Coran. Essayez gratuitement les 3 premi\u00e8res s\u00e9ances. Offre de lancement : 20 000 FCFA au lieu de 25 000, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2gn-fjogziutvsl-QDyd_kz37_J_9jUn8z5nu71-d8uBPai1hA1HcvAGEEeFJ5Kbbo6s45OS06037jP-NZYG2yYroE5g0_SeXVDi8hV0-gw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=ZoEdWq1WDh0Q7kNvwEr0tyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODg2OTE2NDU1Nzk0ODMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3e372a93da8b37af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FQkU3M0ZEMEE3MUQ0OUVEOTFCRjM5OUY2RTIwQjI2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0MENBN0ZFMUZCQjQ2QTQ5NDc2MjhEMDZDNDNBM0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2g66ix7OtBhUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8aDJ4GdYzfwcyzz1hlC0C3_rM-aiEbdj7Szcf8YUFamUa92ZFYJjMSlk6F287u-GuaG66uedUEHQPnIpbDvKFriAN1nXWSbRBEK4OzNCY59jULDegKjxYDN0LI&oh=00_AQVlS2XPcsPP15_t5a2cwpwibEkAeVy-PsljwUoW9RBaxA&oe=6B220E98"
+      },
+      {
+       "body": "Pas le temps d'aller \u00e0 la madrasa ? Avec Nuun, quelques minutes par jour sur votre t\u00e9l\u00e9phone suffisent pour avancer dans la lecture du Coran. Essayez gratuitement les 3 premi\u00e8res s\u00e9ances. Offre de lancement : 20 000 FCFA au lieu de 25 000, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2gn-fjogziutvsl-QDyd_kz37_J_9jUn8z5nu71-d8uBPai1hA1HcvAGEEeFJ5Kbbo6s45OS06037jP-NZYG2yYroE5g0_SeXVDi8hV0-gw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=ZoEdWq1WDh0Q7kNvwEr0tyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODg2OTE2NDU1Nzk0ODMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3e372a93da8b37af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FQkU3M0ZEMEE3MUQ0OUVEOTFCRjM5OUY2RTIwQjI2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0MENBN0ZFMUZCQjQ2QTQ5NDc2MjhEMDZDNDNBM0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2g66ix7OtBhUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5pT8blD-NuWqr3XsS1Fz6LOqepDbR5tnujMB-v2bERZHHUUkwZE4v0p3WT7His0wTV0E-gnTklWUwFzNeEttrDEuWs3IvUCnPPE8viXb8UX_Ad_rpfXHLKA8dw&oh=00_AQXB5EBeyNbG0Xz7MeTV0MO3XgaA2oCDW5OOQV5WTnAjwQ&oe=6B220E98"
+      },
+      {
+       "body": "Pas le temps d'aller \u00e0 la madrasa ? Avec Nuun, quelques minutes par jour sur votre t\u00e9l\u00e9phone suffisent pour avancer dans la lecture du Coran. Essayez gratuitement les 3 premi\u00e8res s\u00e9ances. Offre de lancement : 20 000 FCFA au lieu de 25 000, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNahSkNkqcGcQ-jcYqGKy2b71UZ-eH8VNJXCFKXYY2Fiwmf_USBTSJAZqTvQVi0zx8YMMaKQd-zd3RefarnDRf4Znov6kQnPFbY_Vn8SwK8yw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=4Dh_HKnFgF4Q7kNvwFx2yl5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNzIwMDA4Mzg2OTE4NjgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e3ee2818254d9a37&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MzE5MUYwRjNCQ0Q0RkU4OUExNTVCRDAzN0VDNzJCMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYxNEZCQkI0MDlGODQ5MzY5ODYwODRBRkU2NTE2QjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa4sNXatvuUBBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8WgYupCdUI35O83Qzv_bKAk5IC8j8RHWoTeefBtzlzNtF6g4368EvP6PIYkBdE20Kk610csgZhrM9Wp61OV0risqgVg7GI73bF0ML-pqQX9kCRW5-Atk1bOFF4&oh=00_AQXoiPyt-IC3YHPZU1eZku965PdDOQWpEHOk3hTiOpOi0Q&oe=6B220602"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 1,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2gn-fjogziutvsl-QDyd_kz37_J_9jUn8z5nu71-d8uBPai1hA1HcvAGEEeFJ5Kbbo6s45OS06037jP-NZYG2yYroE5g0_SeXVDi8hV0-gw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=ZoEdWq1WDh0Q7kNvwEr0tyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODg2OTE2NDU1Nzk0ODMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3e372a93da8b37af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FQkU3M0ZEMEE3MUQ0OUVEOTFCRjM5OUY2RTIwQjI2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0MENBN0ZFMUZCQjQ2QTQ5NDc2MjhEMDZDNDNBM0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2g66ix7OtBhUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8aDJ4GdYzfwcyzz1hlC0C3_rM-aiEbdj7Szcf8YUFamUa92ZFYJjMSlk6F287u-GuaG66uedUEHQPnIpbDvKFriAN1nXWSbRBEK4OzNCY59jULDegKjxYDN0LI&oh=00_AQVlS2XPcsPP15_t5a2cwpwibEkAeVy-PsljwUoW9RBaxA&oe=6B220E98",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2gn-fjogziutvsl-QDyd_kz37_J_9jUn8z5nu71-d8uBPai1hA1HcvAGEEeFJ5Kbbo6s45OS06037jP-NZYG2yYroE5g0_SeXVDi8hV0-gw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=ZoEdWq1WDh0Q7kNvwEr0tyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODg2OTE2NDU1Nzk0ODMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3e372a93da8b37af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FQkU3M0ZEMEE3MUQ0OUVEOTFCRjM5OUY2RTIwQjI2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0MENBN0ZFMUZCQjQ2QTQ5NDc2MjhEMDZDNDNBM0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2g66ix7OtBhUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5pT8blD-NuWqr3XsS1Fz6LOqepDbR5tnujMB-v2bERZHHUUkwZE4v0p3WT7His0wTV0E-gnTklWUwFzNeEttrDEuWs3IvUCnPPE8viXb8UX_Ad_rpfXHLKA8dw&oh=00_AQXB5EBeyNbG0Xz7MeTV0MO3XgaA2oCDW5OOQV5WTnAjwQ&oe=6B220E98",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNahSkNkqcGcQ-jcYqGKy2b71UZ-eH8VNJXCFKXYY2Fiwmf_USBTSJAZqTvQVi0zx8YMMaKQd-zd3RefarnDRf4Znov6kQnPFbY_Vn8SwK8yw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=4Dh_HKnFgF4Q7kNvwFx2yl5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNzIwMDA4Mzg2OTE4NjgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e3ee2818254d9a37&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MzE5MUYwRjNCQ0Q0RkU4OUExNTVCRDAzN0VDNzJCMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYxNEZCQkI0MDlGODQ5MzY5ODYwODRBRkU2NTE2QjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa4sNXatvuUBBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8WgYupCdUI35O83Qzv_bKAk5IC8j8RHWoTeefBtzlzNtF6g4368EvP6PIYkBdE20Kk610csgZhrM9Wp61OV0risqgVg7GI73bF0ML-pqQX9kCRW5-Atk1bOFF4&oh=00_AQXoiPyt-IC3YHPZU1eZku965PdDOQWpEHOk3hTiOpOi0Q&oe=6B220602"
+     ]
+    }
+   ],
+   "page_id": "1422815434238647",
+   "page_name": "Nuun",
+   "count": 11
+  },
+  "raw": {
+   "data": {
+    "meta": {
+     "blocked": [],
+     "elapsed_ms": 3953,
+     "from_cache": false,
+     "llm_calls": 0,
+     "pages_fetched": 3,
+     "partial": false,
+     "warnings": [
+      "module: meta-ads-advertiser: 'Nuun' is the page Nuun (id 1422815434238647): 11 pages of that name in the advertiser search; this one has 2 ad(s) in a search for the name, then is verified or has the most likes",
+      "module: meta-ads-advertiser: page 1422815434238647 \u00b7 ALL \u00b7 active \u00b7 all media \u00b7 most impressions first \u00b7 11 ad(s) \u00b7 1 view(s) \u00b7 view query"
+     ]
+    },
+    "recipe": "meta-ads-advertiser",
+    "usage": {
+     "boxes": [
+      "gate",
+      "recipe"
+     ],
+     "cache": "miss",
+     "engine": "recipe",
+     "lines": [
+      {
+       "about": "the call",
+       "boxes": [
+        "gate"
+       ],
+       "cache": "miss",
+       "call": "recipes",
+       "engine": "gate",
+       "units": 1
+      },
+      {
+       "attempts": 1,
+       "cache": "api",
+       "call": "scrape",
+       "engine": "api",
+       "proxy": "isp",
+       "units": 1,
+       "url": "https://www.facebook.com/\u2026"
+      },
+      {
+       "attempts": 1,
+       "cache": "api",
+       "call": "scrape",
+       "engine": "api",
+       "proxy": "isp",
+       "units": 1,
+       "url": "https://www.facebook.com/\u2026"
+      },
+      {
+       "attempts": 1,
+       "cache": "api",
+       "call": "scrape",
+       "engine": "api",
+       "proxy": "isp",
+       "units": 1,
+       "url": "https://www.facebook.com/\u2026"
+      }
+     ],
+     "remaining_before": {
+      "concurrent": 1341,
+      "requests": 1687,
+      "search": 2866
+     },
+     "units": 4
+    },
+    "version": 8
+   },
+   "request_id": "req_c7f036cebf04a83a",
+   "rows": [
+    {
+     "ad_archive_id": "1074176382306152",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1074176382306152",
+     "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7XBgbMsjmzhHcdvdaD-o2HUNGWYDSQywBK8pOThNG7-ZMQseCDlar0Atg_xDbXGI27cjNS5PHsFVXi3J1cpUtt4RnQf_DECDlQasGk1iJYc_2AOYtBeOM5k2Wg&oh=00_AQWdmWa5-fYG6B19GDqSAdmreICaXtqKcLm3otiLQWJFmA&oe=6B22093C"
+      },
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6eCT-tT5P8KvkOPN8uk1kdlkR8tIpWvuuWR3TrUknofadjJL3M02fjjFnytBCSrKoTysx9-r4C9M2hSlfL3aRTURXppRCmu-fNSlmmHAkAHo_VbewtCCChwQSc&oh=00_AQVi0jGJ4W9OqbIt8-htOgYQxUoCFjWDiNtuJcD-apshwg&oe=6B22093C"
+      },
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6tSDw-1AHmOUwq9U2ECcYcXd9LzUVLFhoWE-7WeraUkv-1Y1_HR4JOsUX0BM5WvteIeC8oJXk_o-NnghUnozgQUvC6etd-n1qmYg035nx88EnaW5nWv7d1K7pU&oh=00_AQUPRPJzZA2HcRkZIg2qjsJooHUgPCsF4xDpyjJ9m7ufKw&oe=6B220DF0"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 2,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7XBgbMsjmzhHcdvdaD-o2HUNGWYDSQywBK8pOThNG7-ZMQseCDlar0Atg_xDbXGI27cjNS5PHsFVXi3J1cpUtt4RnQf_DECDlQasGk1iJYc_2AOYtBeOM5k2Wg&oh=00_AQWdmWa5-fYG6B19GDqSAdmreICaXtqKcLm3otiLQWJFmA&oe=6B22093C",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6eCT-tT5P8KvkOPN8uk1kdlkR8tIpWvuuWR3TrUknofadjJL3M02fjjFnytBCSrKoTysx9-r4C9M2hSlfL3aRTURXppRCmu-fNSlmmHAkAHo_VbewtCCChwQSc&oh=00_AQVi0jGJ4W9OqbIt8-htOgYQxUoCFjWDiNtuJcD-apshwg&oe=6B22093C",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6tSDw-1AHmOUwq9U2ECcYcXd9LzUVLFhoWE-7WeraUkv-1Y1_HR4JOsUX0BM5WvteIeC8oJXk_o-NnghUnozgQUvC6etd-n1qmYg035nx88EnaW5nWv7d1K7pU&oh=00_AQUPRPJzZA2HcRkZIg2qjsJooHUgPCsF4xDpyjJ9m7ufKw&oe=6B220DF0"
+     ]
+    },
+    {
+     "ad_archive_id": "1811259593398601",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1811259593398601",
+     "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4VHYlUwnzQNA76KSrhEdEtkbK-4RH6l-BneROVpul3GXNQQMwne3z1306MhnqN9RkhsapqvEuH3gyzmWoLPMSsBvPTlslLhcV3eHlHWonKMgvOFnHEa2LzZ6tA&oh=00_AQW6i2YPFFIi8bD2O36Upa6KSzqGATHc63seKuHYzLtBVw&oe=6B22093C"
+      },
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U68OVUDEfoZOHjdIaXNDDD9RfoNoBAlz37Q72Cm-aEyF9RYw-lHX4EzpoPKElSghq6Zr7m_XfZWk2SEhTj1zXGR7AIvZSmD3UIIXiktd0KfsbzUwE3nAyp379nU&oh=00_AQVkMSA0soz8S1d4nDBt_fOPR-dJkZsEqSCJl544I2ipGg&oe=6B22093C"
+      },
+      {
+       "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxCYudhtX39fOy94at2WkTt3H8QAovxLJaf_16Fc42PUcr08jdJE1dEOEx2_tkuYcQX2RHSXKvNVKJBTogTIZP_6kxw_18MLh8Lm1o7oLbAuq5LNqK-vcXeIxr4&oh=00_AQV-Kl1TY42bf3IeVbeFFa5yp64DquxVvpeiVuAhEIMTPA&oe=6B220DF0"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": null,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4VHYlUwnzQNA76KSrhEdEtkbK-4RH6l-BneROVpul3GXNQQMwne3z1306MhnqN9RkhsapqvEuH3gyzmWoLPMSsBvPTlslLhcV3eHlHWonKMgvOFnHEa2LzZ6tA&oh=00_AQW6i2YPFFIi8bD2O36Upa6KSzqGATHc63seKuHYzLtBVw&oe=6B22093C",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U68OVUDEfoZOHjdIaXNDDD9RfoNoBAlz37Q72Cm-aEyF9RYw-lHX4EzpoPKElSghq6Zr7m_XfZWk2SEhTj1zXGR7AIvZSmD3UIIXiktd0KfsbzUwE3nAyp379nU&oh=00_AQVkMSA0soz8S1d4nDBt_fOPR-dJkZsEqSCJl544I2ipGg&oe=6B22093C",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxCYudhtX39fOy94at2WkTt3H8QAovxLJaf_16Fc42PUcr08jdJE1dEOEx2_tkuYcQX2RHSXKvNVKJBTogTIZP_6kxw_18MLh8Lm1o7oLbAuq5LNqK-vcXeIxr4&oh=00_AQV-Kl1TY42bf3IeVbeFFa5yp64DquxVvpeiVuAhEIMTPA&oe=6B220DF0"
+     ]
+    },
+    {
+     "ad_archive_id": "1056452504136497",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1056452504136497",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3mOLJW9SfxwyshMH878rpy3MBb1vbYHU27Czl8by1OIWsZcDxda4szRn6lQeprPgK0SbfJYZY9k-2kIJPok8blw9q0UmzRzWUyGLqmqV5-LhrLgrzbw5ypM6E0&oh=00_AQXzwcmoeMnEZvffyEFMFf0np80P3BtH4OEeRafEIPsX2Q&oe=6B2205F3"
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6VbHKL7yffG5eOtnVo7FdsusL7w7H2X2wt1Xj9pJYl3iA9rzgN0t2AvJygoObU7ognOLfRREmIhAX2ltuayxuB-mHV6QKRf3GRsUSnC4HL9D7RffbLFHXIXBzM&oh=00_AQWxDKQqcZQh1yM_mESsKd_z9l6k7JHPWTmvWwvEgKEWyA&oe=6B2205F3"
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzn_JLuCJ3SR4L4k0ivAgPAp71lrHMC5eAVm5Lq_C3zV38SHKNDv_Pap-CKk6AMDau5G1Zfa1QI6mShZ2osq94ZWioxjgsYYozbUSs4gbIEuggYA0Vgzlh9mtf4&oh=00_AQW74DUcndr6iiRL1qjQGIjvqzS1aS_uTNQ9UNdYRAmUNw&oe=6B21F8C8"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 2,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3mOLJW9SfxwyshMH878rpy3MBb1vbYHU27Czl8by1OIWsZcDxda4szRn6lQeprPgK0SbfJYZY9k-2kIJPok8blw9q0UmzRzWUyGLqmqV5-LhrLgrzbw5ypM6E0&oh=00_AQXzwcmoeMnEZvffyEFMFf0np80P3BtH4OEeRafEIPsX2Q&oe=6B2205F3",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6VbHKL7yffG5eOtnVo7FdsusL7w7H2X2wt1Xj9pJYl3iA9rzgN0t2AvJygoObU7ognOLfRREmIhAX2ltuayxuB-mHV6QKRf3GRsUSnC4HL9D7RffbLFHXIXBzM&oh=00_AQWxDKQqcZQh1yM_mESsKd_z9l6k7JHPWTmvWwvEgKEWyA&oe=6B2205F3",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzn_JLuCJ3SR4L4k0ivAgPAp71lrHMC5eAVm5Lq_C3zV38SHKNDv_Pap-CKk6AMDau5G1Zfa1QI6mShZ2osq94ZWioxjgsYYozbUSs4gbIEuggYA0Vgzlh9mtf4&oh=00_AQW74DUcndr6iiRL1qjQGIjvqzS1aS_uTNQ9UNdYRAmUNw&oe=6B21F8C8"
+     ]
+    },
+    {
+     "ad_archive_id": "1450668783284705",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1450668783284705",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzttfoLxP8xrX5wUppQB3WUJMHAyg1VZvNTNFyKQliiG2hByRlPzBQbnHL1Qr6N5J-ezXnGED5dSiVx5V3LKu01iE2CellQa9R_aQsU0Zw3ymCX63b_68adZj30&oh=00_AQX3rIgtBVHqVzEISKCMrm1rjtjQNqRXYyS3IKtT10tZTQ&oe=6B2205F3"
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1jpBsGr8ZtzMJXtjURq2QN4VraRlC3eFW9JnH5ehy0K_ypvPi57QDJMJDOzQbhXAxCkgsE9sgpxuyc3PMBfOMBcEWwAGmEFJWLezMoJq3Byd9rjZOe_p7D4GC4&oh=00_AQWkreQOVlHhYXhxyiqtXEcEZvkXhW0-vsT895D0Jm4ueA&oe=6B2205F3"
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8QgSDCvt2MutiOHHA0lmiubwgQpyqxlNelXpXELX-9Govlyyl6N5u8CiXBe71rEo71RVgUAiCr9wUVEprv29q9U6FMtlfjy6wHJoFB-qphxKDh_17sdFWzQ7z8&oh=00_AQUGJjeTaHqU-jZMNKwy0KRG3VYJ2DYLYKltUfusUg5UQA&oe=6B21F8C8"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": null,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzttfoLxP8xrX5wUppQB3WUJMHAyg1VZvNTNFyKQliiG2hByRlPzBQbnHL1Qr6N5J-ezXnGED5dSiVx5V3LKu01iE2CellQa9R_aQsU0Zw3ymCX63b_68adZj30&oh=00_AQX3rIgtBVHqVzEISKCMrm1rjtjQNqRXYyS3IKtT10tZTQ&oe=6B2205F3",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1jpBsGr8ZtzMJXtjURq2QN4VraRlC3eFW9JnH5ehy0K_ypvPi57QDJMJDOzQbhXAxCkgsE9sgpxuyc3PMBfOMBcEWwAGmEFJWLezMoJq3Byd9rjZOe_p7D4GC4&oh=00_AQWkreQOVlHhYXhxyiqtXEcEZvkXhW0-vsT895D0Jm4ueA&oe=6B2205F3",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8QgSDCvt2MutiOHHA0lmiubwgQpyqxlNelXpXELX-9Govlyyl6N5u8CiXBe71rEo71RVgUAiCr9wUVEprv29q9U6FMtlfjy6wHJoFB-qphxKDh_17sdFWzQ7z8&oh=00_AQUGJjeTaHqU-jZMNKwy0KRG3VYJ2DYLYKltUfusUg5UQA&oe=6B21F8C8"
+     ]
+    },
+    {
+     "ad_archive_id": "29608833262079992",
+     "ad_url": "https://www.facebook.com/ads/library/?id=29608833262079992",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/911850958_1299876522294983_4235613533670553363_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=k_CM7bYia50Q7kNvwFgt3Rs&_nc_oc=AdqmeFuaICgHdmKiUpgX4avRYGwzN07NXkkzQKsYIrrxWwqWjW7S211ctOZImv_d940&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQXpK2NNTRgu9CnZtnUO9-_yVrmHMx-UfnaXPj86Dx9PhA&oe=6B22187D",
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": null
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/913955900_2065783130804993_7981128557482114481_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=zG0CfXHZW-cQ7kNvwFSm9UY&_nc_oc=Adq0Z8G-O-VZqLU4dMkxBmrnB-5QPOk01hyT0tk6z9Xau5IMRPbEF9m-Yk66l_wkJ5k&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQW6jHGFAD3WaDGihP9Hoi8xwUBGNjXa9C7mPdMO8NuJxw&oe=6B2219E0",
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": null
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [
+      "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/911850958_1299876522294983_4235613533670553363_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=k_CM7bYia50Q7kNvwFgt3Rs&_nc_oc=AdqmeFuaICgHdmKiUpgX4avRYGwzN07NXkkzQKsYIrrxWwqWjW7S211ctOZImv_d940&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQXpK2NNTRgu9CnZtnUO9-_yVrmHMx-UfnaXPj86Dx9PhA&oe=6B22187D",
+      "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/913955900_2065783130804993_7981128557482114481_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=zG0CfXHZW-cQ7kNvwFSm9UY&_nc_oc=Adq0Z8G-O-VZqLU4dMkxBmrnB-5QPOk01hyT0tk6z9Xau5IMRPbEF9m-Yk66l_wkJ5k&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQW6jHGFAD3WaDGihP9Hoi8xwUBGNjXa9C7mPdMO8NuJxw&oe=6B2219E0"
+     ],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 2,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": []
+    },
+    {
+     "ad_archive_id": "1169188396052055",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1169188396052055",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/917048775_1755836582553000_6939456772612428689_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WLLGPucL-GsQ7kNvwGwkAvB&_nc_oc=Adpwm94t2KhUY4sMs0nnjQrgnjOrosoAizZcZM4F5vLNOCBLJ4zIs7KHDUbySeM7BNg&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQUghnWVaUHq0VQqxHyvZ2bYSQlkST_3OCh-W1XU1zPqgA&oe=6B221C7A",
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": null
+      },
+      {
+       "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/921809981_1765900181173679_5999133600728443075_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Gp-WBhx4mF8Q7kNvwHnfCer&_nc_oc=Adqs_zfSjePSH4XgLt6yq4IZCGhb3BGOmav-ujPyxqqmYIlNSzP4HZDKed6PPghmNXM&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQVZ32AXINhV1VbQ1fOrPp2qw3VS5KBImNW6g41EtA3l0Q&oe=6B2216BF",
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": null
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [
+      "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/917048775_1755836582553000_6939456772612428689_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WLLGPucL-GsQ7kNvwGwkAvB&_nc_oc=Adpwm94t2KhUY4sMs0nnjQrgnjOrosoAizZcZM4F5vLNOCBLJ4zIs7KHDUbySeM7BNg&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQUghnWVaUHq0VQqxHyvZ2bYSQlkST_3OCh-W1XU1zPqgA&oe=6B221C7A",
+      "https://scontent-phl2-1.xx.fbcdn.net/v/t39.35426-6/921809981_1765900181173679_5999133600728443075_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Gp-WBhx4mF8Q7kNvwHnfCer&_nc_oc=Adqs_zfSjePSH4XgLt6yq4IZCGhb3BGOmav-ujPyxqqmYIlNSzP4HZDKed6PPghmNXM&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_ss=70389&oh=00_AQVZ32AXINhV1VbQ1fOrPp2qw3VS5KBImNW6g41EtA3l0Q&oe=6B2216BF"
+     ],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": null,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": []
+    },
+    {
+     "ad_archive_id": "1877510186920579",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1877510186920579",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "video",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 1,
+     "spend": null,
+     "start_date": "2026-11-26T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO09X80Kj4ZGpIIrFhd_R7k_rfb6LmwCXLAM9aHFz9_RcriBUJ73WwTiuyyCuHW7H7UGtZNRgy2037pEDM7s1EB1ksLFlRI_C5S-yLPIhVKng.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=lNA8YLR_d1gQ7kNvwG0Wosy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDI2MzQ5MzE5NDQwODQsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=39d83e83689d973f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRUJDNDA2MzJGOTg0NkQxOTA3NEI5MTUyM0U5M0IyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNzVFMDU4NTFFQTQyN0E4MUI0RTRCNzE0MUNFRDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao6vHNjOz9BBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_TQd4FKd1_169Q161veDHbCuMI8OcLwynU5pM6w4enwl12jsLW3nFHTVRRzrBYgWUMKQgnF2ifM1zsawes_RH3ISWF5UOMMt5AbAWo-i7KwmojRHQiBNIo7syU&oh=00_AQU3cKUOVdjIjPj9s1Oz6p80cgUiCkqOXOMRtL5mGbvjZw&oe=6B2205F3"
+     ]
+    },
+    {
+     "ad_archive_id": "2396019731188574",
+     "ad_url": "https://www.facebook.com/ads/library/?id=2396019731188574",
+     "body": "Apprenez \u00e0 lire le Coran, lettre par lettre, \u00e0 votre rythme, avec la voix d'un oustaz. Les 3 premi\u00e8res s\u00e9ances sont gratuites. Offre de lancement : 20 000 FCFA au lieu de 25 000, une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "video",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 1,
+     "spend": null,
+     "start_date": "2026-12-02T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZp0fAF16AVqn9jWsMwHqj8EZE6Ep-XiO2Br6EPKoVSrG4oe_O9e44kgsSR5ExQq1qsNYv5McJ-2qR2XZt8McXN2Q3qG6PGfyRIlHaur7SeA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=T6cOnWsK5MUQ7kNvwEfYlXf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjM4OTMzMjIzMzc2NzgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf1f4ee449468592&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82OTVCRjIyMEY1Q0E0REZDOTBFMzc5ODc1MDhFRTQyOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVGODY4NUJENTkwRjRBMDg5REIxNkNGMTM4RUM0NUM5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACactvi30KfzBxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-I1XURLcx6U38dQXTRsGUz5W6fQAtACA7pH04ev6ksZvCIszjbDLufCUNZ2s5ByBTow8Uky3RUVfphoKOcwjEMT1XkI8QR4NiFIJn5j5KDChLsaE585fN6xomQ&oh=00_AQVGcEkHPpApnJ_4qQF3ouz2M61D_RmpJdqkp62pm6xITA&oe=6B21F8C8"
+     ]
+    },
+    {
+     "ad_archive_id": "2158966138037183",
+     "ad_url": "https://www.facebook.com/ads/library/?id=2158966138037183",
+     "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "video",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 2,
+     "spend": null,
+     "start_date": "2026-11-24T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOrDBXZ2FFvPDIsDHJRLwkhOffEWck4kxMXCHZgnD24V3cveUDio8XOJ9gVfeGBO9mi5UdRMGPg0KD-3DE_mtVYqF32VSWvy0wje_eVyCOCFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=RPHXFooAjQcQ7kNvwH3HoMq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjU1NTI0NzgzODQ5NDcsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cc28ab3010a5ed7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMjZBRTVEMDkyRjM0MDMwQTI2M0Y5QzlCQzI1MEY1Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNDQUNFM0RFRTcyNTQ5MjQ4NUI4MEE5Q0VBQjE5RTYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmzLmOmoj0BxUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7FjlRQoDJFfs0FoF3ngodjBO1I2F2LgQZX4YBwAV1XpH432R7YLDpmZAg-jP3e-y3fv3bZLZErl-8b81NUKBTq6BamvzJCbSnZuOu1AWu3UyfmTcRNYO43X2y0&oh=00_AQUqGUxR2dkNlKc9eiGFBjik2Wb77AYByiI7t_peQ8H9Yw&oe=6B22093C"
+     ]
+    },
+    {
+     "ad_archive_id": "1155201727059809",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1155201727059809",
+     "body": "Nuun accompagne petits et grands dans la lecture du Coran : \u00e9couter, r\u00e9p\u00e9ter, s'enregistrer, \u00eatre corrig\u00e9. 3 s\u00e9ances offertes pour commencer. Prix de lancement : 20 000 FCFA au lieu de 25 000, pay\u00e9 une seule fois, jusqu'au 21 d\u00e9cembre.",
+     "cards": [],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "video",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": null,
+     "spend": null,
+     "start_date": "2026-12-01T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNjTPf6Y1h4Agn0T9LuMfVz0KOkZyoZYUn706dqEoGUbmKCN8U3lgY9cb3rzK2_6NxG9maYJU2shOkJ1ae4WKwJ6LTdLzMmA9I0-V2DtqtLzw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=3rVx_KPtUj0Q7kNvwGRezpA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1NjAzMTkwMjc0NDY1MjMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4644c9debe95b2bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRkZERTIyOTRDMjU0RjQ3QTlFMjU3MDlFRDE4MjZCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMjFBQzhGMTAwRDQ1MDI5NjNGQzM4RDQ2MERBNEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2i4y7wOWZEBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2kcmqjtUP4cFf1Tv_NV8I0nDV4W-pPkW7yUvC48B_ML5OxgDuA7h8GBVKT2zxa7F4Qf7pCuzDQRDWhMtDSnK9agY67iyDaxY58CI-ZVQVRqd1jFsnAEeexzZdw&oh=00_AQUTU5L1W4ScAFiL_qokJV5MokzdWtjWVcgfWVAf2v5BdQ&oe=6B220DF0"
+     ]
+    },
+    {
+     "ad_archive_id": "1370707894999578",
+     "ad_url": "https://www.facebook.com/ads/library/?id=1370707894999578",
+     "body": "Pas le temps d'aller \u00e0 la madrasa ? Avec Nuun, quelques minutes par jour sur votre t\u00e9l\u00e9phone suffisent pour avancer dans la lecture du Coran. Essayez gratuitement les 3 premi\u00e8res s\u00e9ances. Offre de lancement : 20 000 FCFA au lieu de 25 000, jusqu'au 21 d\u00e9cembre.",
+     "cards": [
+      {
+       "body": "Pas le temps d'aller \u00e0 la madrasa ? Avec Nuun, quelques minutes par jour sur votre t\u00e9l\u00e9phone suffisent pour avancer dans la lecture du Coran. Essayez gratuitement les 3 premi\u00e8res s\u00e9ances. Offre de lancement : 20 000 FCFA au lieu de 25 000, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2gn-fjogziutvsl-QDyd_kz37_J_9jUn8z5nu71-d8uBPai1hA1HcvAGEEeFJ5Kbbo6s45OS06037jP-NZYG2yYroE5g0_SeXVDi8hV0-gw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=ZoEdWq1WDh0Q7kNvwEr0tyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODg2OTE2NDU1Nzk0ODMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3e372a93da8b37af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FQkU3M0ZEMEE3MUQ0OUVEOTFCRjM5OUY2RTIwQjI2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0MENBN0ZFMUZCQjQ2QTQ5NDc2MjhEMDZDNDNBM0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2g66ix7OtBhUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8aDJ4GdYzfwcyzz1hlC0C3_rM-aiEbdj7Szcf8YUFamUa92ZFYJjMSlk6F287u-GuaG66uedUEHQPnIpbDvKFriAN1nXWSbRBEK4OzNCY59jULDegKjxYDN0LI&oh=00_AQVlS2XPcsPP15_t5a2cwpwibEkAeVy-PsljwUoW9RBaxA&oe=6B220E98"
+      },
+      {
+       "body": "Pas le temps d'aller \u00e0 la madrasa ? Avec Nuun, quelques minutes par jour sur votre t\u00e9l\u00e9phone suffisent pour avancer dans la lecture du Coran. Essayez gratuitement les 3 premi\u00e8res s\u00e9ances. Offre de lancement : 20 000 FCFA au lieu de 25 000, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2gn-fjogziutvsl-QDyd_kz37_J_9jUn8z5nu71-d8uBPai1hA1HcvAGEEeFJ5Kbbo6s45OS06037jP-NZYG2yYroE5g0_SeXVDi8hV0-gw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=ZoEdWq1WDh0Q7kNvwEr0tyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODg2OTE2NDU1Nzk0ODMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3e372a93da8b37af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FQkU3M0ZEMEE3MUQ0OUVEOTFCRjM5OUY2RTIwQjI2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0MENBN0ZFMUZCQjQ2QTQ5NDc2MjhEMDZDNDNBM0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2g66ix7OtBhUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5pT8blD-NuWqr3XsS1Fz6LOqepDbR5tnujMB-v2bERZHHUUkwZE4v0p3WT7His0wTV0E-gnTklWUwFzNeEttrDEuWs3IvUCnPPE8viXb8UX_Ad_rpfXHLKA8dw&oh=00_AQXB5EBeyNbG0Xz7MeTV0MO3XgaA2oCDW5OOQV5WTnAjwQ&oe=6B220E98"
+      },
+      {
+       "body": "Pas le temps d'aller \u00e0 la madrasa ? Avec Nuun, quelques minutes par jour sur votre t\u00e9l\u00e9phone suffisent pour avancer dans la lecture du Coran. Essayez gratuitement les 3 premi\u00e8res s\u00e9ances. Offre de lancement : 20 000 FCFA au lieu de 25 000, jusqu'au 21 d\u00e9cembre.",
+       "cta": "Install Now",
+       "image": null,
+       "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+       "title": "Nuun \u2013 Lire le Coran",
+       "video": "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNahSkNkqcGcQ-jcYqGKy2b71UZ-eH8VNJXCFKXYY2Fiwmf_USBTSJAZqTvQVi0zx8YMMaKQd-zd3RefarnDRf4Znov6kQnPFbY_Vn8SwK8yw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=4Dh_HKnFgF4Q7kNvwFx2yl5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNzIwMDA4Mzg2OTE4NjgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e3ee2818254d9a37&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MzE5MUYwRjNCQ0Q0RkU4OUExNTVCRDAzN0VDNzJCMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYxNEZCQkI0MDlGODQ5MzY5ODYwODRBRkU2NTE2QjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa4sNXatvuUBBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8WgYupCdUI35O83Qzv_bKAk5IC8j8RHWoTeefBtzlzNtF6g4368EvP6PIYkBdE20Kk610csgZhrM9Wp61OV0risqgVg7GI73bF0ML-pqQX9kCRW5-Atk1bOFF4&oh=00_AQXoiPyt-IC3YHPZU1eZku965PdDOQWpEHOk3hTiOpOi0Q&oe=6B220602"
+      }
+     ],
+     "cta": "Install now",
+     "cta_type": "INSTALL_MOBILE_APP",
+     "currency": null,
+     "display_format": "dco",
+     "end_date": null,
+     "images": [],
+     "impressions": null,
+     "is_active": true,
+     "link_caption": "play.google.com",
+     "link_url": "http://play.google.com/store/apps/details?id=ml.nuun.app",
+     "page_id": "1422815434238647",
+     "page_likes": 10,
+     "page_name": "Nuun",
+     "page_url": "https://www.facebook.com/61595107723581/",
+     "paid_for_by": null,
+     "platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "whatsapp",
+      "threads"
+     ],
+     "same_creative_ads": 1,
+     "spend": null,
+     "start_date": "2026-11-21T08:00:00Z",
+     "title": "Nuun \u2013 Lire le Coran",
+     "videos": [
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2gn-fjogziutvsl-QDyd_kz37_J_9jUn8z5nu71-d8uBPai1hA1HcvAGEEeFJ5Kbbo6s45OS06037jP-NZYG2yYroE5g0_SeXVDi8hV0-gw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=ZoEdWq1WDh0Q7kNvwEr0tyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODg2OTE2NDU1Nzk0ODMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3e372a93da8b37af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FQkU3M0ZEMEE3MUQ0OUVEOTFCRjM5OUY2RTIwQjI2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0MENBN0ZFMUZCQjQ2QTQ5NDc2MjhEMDZDNDNBM0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2g66ix7OtBhUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8aDJ4GdYzfwcyzz1hlC0C3_rM-aiEbdj7Szcf8YUFamUa92ZFYJjMSlk6F287u-GuaG66uedUEHQPnIpbDvKFriAN1nXWSbRBEK4OzNCY59jULDegKjxYDN0LI&oh=00_AQVlS2XPcsPP15_t5a2cwpwibEkAeVy-PsljwUoW9RBaxA&oe=6B220E98",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2gn-fjogziutvsl-QDyd_kz37_J_9jUn8z5nu71-d8uBPai1hA1HcvAGEEeFJ5Kbbo6s45OS06037jP-NZYG2yYroE5g0_SeXVDi8hV0-gw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=ZoEdWq1WDh0Q7kNvwEr0tyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODg2OTE2NDU1Nzk0ODMsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3e372a93da8b37af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FQkU3M0ZEMEE3MUQ0OUVEOTFCRjM5OUY2RTIwQjI2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0MENBN0ZFMUZCQjQ2QTQ5NDc2MjhEMDZDNDNBM0U5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2g66ix7OtBhUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5pT8blD-NuWqr3XsS1Fz6LOqepDbR5tnujMB-v2bERZHHUUkwZE4v0p3WT7His0wTV0E-gnTklWUwFzNeEttrDEuWs3IvUCnPPE8viXb8UX_Ad_rpfXHLKA8dw&oh=00_AQXB5EBeyNbG0Xz7MeTV0MO3XgaA2oCDW5OOQV5WTnAjwQ&oe=6B220E98",
+      "https://video-phl2-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNahSkNkqcGcQ-jcYqGKy2b71UZ-eH8VNJXCFKXYY2Fiwmf_USBTSJAZqTvQVi0zx8YMMaKQd-zd3RefarnDRf4Znov6kQnPFbY_Vn8SwK8yw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-phl2-1.xx.fbcdn.net&_nc_ohc=4Dh_HKnFgF4Q7kNvwFx2yl5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNzIwMDA4Mzg2OTE4NjgsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e3ee2818254d9a37&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MzE5MUYwRjNCQ0Q0RkU4OUExNTVCRDAzN0VDNzJCMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYxNEZCQkI0MDlGODQ5MzY5ODYwODRBRkU2NTE2QjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa4sNXatvuUBBUCKAJDMywXQCoAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jGEcZSWOaR4HMpWLYKQLIA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8WgYupCdUI35O83Qzv_bKAk5IC8j8RHWoTeefBtzlzNtF6g4368EvP6PIYkBdE20Kk610csgZhrM9Wp61OV0risqgVg7GI73bF0ML-pqQX9kCRW5-Atk1bOFF4&oh=00_AQXoiPyt-IC3YHPZU1eZku965PdDOQWpEHOk3hTiOpOi0Q&oe=6B220602"
+     ]
+    }
+   ],
+   "took_ms": 3956,
+   "tool": "meta-ads-advertiser",
+   "usage": {
+    "credits": 1.65
+   }
+  },
+  "_treg": {
+   "served_by": "crawl4ai.meta-ads.library.advertiser",
+   "provider": "crawl4ai",
+   "tier": "platform",
+   "paging": "crawl4ai.meta-ads.library.advertiser does not page. For more rows than one answer, ask a provider that does with X-Treg-Route-Prefer: scrapecreators,anyapi and follow output.next_cursor.",
+   "outcome": "hit",
+   "tried": [
+    {
+     "endpoint_id": "scrapecreators.x.v1-facebook-adlibrary-company-ads",
+     "provider": "scrapecreators",
+     "outcome": "miss",
+     "status": 200,
+     "charged_micro": 0
+    },
+    {
+     "endpoint_id": "crawl4ai.meta-ads.library.advertiser",
+     "provider": "crawl4ai",
+     "outcome": "hit",
+     "status": 200,
+     "charged_micro": 1650
+    }
+   ],
+   "charged_micro": 1650,
+   "dropped": [
+    {
+     "endpoint_id": "adyntel.meta-ads.library.advertiser",
+     "why": "needs {company_domain}"
+    }
+   ]
+  }
+ }
+}

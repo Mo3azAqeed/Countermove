@@ -1,0 +1,656 @@
+{
+ "endpoint_id": "adyntel.google.ads.transparency",
+ "params": {
+  "company_domain": "drinklmnt.com"
+ },
+ "status": 200,
+ "cost_usd": 0.011,
+ "call_id": "01a2663a16c973f687197652c7177d9b",
+ "body": {
+  "ads": [
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR16803864347926331393",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR16803864347926331393?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7343277463&creativeId=690449934431&uiFeatures=12,54&adGroupId=159292719072&versionId=4&overlay=%3DH4sIAAAAAAAAAN2RsWsUQRTGHW4TjtF4c4vo3MXiEQ7SmCUkcHWEKHgYDVzAeth5dzvc3MwxO5vzgsWhGA5ECNilUEhtIVZykJRp0qVIYaOV_4BYaCV7ilrsX2D7ft_3vff4Wqu0nKCQWhkMG3Tp_taDHXjY6ahYCQ1t5RFW4K5DhHaiBgNluq19Qi9LTGOnBl5ZEw5p9gihY10_08KjhFnGUPkElOk6lAqNT8EnwsPQul4uhZHNboGxHkRXKJP6fBDBttBoV3roLXScQiP1CJKRdCJfBE9gD52FNOsKF0VRq0bnd1WaOR1W6IJ0yvR03_gotv3WcUCvCylV7hO6jcLFyW25KbwIj4KlN0F9ngbtxA7qVVrZSRDu_T20fpPWZx_c0Rh7Z_XII2zm6bClHr8PrlFWHo_HB-O3309KbFLlk-r2pcPyWYlOSzn4_PLi2zPCGGdPCaeVmfb5p_3phLAGb4Rz5TV2UPoXfTx_RViN1_6gG_Tqb_TjdI8t8-UCMv3QZBt8oyDu4utrwkIeFqDp4QvCFvliAfry7oiwdb5e6DojrMmbBej_-Sq8QumvkvPufwLQwKlIFgMAAA&sig=ACiVB_yxh5Jcz04moY5RPV_i1yfr0huT7A&htmlParentId=fletch-render-16925414071293410258&responseCallback=fletchCallback16925414071293410258",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR04215624964981653505",
+    "format": "Video",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR04215624964981653505?region=anywhere",
+    "start": "2026-05-26",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7343277463&creativeId=810217347757&uiFeatures=12,54&adGroupId=198395811042&itemIds=16458628945866332237,3849121189064142309,4332427688134369792,11191730375271559591,15051648441042391755,17505784774063217677&assets=%3DH4sIAAAAAAAAAAFDALz_CkEKCAjC3ZOKNBApCgkI-Pvys7kBEAEKCQic5bipwgoQDAoJCMiWkcW5ARACCgkIrYCwy-MDEAMKCQikipOdgQQQBmO8J29DAAAA&sig=ACiVB_wpULbxXaPDfAfdqS3CJYNItzBPGg&htmlParentId=fletch-render-13914490698397987270&responseCallback=fletchCallback13914490698397987270",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR06466491662662107137",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR06466491662662107137?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3441026630877448181\" height=\"281\" width=\"364\">",
+      "height": 281,
+      "width": 364
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR07181558448490807297",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR07181558448490807297?region=anywhere",
+    "start": "2025-09-23",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/7698615121341902624\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR03879736626691178497",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR03879736626691178497?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/16840482507889732290\" height=\"281\" width=\"364\">",
+      "height": 281,
+      "width": 364
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR04444899845479596033",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR04444899845479596033?region=anywhere",
+    "start": "2025-09-23",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/17230049315206016804\" height=\"289\" width=\"364\">",
+      "height": 289,
+      "width": 364
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR04098495460153491457",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR04098495460153491457?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/6064738879737917043\" height=\"200\" width=\"348\">",
+      "height": 200,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR13648391062836740097",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR13648391062836740097?region=anywhere",
+    "start": "2025-09-23",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3357768161053585929\" height=\"401\" width=\"348\">",
+      "height": 401,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR07046340749025083393",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR07046340749025083393?region=anywhere",
+    "start": "2025-03-04",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/13155302851544724541\" height=\"281\" width=\"348\">",
+      "height": 281,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR00692324624758734849",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR00692324624758734849?region=anywhere",
+    "start": "2025-03-04",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14611918118753590951\" height=\"77.5\" width=\"365\">",
+      "height": null,
+      "width": 365
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR16686752907730616321",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR16686752907730616321?region=anywhere",
+    "start": "2025-09-23",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12289108656663166371\" height=\"156\" width=\"348\">",
+      "height": 156,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR16049430596237131777",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR16049430596237131777?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/17816749855559087069\" height=\"397\" width=\"348\">",
+      "height": 397,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR08140178690643329025",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR08140178690643329025?region=anywhere",
+    "start": "2025-02-18",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/3605412288581231350\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR18273266238635376641",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR18273266238635376641?region=anywhere",
+    "start": "2025-01-07",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/6865347357647123117\" height=\"199\" width=\"380\">",
+      "height": 199,
+      "width": 380
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR08357732665520029697",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR08357732665520029697?region=anywhere",
+    "start": "2025-03-04",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/15540777868914827048\" height=\"488\" width=\"348\">",
+      "height": 488,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR16367004532552499201",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR16367004532552499201?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/2482033646807069586\" height=\"347\" width=\"380\">",
+      "height": 347,
+      "width": 380
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR09488319051697487873",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR09488319051697487873?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12151453764935225913\" height=\"204\" width=\"348\">",
+      "height": 204,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR04633059820096716801",
+    "format": "Image",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR04633059820096716801?region=anywhere",
+    "start": "2025-10-02",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7343277463&creativeId=776999166133&uiFeatures=12,54&adGroupId=186544042939&itemIds=4332427688134369792&sig=ACiVB_xdYld6uDax1WLVGUzrpXhIfu8_Nw&htmlParentId=fletch-render-16766247000258515843&responseCallback=fletchCallback16766247000258515843",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR08060605934629552129",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR08060605934629552129?region=anywhere",
+    "start": "2025-01-07",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12984050500329634153\" height=\"212\" width=\"348\">",
+      "height": 212,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR17487144836711579649",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR17487144836711579649?region=anywhere",
+    "start": "2025-03-04",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/9577541772412238698\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR16483980973336166401",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR16483980973336166401?region=anywhere",
+    "start": "2025-09-23",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/11650271068641471766\" height=\"266\" width=\"348\">",
+      "height": 266,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR11698105924789993473",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR11698105924789993473?region=anywhere",
+    "start": "2025-09-23",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14220955441528973028\" height=\"228\" width=\"348\">",
+      "height": 228,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR10519768143755214849",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR10519768143755214849?region=anywhere",
+    "start": "2025-02-18",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/6373519201792064511\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR02965135281017061377",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR02965135281017061377?region=anywhere",
+    "start": "2025-03-04",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/857163101435343026\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR16812860895662178305",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR16812860895662178305?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/16338137323674928339\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR06259853244088975361",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR06259853244088975361?region=anywhere",
+    "start": "2025-09-23",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/1293576633120063219\" height=\"228\" width=\"348\">",
+      "height": 228,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR00758365450651303937",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR00758365450651303937?region=anywhere",
+    "start": "2025-09-23",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/5481643894027332602\" height=\"266\" width=\"348\">",
+      "height": 266,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR02570790024056406017",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR02570790024056406017?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/11151263234196475089\" height=\"160\" width=\"348\">",
+      "height": 160,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR10315422602062987265",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR10315422602062987265?region=anywhere",
+    "start": "2025-03-04",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/667627855717760300\" height=\"180\" width=\"348\">",
+      "height": 180,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR08770645822015537153",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR08770645822015537153?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/18380341863562633042\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR04130724344986861569",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR04130724344986861569?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14209024808344380241\" height=\"181\" width=\"400\">",
+      "height": 181,
+      "width": 400
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR16915405748115079169",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR16915405748115079169?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/12216052874882212697\" height=\"305\" width=\"364\">",
+      "height": 305,
+      "width": 364
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR12694662891513577473",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR12694662891513577473?region=anywhere",
+    "start": "2025-01-07",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/10829265235694263277\" height=\"224\" width=\"348\">",
+      "height": 224,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR06079972901266653185",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR06079972901266653185?region=anywhere",
+    "start": "2025-01-07",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/8543905274104028576\" height=\"339\" width=\"348\">",
+      "height": 339,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR03455438302167957505",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR03455438302167957505?region=anywhere",
+    "start": "2025-03-04",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/11667891403336928538\" height=\"228\" width=\"348\">",
+      "height": 228,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR09053283515092697089",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR09053283515092697089?region=anywhere",
+    "start": "2025-02-18",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/6479258739347012705\" height=\"164\" width=\"348\">",
+      "height": 164,
+      "width": 348
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR03618559029766258689",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR03618559029766258689?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/813650297936966010\" height=\"144\" width=\"365.5\">",
+      "height": 144,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR04529897024929136641",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR04529897024929136641?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/5556641939408024022\" height=\"144\" width=\"365.5\">",
+      "height": 144,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR10603383451837005825",
+    "format": "Video",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR10603383451837005825?region=anywhere",
+    "start": "2026-05-15",
+    "variants": [
+     {
+      "content": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=7343277463&creativeId=808987331464&uiFeatures=12,54&adGroupId=199617680347&assets=%3DH4sIAAAAAAAAAONy5OLkWNI1eW4jiwAbFyfHp4YNpx8zCzBzcXLMOtrVcZRLgIeLk-PR5Yf_DnIJMHFxctyHMBm5ODgO3Z3cZSKgCQDvgi2fQwAAAA&sig=ACiVB_xTLvT-ifxFhgcvaXaXNcb0Th4nMg&htmlParentId=fletch-render-2884638759462821322&responseCallback=fletchCallback2884638759462821322",
+      "height": null,
+      "width": null
+     }
+    ]
+   },
+   {
+    "advertiser_id": "AR00340374732278857729",
+    "advertiser_name": "Drink Lmnt, Inc.",
+    "creative_id": "CR03752421976287739905",
+    "format": "Text",
+    "last_seen": "2026-12-11",
+    "original_url": "https://adstransparency.google.com/advertiser/AR00340374732278857729/creative/CR03752421976287739905?region=anywhere",
+    "start": "2024-02-08",
+    "variants": [
+     {
+      "content": "<img src=\"https://tpc.googlesyndication.com/archive/simgad/14101209495159886975\" height=\"315\" width=\"348\">",
+      "height": 315,
+      "width": 348
+     }
+    ]
+   }
+  ],
+  "continuation_token": "CgoAP7zmdqzsNg0PEhBBLGKF4KJzo1m6NN8AAAAAGgn8+GIq+HAfUw0=",
+  "country_code": "anywhere",
+  "total_ad_count": 200
+ }
+}

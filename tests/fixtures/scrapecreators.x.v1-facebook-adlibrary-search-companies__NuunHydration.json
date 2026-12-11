@@ -1,0 +1,91 @@
+{
+ "endpoint_id": "scrapecreators.x.v1-facebook-adlibrary-search-companies",
+ "params": {
+  "query": "Nuun Hydration"
+ },
+ "status": 200,
+ "cost_usd": 0.00188,
+ "call_id": "01a266391e877798a33d402343120557",
+ "body": {
+  "success": true,
+  "credits_remaining": 1560248,
+  "credits_charged": 1,
+  "searchResults": [
+   {
+    "page_id": "17776052341",
+    "category": "Food & Beverage Company",
+    "image_uri": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/271245371_10159995758672342_1932633105824547549_n.png?stp=dst-png_s200x200&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=418b77&_nc_ohc=fyvVW6gSmIsQ7kNvwFc_r1a&_nc_oc=Adrz5keEWTJd_CAgdvKrOaYb4iC_SooTR9lpfidQaGYTO-W5Ekq_vfUeZrgF5FLOrDc&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=GlDspVHFYGYvYEgjGjXWBQ&_nc_ss=70389&oh=00_AQV1ZnTxQWrxtnCH7rawLjaewn0-G8gykPUur4sJUOK1SQ&oe=6B2215D8",
+    "likes": 89523,
+    "verification": "NOT_VERIFIED",
+    "name": "Nuun Hydration",
+    "country": null,
+    "entity_type": "PERSON_PROFILE",
+    "ig_username": "nuunhydration",
+    "ig_followers": 195241,
+    "ig_verification": true,
+    "page_alias": "nuunhydration",
+    "page_is_deleted": false
+   },
+   {
+    "page_id": "906211082567564",
+    "category": "Digital creator",
+    "image_uri": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/242398369_861589724523825_1376295593921043887_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=418b77&_nc_ohc=XHaDeb6DuhIQ7kNvwH6d4Fb&_nc_oc=Adrrj1wCVooLTGbcmLJ_MNMm4w20JfTyWOjvS4_JxHHOaVU4FSB9XT0t0NkReNnnnyw&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=GlDspVHFYGYvYEgjGjXWBQ&_nc_ss=70389&oh=00_AQV5Ril7u0pdV1XAYbfM430MkkNkBLOBcYzegNQj-0eRUQ&oe=6B222374",
+    "likes": 5400,
+    "verification": "NOT_VERIFIED",
+    "name": "Nuun Hydration",
+    "country": null,
+    "entity_type": "PERSON_PROFILE",
+    "ig_username": null,
+    "ig_followers": null,
+    "ig_verification": null,
+    "page_alias": "",
+    "page_is_deleted": false
+   },
+   {
+    "page_id": "1226339780844109",
+    "category": "Vitamins/supplements",
+    "image_uri": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.30808-1/916647318_1785649520226903_3719273991850787586_n.avif?stp=dst-jpg_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=418b77&_nc_ohc=-dJ0OBEGG9kQ7kNvwFlP5VJ&_nc_oc=Ado08QHIOZeMyQQxFoiPof64JTRSLJiTpflxZFHJ5Fs1-OGjpnSsu6QB3Ftpj-EQBQ4&_nc_zt=24&_nc_ht=scontent-sea5-2.xx&_nc_gid=GlDspVHFYGYvYEgjGjXWBQ&_nc_ss=70389&oh=00_AQWtr8rhHqbWhIblHi45P8lu5oKgkd_DhLRrVvjLK29s3A&oe=6B21FA37",
+    "likes": 143,
+    "verification": "NOT_VERIFIED",
+    "name": "Nuun Hydration Ecuador",
+    "country": null,
+    "entity_type": "PERSON_PROFILE",
+    "ig_username": "nuunhydrationecuador",
+    "ig_followers": 780,
+    "ig_verification": false,
+    "page_alias": "",
+    "page_is_deleted": false
+   },
+   {
+    "page_id": "102097382976280",
+    "category": "Brand",
+    "image_uri": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/417121896_211921755314748_3270786724848692602_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=418b77&_nc_ohc=BBVpIHwBTMkQ7kNvwH2syH5&_nc_oc=Adoec0uZg8IcUjuR4V8gnbWeOJGfg4bX57DMtR61URMPBXCVwDozPSfmWRNZfgX4cwg&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=GlDspVHFYGYvYEgjGjXWBQ&_nc_ss=70389&oh=00_AQUEFSxzJ599I7UrtRJ67SYy0hrdWv7XAZ9uvnVe0RVpIw&oe=6B220272",
+    "likes": 129,
+    "verification": "NOT_VERIFIED",
+    "name": "Nuun Hydration UK & Ireland",
+    "country": null,
+    "entity_type": "PERSON_PROFILE",
+    "ig_username": "nuunhydrationukire",
+    "ig_followers": 2521,
+    "ig_verification": true,
+    "page_alias": "Nuunhydrationukire",
+    "page_is_deleted": false
+   },
+   {
+    "page_id": "345949819127805",
+    "category": "Vitamins/supplements",
+    "image_uri": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/448022670_506432811712158_5262781540616961471_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=418b77&_nc_ohc=CCFVXpyhrvMQ7kNvwFOHw6f&_nc_oc=Ado9PBnWcyMkQbfdnZbOEn-4D_ozrTlHSJtMWviKSQQ_61RXBgIpLtT8JIKq2Y2fsv0&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=GlDspVHFYGYvYEgjGjXWBQ&_nc_ss=70389&oh=00_AQUv_3Ibc9I03KovMdhh6zfR9V6qrzgJUjvLTnkQrrh79Q&oe=6B21FB7D",
+    "likes": 14650,
+    "verification": "NOT_VERIFIED",
+    "name": "Nuun Hydration Costa Rica",
+    "country": null,
+    "entity_type": "PERSON_PROFILE",
+    "ig_username": "nuunhydrationcr",
+    "ig_followers": 16351,
+    "ig_verification": false,
+    "page_alias": "nuuncr",
+    "page_is_deleted": false
+   }
+  ]
+ }
+}

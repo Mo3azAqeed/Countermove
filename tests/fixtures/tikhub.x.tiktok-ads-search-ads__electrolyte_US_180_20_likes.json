@@ -1,0 +1,510 @@
+{
+ "endpoint_id": "tikhub.x.tiktok-ads-search-ads",
+ "params": {
+  "keyword": "electrolyte",
+  "country_code": "US",
+  "period": 180,
+  "limit": 20,
+  "order_by": "likes"
+ },
+ "status": 200,
+ "cost_usd": 0.001,
+ "call_id": "01a2663727de7894bb2d4207ac8891fa",
+ "body": {
+  "code": 200,
+  "request_id": "a2d70a68-c246-4522-8e60-b9e36df50075",
+  "message": "Request successful. This request will incur a charge.",
+  "message_zh": "\u8bf7\u6c42\u6210\u529f\uff0c\u672c\u6b21\u8bf7\u6c42\u5c06\u88ab\u8ba1\u8d39\u3002",
+  "support": "Discord: https://discord.gg/aMEAS8Xsvz",
+  "time": "2026-12-11 09:47:01",
+  "time_stamp": 1797011221,
+  "time_zone": "America/Los_Angeles",
+  "docs": "https://api.tikhub.io/#/TikTok-Ads-API/search_ads_api_v1_tiktok_ads_search_ads_post",
+  "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only \u2014 it doesn't affect the API's data freshness and won't be returned through the API again.",
+  "cache_message_zh": "\u672c\u6b21\u54cd\u5e94\u5df2\u7f13\u5b58\uff0c\u53ef\u901a\u8fc7\u4e0b\u65b9 URL \u76f4\u63a5\u67e5\u770b\uff0c\u6709\u6548\u671f 24 \u5c0f\u65f6\uff0c\u8bbf\u95ee\u7f13\u5b58\u94fe\u63a5\u65e0\u989d\u5916\u8d39\u7528\u3002\u7f13\u5b58\u4ec5\u7528\u4e8e\u8bf7\u6c42\u6eaf\u6e90\uff0c\u4e0d\u5f71\u54cd\u63a5\u53e3\u6570\u636e\u7684\u65f6\u6548\u6027\uff0c\u4e5f\u4e0d\u4f1a\u518d\u6b21\u901a\u8fc7\u63a5\u53e3\u8fd4\u56de\u3002",
+  "cache_url": "https://cache.tikhub.io/api/v1/cache/public/a2d70a68-c246-4522-8e60-b9e36df50075?sign=1c82f4388210f72b821e76e1160e316ecce12235befc3e5257e88820499bfa39",
+  "router": "/api/v1/tiktok/ads/search_ads",
+  "params": {},
+  "data": {
+   "code": 0,
+   "msg": "OK",
+   "data": {
+    "materials": [
+     {
+      "ad_title": "Healthy, delicious electrolytes and vitamins powder. 0% added sugar, not-too-salty taste.",
+      "brand_name": "DryWater",
+      "cost": 1,
+      "ctr": 0.45,
+      "favorite": false,
+      "id": "7422496211069960199",
+      "industry_key": "label_29102000000",
+      "is_search": false,
+      "like": 18,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v14033g50000d946tcfog65sgum1nb0g",
+       "duration": 43.079,
+       "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/ogqSi5W3QzGCB3DDIxdQWBAeBNFWLUf1PggD6E~tplv-noop.image?dr=18692&refresh_token=63d5ef48&x-expires=1797032864&x-signature=nYWSXqxYt6%2FVcMAWx%2F1hE9dAhUk%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000d946tcfog65sgum1nb0g",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/eae4365c5195dd4937b4cbc1d7fc8d0a/6b1c8ba0/video/tos/alisg/tos-alisg-ve-0051c001-sg/ocLzfWJOBADeD8HgIQyAwbNCghLeIXxHGHqAQG/?a=0&bti=NTU4QDM1NGA%3D&&bt=2103&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NmY1NjtpNDg6M2Y1aDM6PEBpamU0eHY5cmY5PDMzODYzNEBiMS1gXl4uXzYxYC80MmE0YSMta2pkMmRjcTFhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "Perfect sa mga athletes, runners, and physically active for extra hydration boost.  @40-LOVE ELECTROLYTE DRINKS   #40love #hydrationbutbetter #collagen #electrolytes ",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.72,
+      "favorite": false,
+      "id": "7610939891304464400",
+      "industry_key": "label_27102000000",
+      "is_search": false,
+      "like": 103,
+      "objective_key": "campaign_objective_video_view",
+      "video_info": {
+       "vid": "v1c044g50000d6eh3ofog65lh8gc8qo0",
+       "duration": 21.567,
+       "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/osQE6FpFRBS1BGDcQfxMJcCgECIEgnrhI8HARf~tplv-noop.image?dr=18692&refresh_token=e682f465&x-expires=1797032842&x-signature=2ngak9TovxsewRyY4clkNby7tn4%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c044g50000d6eh3ofog65lh8gc8qo0",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/288380769afb3ae352fcc5e2dd1a6d53/6b1c8b8a/video/tos/alisg/tos-alisg-pve-0037c001/o4AfDI0T4IDAPjDRPAmeCLoOeGAnKigWrGRMIA/?a=0&bti=NTU4QDM1NGA%3D&&bt=1519&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Ozw4OzQ2OjQzOjlpM2RlNEBpM3RmO285cnJrOTMzODczNEBjXjBhMTEwXy0xNV9eX2JiYSNsNWRlMmRjMGJhLS1kMWBzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "I\u2019m not giving up salty food \ud83c\udf55\ud83c\udf5f \u2026 here\u2019s the hack \ud83d\udc47 One thing you should always do after a salty meal \u26a1#saltyfood #hydration #sodium #lmnt #ultimareplenisher ",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.95,
+      "favorite": false,
+      "id": "7548965103485845521",
+      "industry_key": "label_28101000000",
+      "is_search": false,
+      "like": 114,
+      "objective_key": "campaign_objective_reach",
+      "video_info": {
+       "vid": "v12044gd0000d31jsdfog65ipgoaccng",
+       "duration": 229,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068c799-us/owVCvfZDmwbIBJoICCyiAaApQBYiERtD0M8zRv~tplv-noop.image?dr=18692&refresh_token=0f20eb9e&x-expires=1797033050&x-signature=Y%2BIyG4Kz2wIelKUbD7eYPRl35No%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v12044gd0000d31jsdfog65ipgoaccng",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/527bd6d3c576ce3a8a80b4d89e05ec38/6b1c8c5a/video/tos/alisg/tos-alisg-ve-37c799-sg/ooyLeICYQTjknxfrjeLMDInKRcWQMGPzhgIAAH/?a=0&bti=NTU4QDM1NGA%3D&&bt=1121&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=OTU4ZzMzaTo6Njg2OzplOUBpamZkamw5cmdtNjMzZzczNEBfXi4zM14yXzIxLy5hMjYtYSNrYGxtMmRjcC5hLS1kMS9zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00098000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "Laser\u2011focused clarity and drive that actually lasts.",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.83,
+      "favorite": false,
+      "id": "7610396639707349000",
+      "industry_key": "label_22108000000",
+      "is_search": false,
+      "like": 29,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v14033g50000dav04lvog65ufa4d6c70",
+       "duration": 32.034,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/oc88cGgQEXDAvUfFgxBRlqBJ8Z9BNDBEIuKYfm~tplv-noop.image?dr=18692&refresh_token=6e591342&x-expires=1797032853&x-signature=pBC1tHQyAOOJixFTrnEgxup6WY4%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dav04lvog65ufa4d6c70",
+       "video_url": {
+        "1080p": "https://v16m-default.tiktokcdn.com/c3f666b42c3efa1696e638576dbea285/6b1c8b95/video/tos/alisg/tos-alisg-ve-51c800-sg/oYcOgQ0IDF7exCH5AEfeAqgFAFInSTDGHokbo7/?a=0&bti=NTU4QDM1NGA%3D&&bt=2312&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=aTk7OzVnZDNmOjs4aTw7aUBpM2ZnZHg5cm8zZDMzODYzNEAzNjM0LV5fXzQxY2AyMC41YSM0MzFjMmRzMXNhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000",
+        "360p": "https://v16m-default.tiktokcdn.com/3afac03f9b54ac8a5c65315ed9ecc756/6b1c8b95/video/tos/alisg/tos-alisg-ve-51c800-sg/oI5FkGCAQzbgeeC0tfoIdIxFT9jjnDd1OgEAAD/?a=0&bti=NTU4QDM1NGA%3D&&bt=327&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=O2Q1ZjY6M2c0OjhpNDo0Z0BpM2ZnZHg5cm8zZDMzODYzNEBjMjQwYDQzNjYxLy5eMC0uYSM0MzFjMmRzMXNhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000",
+        "480p": "https://v16m-default.tiktokcdn.com/bb57ca1dd4064618a2e5eb0c6ed17589/6b1c8b95/video/tos/alisg/tos-alisg-ve-51c800-sg/oYidPirI1ZTU2AcBE9aizAYtIQ0B3EyWjAPAg/?a=0&bti=NTU4QDM1NGA%3D&&bt=468&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=MzY4M2g6aDU3ODVkZzpnaEBpM2ZnZHg5cm8zZDMzODYzNEAvMzIuMTZjNjAxNi4vYWI0YSM0MzFjMmRzMXNhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000",
+        "540p": "https://v16m-default.tiktokcdn.com/aa0ec33c5dd957aecaf8f7b056b7f9fe/6b1c8b95/video/tos/alisg/tos-alisg-ve-51c800-sg/oEEDFeTngjb5E0IGFxAanQIDdAwgOeACkJfj9o/?a=0&bti=NTU4QDM1NGA%3D&&bt=633&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=aGQ0aDNnOmY0aGU1ZWhlN0BpM2ZnZHg5cm8zZDMzODYzNEBhLTA0MDM2NS4xYl8wMy0wYSM0MzFjMmRzMXNhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000",
+        "720p": "https://v16m-default.tiktokcdn.com/d7d17c545f76a9b28a0987ca8ca055ae/6b1c8b95/video/tos/alisg/tos-alisg-ve-51c800-sg/okkboOEkFHIfY7g8Gne0HnAQDfAsFDg5AClTxI/?a=0&bti=NTU4QDM1NGA%3D&&bt=970&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NzYzODRmNDg0aTU6ODo0OUBpM2ZnZHg5cm8zZDMzODYzNEAwXi8tLzE1NWMxNi1iNmMvYSM0MzFjMmRzMXNhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000"
+       },
+       "width": 720,
+       "height": 1280
+      }
+     },
+     {
+      "ad_title": "Uusi Capri-Sun Electrolytes \u2013 Saatavilla vain K-Kaupoista. Linkin takaa voit etsi\u00e4 sun l\u00e4hikaupan!",
+      "brand_name": "",
+      "cost": 2,
+      "ctr": 0.37,
+      "favorite": false,
+      "id": "7631178829755645970",
+      "industry_key": "label_27102000000",
+      "is_search": false,
+      "like": 9867,
+      "objective_key": "campaign_objective_video_view",
+      "video_info": {
+       "vid": "v10033g50000d7jpgvvog65jnso5rtp0",
+       "duration": 12.095,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0051c799-euttp/oQE2eAGnkMPGPL2Cnf7fHBAMAIYPFmfQgoOmI7~tplv-noop.image?dr=18692&refresh_token=42510ad8&x-expires=1797032833&x-signature=tmP12Ws2a0DkkkVr1w4eSl4cFuE%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v10033g50000d7jpgvvog65jnso5rtp0",
+       "video_url": {
+        "1080p": "https://v16m-default.tiktokcdn.com/2b4021ea07b5e5c64d12df833d3bc9e1/6b1c8b81/video/tos/useast2a/tos-useast2a-ve-0051c799-euttp/o8nk4iAmoB03e1BkZwDMAEO4IPM1lxAiCHE2dQ/?a=0&bti=NTU4QDM1NGA%3D&&bt=2612&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=aWU7MzVlZzc6ZDM0NTU2ZUBpM3c4dm05cnlzOjMzODYzNEAtNi9iYC5jNWMxMjAuM2FgYSNtb2xrMmRzZGdhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000",
+        "360p": "https://v16m-default.tiktokcdn.com/0b91059eef0fd4ad9059df3d93c20b2f/6b1c8b81/video/tos/useast2a/tos-useast2a-ve-0051c799-euttp/oUPMM1kPm0i3noAaA1Bn4kidgObewA4IlcZQEB/?a=0&bti=NTU4QDM1NGA%3D&&bt=645&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=MztmZ2Q8Ozc4PGg0Nmg3aUBpM3c4dm05cnlzOjMzODYzNEBfLmIzMl8wNjYxMS1fLTUuYSNtb2xrMmRzZGdhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000",
+        "480p": "https://v16m-default.tiktokcdn.com/eff3da9a3b17d94d24a3d9022b4b04e9/6b1c8b81/video/tos/useast2a/tos-useast2a-ve-0051c799-euttp/ooWkIokl1BAOZMBjZdi4Am0QXB4wMAOeE1PPni/?a=0&bti=NTU4QDM1NGA%3D&&bt=945&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NDQ1aTVnNjplNjg5Nzw6OUBpM3c4dm05cnlzOjMzODYzNEAyYy8xYTViXi4xLzMwMi81YSNtb2xrMmRzZGdhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000",
+        "540p": "https://v16m-default.tiktokcdn.com/e5fb43176f5242a4d2f186d5013387a3/6b1c8b81/video/tos/useast2a/tos-useast2a-ve-0051c799-euttp/o4ikOBF0eA04AM1Qi4MdrmZAo9nPET1jBlkwIB/?a=0&bti=NTU4QDM1NGA%3D&&bt=1054&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NTVlaTM5ZjpmOmhnOGk6OkBpM3c4dm05cnlzOjMzODYzNEA1LmItNmEyXjExLjBiNC9eYSNtb2xrMmRzZGdhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000",
+        "720p": "https://v16m-default.tiktokcdn.com/6be2ca0527705021e8ba55363742fed0/6b1c8b81/video/tos/useast2a/tos-useast2a-ve-0051c799-euttp/owBZFp2BKwTED3FNeZIgUhAQrygfIUxOF35QdD/?a=0&bti=NTU4QDM1NGA%3D&&bt=1723&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Zmc6OGVpOzY1Njk0O2czNEBpM3c4dm05cnlzOjMzODYzNEAwYjVeM2MtXy0xYS8wMi5eYSNtb2xrMmRzZGdhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000"
+       },
+       "width": 720,
+       "height": 1280
+      }
+     },
+     {
+      "ad_title": "STOP SCROLLING BECAUSE I\u2019VE FOUND THE BEST ELECTROLYTE PACKS THAT ACTUALLY TASTE GOOD!\u26a1\ufe0f\ud83d\ude4c  @AdvoCare Rehydrate is flavorful, refreshing, easy to take with me on the go and they have all the things you need for a great electrolyte drink!!\ud83d\udc47 \u26a1\ufe0fHelps maintain proper metabolism, delay the onset of fatigue, and re-establish electrolyte balance.\u00a0 \ud83d\udca71:1 ratio of sodium to potassium \u2013 two of the most vital electrolytes we lose when we sweat\u00a0 \ud83d\udc8aAntioxidants of vitamins A & C\u00a0 \u2764\ufe0fGreat for every day use and ages 4+ I absolutely LOVE Rehydrate because they\u2019re tasty, I get my electrolytes in and they make me feel SO good!! But don\u2019t just take my word for it- try them via the link in my bio! \ud83d\udd17 #Advocare #AdvocarePartner  ",
+      "brand_name": "",
+      "cost": 2,
+      "ctr": 0.13,
+      "favorite": false,
+      "id": "7483193342013816848",
+      "industry_key": "label_27102000000",
+      "is_search": false,
+      "like": 3516,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v12044gd0000cv7k7jfog65o0n9c0dgg",
+       "duration": 33,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-37c799-sg/owARARN5piXpBC6EIziB4JfhIrmlwHLdBpPmAI~tplv-noop.image?dr=18692&refresh_token=4a4e9cff&x-expires=1797032854&x-signature=ZJ1xxh6lI4M4Eja6jkmnBdpuQdw%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v12044gd0000cv7k7jfog65o0n9c0dgg",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/ef1eaf20306994d14e6ddb6c439deb8c/6b1c8b96/video/tos/alisg/tos-alisg-ve-37c799-sg/oMfzDAI7CTB5LPoiPRiHmIlKBhFdEwA46NQpBA/?a=0&bti=NTU4QDM1NGA%3D&&bt=1388&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=aTdlNDQ4Z2Y0N2c8ZzhmaEBpamdmcXI5cm1ueTMzZzczNEA2X15iXl8wX18xLV4wNl8vYSNkLTYtMmRjNDRgLS1kMS9zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "ON Amino Energy Electrolytes dua kali lebih powerful untuk menambah energy kamu dalam latihan. #aminoenergy #susuprotein #fyp #wheyprotein #fitness #optimumnutrition ",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.75,
+      "favorite": false,
+      "id": "7286669060410671105",
+      "industry_key": "label_29102000000",
+      "is_search": false,
+      "like": 160,
+      "objective_key": "campaign_objective_product_sales",
+      "video_info": {
+       "vid": "v09044g40000ckf25lrc77u29vu6av7g",
+       "duration": 11.007,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068/7dba71b5e2db4e459cf0be0933e71662_1696474034~tplv-noop.image?dr=18692&refresh_token=a2820df1&x-expires=1797032832&x-signature=HnUTG5LHFl2Vvx4XQ9TM69CRPOI%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v09044g40000ckf25lrc77u29vu6av7g",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/d6c77c070e359192094c370b475728a2/6b1c8b80/video/tos/useast2a/tos-useast2a-ve-0068c001/ooMJawKcYf7Ygk8f2oevAeI8QNQiIyVGfRR8cA/?a=0&bti=NTU4QDM1NGA%3D&&bt=576&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Zzs7OzxoMzU7ZTplaGg8N0Bpank5eTU6Zm81bjMzNzczM0AxMGFfNGItX2AxNjE0YDIzYSM0XnI2cjRvMmNgLS1kMTZzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000"
+       },
+       "width": 576,
+       "height": 720
+      }
+     },
+     {
+      "ad_title": "Travel Essentials: Electrolytes + Vitamins",
+      "brand_name": "DryWater",
+      "cost": 1,
+      "ctr": 0.39,
+      "favorite": false,
+      "id": "7454695826791940112",
+      "industry_key": "label_27102000000",
+      "is_search": false,
+      "like": 31,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v14033g50000d98pjofog65ih86ih120",
+       "duration": 55.4,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/o0eRIIFGOBUhYCajBDDAQnUlNFqgMByDBZEpf0~tplv-noop.image?dr=18692&refresh_token=5d367206&x-expires=1797032876&x-signature=ZQpg%2Bk6mgdCclfCO48078Bb24Cs%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000d98pjofog65ih86ih120",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/2ddc39fdd16f69e0d3e0bf3bffca4635/6b1c8bac/video/tos/alisg/tos-alisg-ve-0051c001-sg/oE98DRHiIBzUzQZIAMVsDEKmPOiAz2PaAg3FY/?a=0&bti=NTU4QDM1NGA%3D&&bt=1795&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Zzk7M2RoPDk5aGU0aDM7M0BpMzRsO2w5cnJzPDMzODYzNEAxNF8tNTFfX14xNi0vX2BeYSMvZTNlMmRjZzVhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "watsons hates to see me coming #moomhealth #localbrand ",
+      "brand_name": "",
+      "cost": 1,
+      "ctr": 0.69,
+      "favorite": false,
+      "id": "7534606509641760769",
+      "industry_key": "label_29102000000",
+      "is_search": false,
+      "like": 18,
+      "objective_key": "campaign_objective_product_sales",
+      "video_info": {
+       "vid": "v14044g50000d1hkbi7og65u5kmhcfl0",
+       "duration": 11.3,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEXYDfeIEExUIdRPLBogFBSjEOR0AaWqZBQ50D~tplv-noop.image?dr=18692&refresh_token=9e02e140&x-expires=1797032832&x-signature=MgkA90aiRtfSAMfYCuc9QgMjZtU%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14044g50000d1hkbi7og65u5kmhcfl0",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/30b1c8cd7701736f350a222d6f25cab6/6b1c8b80/video/tos/alisg/tos-alisg-pve-0037c001/oURNYBI0AeREPQdoq0UFEXWYIBSf8CxjRgDREL/?a=0&bti=NTU4QDM1NGA%3D&&bt=1645&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=MzwzPGQ7Nzc3ODw6ZTs6M0BpM2lrbng5cmxuNDMzODczNEAtYS0yYDItX2AxMWFhMGEuYSNpYGoyMmQ0X2VhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "Ho\u1ea1t ch\u1ea5t HMB v\u00f4 c\u00f9ng gi\u00e1 tr\u1ecb trong g\u00f3i b\u1ed9t \u0111i\u1ec7n gi\u1ea3i Fit Life #fitlifevietnam #botdiengiai #hmb #giamchuotrut ",
+      "brand_name": "",
+      "cost": 1,
+      "ctr": 0.29,
+      "favorite": false,
+      "id": "7542204099128295441",
+      "industry_key": "label_29102000000",
+      "is_search": false,
+      "like": 97,
+      "objective_key": "campaign_objective_reach",
+      "video_info": {
+       "vid": "v14044g50000d2lkbnvog65iakn6tlhg",
+       "duration": 20.767,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4NIIMrGEFAqqVEAQjeDofzdorjuukRWvDlfCZ~tplv-noop.image?dr=18692&refresh_token=189f9e6b&x-expires=1797032841&x-signature=Ywi%2BoL%2F%2BSQh5bZqeUfesugMJmvg%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14044g50000d2lkbnvog65iakn6tlhg",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/ba3682062322e45f4a255ecf0ddf69e5/6b1c8b89/video/tos/alisg/tos-alisg-pve-0037c001/oAdQoIkMAAuxDqkrjFfloRDC1NVfGEIdIRzfgW/?a=0&bti=NTU4QDM1NGA%3D&&bt=2617&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=PGQzOzU5MzQ2NTtoPDQ6ZUBpam85bmw5cnFuNTMzODczNEAwLjYtNDVgX2IxXi4wYmAzYSNlcWteMmRzX2lhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "\u0413\u0456\u0434\u0440\u0430\u0442\u0443\u0454 \u0443 2\u0445 \u0435\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u0456\u0448\u0435 \u2014 \u043f\u0440\u043e\u0441\u0442\u043e \u0437\u0430\u0441\u0438\u043f\u0442\u0435 \u0432 \u0432\u043e\u0434\u0443! \u0412\u0456\u0434 370 \u0433\u0440\u043d \u0437\u0430 Trial Set.",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.81,
+      "favorite": false,
+      "id": "7571863547606089746",
+      "industry_key": "label_23123000000",
+      "is_search": false,
+      "like": 18,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v14033g50000d92ijmnog65ih82afop0",
+       "duration": 22.976,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/o4aFvA14dEYkiBVSominpi9AIzKgA2UAU4yyr~tplv-noop.image?dr=18692&refresh_token=ddddadb6&x-expires=1797032843&x-signature=%2B1ojRQS4%2BfG5NC2KB6jPyAsX7dE%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000d92ijmnog65ih82afop0",
+       "video_url": {
+        "1080p": "https://v16m-default.tiktokcdn.com/ba3f34b87da0884a243446de24af4a45/6b1c8b8b/video/tos/alisg/tos-alisg-ve-51c800-sg/o8KDiFQMNFZ7ABQympflNTgKoEIqfBkDEUqk4P/?a=0&bti=NTU4QDM1NGA%3D&&bt=3845&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Zmg7aDU5NTs4Nzw4ZDg4OkBpM3JkO2w5cnBsPDMzODYzNEBjNmMxYWMtXmExXmI1YzM1YSNtYy9lMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "360p": "https://v16m-default.tiktokcdn.com/0188f56e841102775cf7bd1cd9ef4d1c/6b1c8b8b/video/tos/alisg/tos-alisg-ve-51c800-sg/o0lKjZgjmE9DNBipA7QWEqIUfoDYTBBQkDfNFF/?a=0&bti=NTU4QDM1NGA%3D&&bt=698&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Njs3ZTxmaTlkMzpmaTllOEBpM3JkO2w5cnBsPDMzODYzNEAuYWBjXzYvNl4xMmEtYDU2YSNtYy9lMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "480p": "https://v16m-default.tiktokcdn.com/45d131e35979ed580ab5e7665efb019a/6b1c8b8b/video/tos/alisg/tos-alisg-ve-51c800-sg/o0GzQ2LlsFgLJJepDgGAIRKebbSAVCgGFVIMev/?a=0&bti=NTU4QDM1NGA%3D&&bt=1015&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NTw1NDU8ZTg2Zzk5aDdkM0BpM3JkO2w5cnBsPDMzODYzNEA2Li4wNS5eNmAxYmMvMDAtYSNtYy9lMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "540p": "https://v16m-default.tiktokcdn.com/870cc5241fd439a5f4a12072b6a6a183/6b1c8b8b/video/tos/alisg/tos-alisg-ve-51c800-sg/ooDEgEfQNomIpAqfU17FkKjZikRDDBFlQNZBgZ/?a=0&bti=NTU4QDM1NGA%3D&&bt=1368&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=MztpNzU0ZDtkN2Q8OzNmNkBpM3JkO2w5cnBsPDMzODYzNEA0NDBiNS00NV8xYWMyXjEzYSNtYy9lMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "720p": "https://v16m-default.tiktokcdn.com/359e6d8d8f9105e45fade6a54acb70f9/6b1c8b8b/video/tos/alisg/tos-alisg-ve-51c800-sg/osIKIg7eVjJQMVGbLqKSbgLR2fFGFUADAzecUC/?a=0&bti=NTU4QDM1NGA%3D&&bt=1957&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Z2U5Z2Q8PDM1NGQ7PDNmZUBpM3JkO2w5cnBsPDMzODYzNEBeNTUvLTZeXjQxLjVgYzZeYSNtYy9lMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000"
+       },
+       "width": 720,
+       "height": 1280
+      }
+     },
+     {
+      "ad_title": "Tu cuerpo no falla\u2026 le falta MAGNESIO.",
+      "brand_name": "adam",
+      "cost": 0,
+      "ctr": 0.77,
+      "favorite": false,
+      "id": "7606104408665604114",
+      "industry_key": "label_22108000000",
+      "is_search": false,
+      "like": 26,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v14033g50000d9lv2cfog65to4aipl3g",
+       "duration": 21.267,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/okqgBDEIODFfD2xfGA7XioUm4bbZ1AfTEQpCBJ~tplv-noop.image?dr=18692&refresh_token=81f9b033&x-expires=1797032842&x-signature=41zWMKKsAwm31y8BqAd5DBTuszg%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000d9lv2cfog65to4aipl3g",
+       "video_url": {
+        "360p": "https://v16m-default.tiktokcdn.com/fef0602b3f84589125c4f560257007f9/6b1c8b8a/video/tos/alisg/tos-alisg-ve-51c800-sg/ogDD6flcrgVNDeDIg5jEAPBQoBjFQvI9pNAg6s/?a=0&bti=NTU4QDM1NGA%3D&&bt=754&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ODtkZTlmZTk1NDxoNjZmaEBpam9sN3c5cmZ5PDMzODYzNEAuMS8yYTAzX2IxXi5iMTZiYSMwbV5sMmRjL2lhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "480p": "https://v16m-default.tiktokcdn.com/b18d0b1a19d5667dda009bea388e08ae/6b1c8b8a/video/tos/alisg/tos-alisg-ve-51c800-sg/oEO9gjDgyIpFFerA0QfBNgPJBjNgUlD5AEB6KQ/?a=0&bti=NTU4QDM1NGA%3D&&bt=1116&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ODdlZ2c7O2g7Omk0Ozg2O0Bpam9sN3c5cmZ5PDMzODYzNEBfMC9jNS5eX14xLzEuMDRhYSMwbV5sMmRjL2lhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "540p": "https://v16m-default.tiktokcdn.com/617394d2965bd90c5e67159b14507217/6b1c8b8a/video/tos/alisg/tos-alisg-ve-51c800-sg/oUfNIDAg9jPiuDeOmABHEg8UgQFCBpAlj1DQPE/?a=0&bti=NTU4QDM1NGA%3D&&bt=1250&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=aDRnOzc3ZWc0ZGZoODk8OEBpam9sN3c5cmZ5PDMzODYzNEBhYS40NWAyNjQxXl9iLzMwYSMwbV5sMmRjL2lhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "720p": "https://v16m-default.tiktokcdn.com/9d364e14d28a31d16eea7ea78ace5872/6b1c8b8a/video/tos/alisg/tos-alisg-ve-51c800-sg/oAD9LEjgAIojPFvDNQff05VEgrK6BNggcpQlAB/?a=0&bti=NTU4QDM1NGA%3D&&bt=1961&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=aDplNTU2ODRnOWQ2aTlpN0Bpam9sN3c5cmZ5PDMzODYzNEAxYl5gXl4wNTMxYDAwNTE0YSMwbV5sMmRjL2lhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000"
+       },
+       "width": 720,
+       "height": 1280
+      }
+     },
+     {
+      "ad_title": "Decided to sit down and spill the tea on growing up while eating my recent breakfast obsession (high protein cinnamon pumpkin spice French toast) #almondmom #pearlpowder #pearlpowderbenefits ",
+      "brand_name": "",
+      "cost": 1,
+      "ctr": 0.02,
+      "favorite": false,
+      "id": "7551553756241215505",
+      "industry_key": "label_14103000000",
+      "is_search": false,
+      "like": 1949,
+      "objective_key": "campaign_objective_product_sales",
+      "video_info": {
+       "vid": "v15044gf0000d362eivog65rv1gu6q8g",
+       "duration": 215.1,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-0068c799-us/oIRdsBVDoBK3aUjFEJaCoAEeEEHMfztAGRIO3L~tplv-noop.image?dr=18692&refresh_token=885807dc&x-expires=1797033036&x-signature=0l6XWPF7YvBkinE0id1BxY0V1xo%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v15044gf0000d362eivog65rv1gu6q8g",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/795b1f910ede49b46728f08667f88b7e/6b1c8c4c/video/tos/alisg/tos-alisg-ve-37c799-sg/ocRR3zEXHUeCPMVTEGdLKlAIDfAXFEQajBFoCE/?a=0&bti=NTU4QDM1NGA%3D&&bt=764&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NDdmO2Q3OWRoNmQ2PGhmM0BpanR4NHU5cmw1NjMzaTczNEBgY2EuXzExNmIxMS8tLzQyYSM1M2RzMmRzYjNhLS1kMTJzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00098000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "Hati hati kalau suka cuci muka. Lepas cuci muka, make sure apply Hyasnow  hydration booster untuk ganti balik komponen kompone yang telah dibuang. #hyasnow #hydrationbooster #gentlecleanser #skinbarrier ",
+      "brand_name": "",
+      "cost": 1,
+      "ctr": 0.61,
+      "favorite": false,
+      "id": "7429961755336949776",
+      "industry_key": "label_14103000000",
+      "is_search": false,
+      "like": 1224,
+      "objective_key": "campaign_objective_product_sales",
+      "video_info": {
+       "vid": "v10044g50000csdjv97og65k05oi5m4g",
+       "duration": 53.126,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/7eaca241337345a9905021ee25923a7d_1729839068~tplv-noop.image?dr=18692&refresh_token=f3a30f62&x-expires=1797032874&x-signature=J1ya1gDRFoWaFdr%2BrIwuWkVJSmo%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v10044g50000csdjv97og65k05oi5m4g",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/6b9a2cd8eb51a0aa6750529f42703819/6b1c8baa/video/tos/alisg/tos-alisg-pve-0037c001/ocgsukSfjOEGhgDiCJDSFeFnpXUNAAoQAflJII/?a=0&bti=NTU4QDM1NGA%3D&&bt=744&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ZzZoOWRoOjRpNWc7NmlmZEBpanBsOG45cjxtdjMzODczNEBeXzA2LWFhNjMxNmJgMF4zYSMxMmwtMmQ0c2FgLS1kMS1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "Get a Free Pouch!",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.71,
+      "favorite": false,
+      "id": "7685899991454973973",
+      "industry_key": "label_29102000000",
+      "is_search": false,
+      "like": 1,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v14033g50000daksr97og65ra69t64d0",
+       "duration": 15.434,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/owBiiZNAipA7aauEpRPDENBAjYzInqTzUVEaP~tplv-noop.image?dr=18692&refresh_token=fcfe05c3&x-expires=1797032836&x-signature=WwB8iRsAm74RNdxVFK90BvcdveM%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000daksr97og65ra69t64d0",
+       "video_url": {
+        "1080p": "https://v16m-default.tiktokcdn.com/c96181e4c60405b508eae1f34697e264/6b1c8b84/video/tos/alisg/tos-alisg-ve-0051c001-sg/oIHiAUEK00A3NzYAQIqUbBaYvWPQnSRBVpazi/?a=0&bti=NTU4QDM1NGA%3D&&bt=4150&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=aGVpOzs0aGg7ZzU6ZjtmPEBpMzd3OXU5cjx2ZDMzODYzNEAzX2JiNi8wNl8xXjY2MDYwYSNhMzZeMmQ0b2hhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "360p": "https://v16m-default.tiktokcdn.com/74f73f22db317d16861e83c7dddf20d7/6b1c8b84/video/tos/alisg/tos-alisg-ve-51c800-sg/o4BiAUEK0EA3NzYAQIqAbBOXvWlpnwRBVpazi/?a=0&bti=NTU4QDM1NGA%3D&&bt=565&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NDg5Zjo2ZTQzNzppNzk4ZkBpMzd3OXU5cjx2ZDMzODYzNEBeYWFgMjJeNV8xLjQ1XjIvYSNhMzZeMmQ0b2hhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "480p": "https://v16m-default.tiktokcdn.com/2a7e9666cb13ef324f628c0352b7cefb/6b1c8b84/video/tos/alisg/tos-alisg-ve-51c800-sg/okpBVbA3iANmnB0qBYrPaKziIQWAXFRWvUEuz/?a=0&bti=NTU4QDM1NGA%3D&&bt=917&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ZzY5ZWRnMzU3OzxkOzY1ZkBpMzd3OXU5cjx2ZDMzODYzNEBgYV9iLS4wNjQxYjEtYS9fYSNhMzZeMmQ0b2hhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "540p": "https://v16m-default.tiktokcdn.com/337529a13ef582947b5451214f20b0e5/6b1c8b84/video/tos/alisg/tos-alisg-ve-51c800-sg/o4vXdIANb0QChtnBSYAEziURWnpK3aBzVNqAi/?a=0&bti=NTU4QDM1NGA%3D&&bt=1337&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NDY5NTpoN2hnZjs7NTVkZEBpMzd3OXU5cjx2ZDMzODYzNEAtYi9jNGNhNTQxNl81Yy0tYSNhMzZeMmQ0b2hhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000",
+        "720p": "https://v16m-default.tiktokcdn.com/dfb39ea3ee7d19d2210f7dc321a8e00f/6b1c8b84/video/tos/alisg/tos-alisg-ve-51c800-sg/o0ovaRiXOInEUNiqWAziBKE8pIaQbA0VBAYz3/?a=0&bti=NTU4QDM1NGA%3D&&bt=2243&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ZDs7NWQ2aWZpM2Q8aTY5ZkBpMzd3OXU5cjx2ZDMzODYzNEAxYi4wLjE0NjUxLzEvX2EtYSNhMzZeMmQ0b2hhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000"
+       },
+       "width": 720,
+       "height": 1280
+      }
+     },
+     {
+      "ad_title": "\u0e16\u0e49\u0e32\u0e2d\u0e22\u0e32\u0e01\u0e23\u0e39\u0e49\u0e27\u0e48\u0e32\u0e40\u0e08\u0e25\u0e43\u0e2b\u0e49\u0e1e\u0e25\u0e31\u0e07\u0e07\u0e32\u0e19 V POW \u0e40\u0e22\u0e47\u0e19\u0e08\u0e23\u0e34\u0e07\u0e44\u0e2b\u0e21 \u2744\ufe0f\u26a1 \u0e2d\u0e22\u0e48\u0e32\u0e25\u0e37\u0e21\u0e44\u0e1b\u0e25\u0e2d\u0e07\u0e14\u0e49\u0e27\u0e22\u0e15\u0e31\u0e27\u0e40\u0e2d\u0e07 \u0e41\u0e25\u0e49\u0e27\u0e08\u0e30\u0e23\u0e39\u0e49\u0e2a\u0e36\u0e01\u0e44\u0e14\u0e49\u0e17\u0e31\u0e19\u0e17\u0e35 \ud83d\ude09\ud83c\udfc3\u200d\u2642\ufe0f #CORENUTRITION #EnergyForLife #VPOW #VPOWTHAILAND #SportMotivation #Triathlon #FitnessJourney #TikTokSport #\u0e27\u0e35\u0e1e\u0e32\u0e27\u0e40\u0e01\u0e25\u0e37\u0e2d\u0e40\u0e40\u0e23\u0e48 #\u0e27\u0e35\u0e1e\u0e32\u0e27\u0e40\u0e01\u0e25\u0e37\u0e2d\u0e41\u0e23\u0e48\u0e43\u0e2b\u0e49\u0e1e\u0e25\u0e31\u0e07\u0e07\u0e32\u0e19 #\u0e27\u0e35\u0e1e\u0e32\u0e27\u0e40\u0e08\u0e25\u0e43\u0e2b\u0e49\u0e1e\u0e25\u0e31\u0e07\u0e07\u0e32\u0e19 #\u0e27\u0e34\u0e18\u0e35\u0e25\u0e14\u0e15\u0e30\u0e04\u0e23\u0e34\u0e27 #\u0e15\u0e30\u0e04\u0e23\u0e34\u0e27 #\u0e19\u0e31\u0e01\u0e27\u0e34\u0e48\u0e07 #\u0e2a\u0e32\u0e22\u0e1b\u0e31\u0e48\u0e19",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.61,
+      "favorite": false,
+      "id": "7601853673292021778",
+      "industry_key": "label_27102000000",
+      "is_search": false,
+      "like": 9,
+      "objective_key": "campaign_objective_product_sales",
+      "video_info": {
+       "vid": "v14025g50000d5ihod7og65qd4fiju30",
+       "duration": 36.038,
+       "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oc05NlwER0IeZ6opA0DIVHjFLf96WdCUBDGBgT~tplv-noop.image?dr=18692&refresh_token=b8f2b291&x-expires=1797032857&x-signature=20cNmBEVn%2BWM5pQS4YA%2FftbRN%2BU%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14025g50000d5ihod7og65qd4fiju30",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/915b60a3d982c9015c5cc8b7c71127be/6b1c8b99/video/tos/alisg/tos-alisg-pve-0037/os5K08gZfAQe3wzrgDVpjRBMPEBUFCTT0RNIh0/?a=0&bti=NTU4QDM1NGA%3D&&bt=1512&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=OTU1O2czNDQ8Zjw8O2dkaUBpM3hsN3Q5cmdrODMzODgzNEBiNGIxMGJiNi0xYDMvYWA0YSMwZ2NhMmQ0bGZhLS1kLzFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "\u0413\u0456\u0434\u0440\u0430\u0442\u0443\u0454 \u0443 2\u0445 \u0435\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u0456\u0448\u0435 \u2014 \u043f\u0440\u043e\u0441\u0442\u043e \u0437\u0430\u0441\u0438\u043f\u0442\u0435 \u0432 \u0432\u043e\u0434\u0443! \u0412\u0456\u0434 370 \u0433\u0440\u043d \u0437\u0430 Trial Set.",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.83,
+      "favorite": false,
+      "id": "7569647892517208065",
+      "industry_key": "label_27102000000",
+      "is_search": false,
+      "like": 1,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v14033g50000d92ijmnog65o65nf4sj0",
+       "duration": 12.843,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/oMBVcdAzFdpUr2jEoAii7zFacyI4vMkAmAYWK~tplv-noop.image?dr=18692&refresh_token=d982d753&x-expires=1797032833&x-signature=Kz3D0rQJjnxEqtg6XoupWKNd%2Be0%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000d92ijmnog65o65nf4sj0",
+       "video_url": {
+        "1080p": "https://v16m-default.tiktokcdn.com/85a0b8ae391d0cf661475e2e2232a07e/6b1c8b81/video/tos/alisg/tos-alisg-ve-51c800-sg/o0D2CgIgQSAFnEMyciNkeDflSqDuBBGEdQrp9M/?a=0&bti=NTU4QDM1NGA%3D&&bt=4010&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=aGg7NThmOzllMzc2NmQ5N0BpM3ZpOHI5cnBsPDMzODYzNEAxYS8yLTMuXi8xNV8vYGIuYSNnMWszMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000",
+        "360p": "https://v16m-default.tiktokcdn.com/684bfef751c2f17f7d9db6eb6c8bbd6e/6b1c8b81/video/tos/alisg/tos-alisg-ve-51c800-sg/o4INDEg2I9pQdiDqEBMckQFBlDnJyBfMeaA5qg/?a=0&bti=NTU4QDM1NGA%3D&&bt=918&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ZjZlPDw2aDg3OTs1NDc1NkBpM3ZpOHI5cnBsPDMzODYzNEBfNWE1YDYuNjQxYzAxYzU2YSNnMWszMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000",
+        "480p": "https://v16m-default.tiktokcdn.com/07a14c6f717a0ebfe019fcb5d3e0a411/6b1c8b81/video/tos/alisg/tos-alisg-ve-51c800-sg/owJ2yMz9DEQqnMeqAdFQQPNgkBfmpCBIENglDD/?a=0&bti=NTU4QDM1NGA%3D&&bt=1368&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NDZnN2Q5NDY2ODM1MzNnaEBpM3ZpOHI5cnBsPDMzODYzNEA0MDE2Xy4yNi4xLl9iLTUyYSNnMWszMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000",
+        "540p": "https://v16m-default.tiktokcdn.com/be9fe6b066eaaa6d87dda60f28766e53/6b1c8b81/video/tos/alisg/tos-alisg-ve-51c800-sg/o89pxKq2CA7eQNiIgIFnDyQDgflkdqMEBDBkME/?a=0&bti=NTU4QDM1NGA%3D&&bt=1869&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=OzhoPDtpPGVoODU0M2ZpOkBpM3ZpOHI5cnBsPDMzODYzNEAtNTEvLS1jXzUxNGNeLWAtYSNnMWszMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000",
+        "720p": "https://v16m-default.tiktokcdn.com/7bf6982729581ade480a0541210b03c9/6b1c8b81/video/tos/alisg/tos-alisg-ve-51c800-sg/ooBBAlJDJFYH7DMgQpED9VfOIUfggqsLBQZg7N/?a=0&bti=NTU4QDM1NGA%3D&&bt=2334&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=NDZoO2g6MzU7NzdlNDtoO0BpM3ZpOHI5cnBsPDMzODYzNEAyNmNhNS41XzAxMmBhXmJeYSNnMWszMmRrZy9hLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b0000"
+       },
+       "width": 720,
+       "height": 1280
+      }
+     },
+     {
+      "ad_title": "Healthy, delicious electrolytes and vitamins powder. 0% added sugar, not-too-salty taste.",
+      "brand_name": "DryWater",
+      "cost": 1,
+      "ctr": 0.36,
+      "favorite": false,
+      "id": "7422493530066583559",
+      "industry_key": "label_29102000000",
+      "is_search": false,
+      "like": 12,
+      "objective_key": "campaign_objective_conversion",
+      "video_info": {
+       "vid": "v14033g50000d946tcfog65sgum1nav0",
+       "duration": 16.32,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/oEUBSL1AFGgD0D5FBFZNrxf6DVBFIbEqgEeI3F~tplv-noop.image?dr=18692&refresh_token=16fbe94a&x-expires=1797032837&x-signature=IAoMHF46RYsAddLpjuTekRZ%2BzuI%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000d946tcfog65sgum1nav0",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/1a3419d1628ccaa118b8d82568eff72c/6b1c8b85/video/tos/alisg/tos-alisg-ve-0051c001-sg/oQwoAE5EvJUqMIRiBygk1YASAziB8jQYDZImt/?a=0&bti=NTU4QDM1NGA%3D&&bt=977&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=PDNoaWg8aDU3ZztnZDhkZUBpM2Q0eHY5cmY5PDMzODYzNEBeMmEtLy0xXzQxX2I1NC8yYSNza2pkMmRjcTFhLS1kMDFzcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "70 grams of protein, no added price. It's your perfect recovery partner.",
+      "brand_name": "SuperNutrio",
+      "cost": 2,
+      "ctr": 0.48,
+      "favorite": false,
+      "id": "7459437551465955335",
+      "industry_key": "label_27102000000",
+      "is_search": false,
+      "like": 1111,
+      "objective_key": "campaign_objective_reach",
+      "video_info": {
+       "vid": "v10033g50000d45nh87og65nrcgjm0p0",
+       "duration": 22.524,
+       "cover": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-51c710-no/o8KDkf3W2gCND9UQCJvEAgBQeBCFIakkpBitiQ~tplv-noop.image?dr=18692&refresh_token=d81caa26&x-expires=1797032843&x-signature=61WcvKk7z1VcJaCN8x9v%2Bwjpleg%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v10033g50000d45nh87og65nrcgjm0p0",
+       "video_url": {
+        "720p": "https://v16m-default.tiktokcdn.com/ab00ca377e4c40810c4922100c486122/6b1c8b8b/video/tos/no1a/tos-no1a-ve-51c710-no/owBNDi5QfE3h2ipDrQIfybKs5uDsBNgpGnITAB/?a=0&bti=NTU4QDM1NGA%3D&&bt=1112&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ZTlmZjU3aTxnNWZoNGY1ZkBpMzNtZnE5cjtxNzMzODYzNEBeLzExNmAxX2ExMy4xYDQvYSNtamRvMmQ0ZTJhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e000b8000"
+       },
+       "width": 576,
+       "height": 1024
+      }
+     },
+     {
+      "ad_title": "5,000+ Organic & Non-GMO Groceries",
+      "brand_name": "",
+      "cost": 0,
+      "ctr": 0.87,
+      "favorite": false,
+      "id": "7637264895444729877",
+      "industry_key": "label_27101000000",
+      "is_search": false,
+      "like": 2,
+      "objective_key": "campaign_objective_video_view",
+      "video_info": {
+       "vid": "v10033g50000d7v1jm7og65tgqjndlr0",
+       "duration": 41.558,
+       "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/oQI231ge2f7pXrGbFAeYLGAAFOQXdBgxGDfnGM~tplv-noop.image?dr=18692&refresh_token=3f2b9a79&x-expires=1797032862&x-signature=O5TmSYpbHjnAKg33lcPiFo13Z6I%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v10033g50000d7v1jm7og65tgqjndlr0",
+       "video_url": {
+        "1080p": "https://v16m-default.tiktokcdn.com/9953ec8590e98a506d54a81532b0cd1d/6b1c8b9e/video/tos/alisg/tos-alisg-ve-0051c001-sg/osSBBAeUnfGCNFy9FYLIAbGrMeA26XcRgQerAg/?a=0&bti=NTU4QDM1NGA%3D&&bt=3001&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ODszN2Q3ZzdmOWlkO2Y5PEBpM29xdHc5cnA0OjMzODYzNEAxL2BgLy1hX18xNGBgNC9eYSNvYWdkMmQ0Z3NhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000",
+        "360p": "https://v16m-default.tiktokcdn.com/7309ced52966f685d5b32f02181c283a/6b1c8b9e/video/tos/alisg/tos-alisg-ve-0051c001-sg/oAADVfo9qgJNBxCEQs2iA6BQBBfiIYiEpxGEyX/?a=0&bti=NTU4QDM1NGA%3D&&bt=549&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Ojg0PDgzZTszZDg7OTo6M0BpM29xdHc5cnA0OjMzODYzNEAzYy8zMTUyXl8xNDAwMDI1YSNvYWdkMmQ0Z3NhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000",
+        "480p": "https://v16m-default.tiktokcdn.com/3ad6d8e91be5a6e96f5e1232fc10b589/6b1c8b9e/video/tos/alisg/tos-alisg-ve-0051c001-sg/oQt3AfPn9AssGVXAghLAf2CFAb64EeKfMBSABY/?a=0&bti=NTU4QDM1NGA%3D&&bt=788&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=OWc6aTQ1OTZpOWRmNjhpM0BpM29xdHc5cnA0OjMzODYzNEAtMmMvYjIvXjIxYmAyMS4wYSNvYWdkMmQ0Z3NhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000",
+        "540p": "https://v16m-default.tiktokcdn.com/06b43ae736bb632ebc78385a422c8db0/6b1c8b9e/video/tos/alisg/tos-alisg-ve-0051c001-sg/o0IS9pqDdBoFSgNE2sEA3iiBGBBKxfQJEfV6AQ/?a=0&bti=NTU4QDM1NGA%3D&&bt=1043&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=ZWY1ZWdmNWk8PGQ1Ojg7OUBpM29xdHc5cnA0OjMzODYzNEA2Yl9eLTEwNjAxLTViYjVjYSNvYWdkMmQ0Z3NhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000",
+        "720p": "https://v16m-default.tiktokcdn.com/6741f76285a4ee60d6fbacddbf681f12/6b1c8b9e/video/tos/alisg/tos-alisg-ve-0051c001-sg/oQbeM8wrMQUAiACKgAnAWFl6Ae2gAeWpPGhel1/?a=0&bti=NTU4QDM1NGA%3D&&bt=1524&ft=cApXJCz7ThWHkmep9GZmo0P&mime_type=video_mp4&rc=Njs1ZjgzN2hlMztoZGg5aUBpM29xdHc5cnA0OjMzODYzNEAxMTM0NTRfNjUxMzFhNTNjYSNvYWdkMmQ0Z3NhLS1kMC1zcw%3D%3D&vvpl=1&l=2026121201470005E20DE46FA381EDAA01&btag=e00088000"
+       },
+       "width": 720,
+       "height": 1280
+      }
+     }
+    ],
+    "pagination": {
+     "has_more": true,
+     "page": 1,
+     "size": 20,
+     "total_count": 62
+    }
+   }
+  }
+ }
+}
